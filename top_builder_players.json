@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-09T11:00:11.681Z",
+  "updatedAt": "2026-12-09T17:00:13.817Z",
   "total": 200,
   "source": "Clash of Clans API",
   "players": [
     {
       "rank": 1,
+      "previousRank": 4,
+      "tag": "#QQRL9PJYQ",
+      "name": "Faker",
+      "expLevel": 116,
+      "builderBaseTrophies": 6436,
+      "trophies": 6436,
+      "clan": null
+    },
+    {
+      "rank": 2,
       "previousRank": 1,
       "tag": "#2GP9LPG80",
       "name": "CHN.BH❤️syyy",
@@ -22,13 +32,13 @@
       }
     },
     {
-      "rank": 2,
+      "rank": 3,
       "previousRank": 3,
       "tag": "#PL9L82RY0",
       "name": "☠️CosmiX✨️",
       "expLevel": 241,
-      "builderBaseTrophies": 6373,
-      "trophies": 6373,
+      "builderBaseTrophies": 6406,
+      "trophies": 6406,
       "clan": {
         "tag": "#9Y00Y0VU",
         "name": "OTTO’s Warriors",
@@ -40,7 +50,7 @@
       }
     },
     {
-      "rank": 3,
+      "rank": 4,
       "previousRank": 5,
       "tag": "#20Q8RVUJJ",
       "name": "clashWithDred",
@@ -58,7 +68,7 @@
       }
     },
     {
-      "rank": 4,
+      "rank": 5,
       "previousRank": 2,
       "tag": "#PLYPYCCUG",
       "name": "Use Code: AJ",
@@ -76,41 +86,13 @@
       }
     },
     {
-      "rank": 5,
-      "previousRank": 4,
-      "tag": "#QQRL9PJYQ",
-      "name": "Faker",
-      "expLevel": 116,
-      "builderBaseTrophies": 6262,
-      "trophies": 6262,
-      "clan": null
-    },
-    {
       "rank": 6,
-      "previousRank": 6,
-      "tag": "#8RLU2G9VP",
-      "name": "敏锐蓝天",
-      "expLevel": 182,
-      "builderBaseTrophies": 6238,
-      "trophies": 6238,
-      "clan": {
-        "tag": "#2JPUYRQUU",
-        "name": "111",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png"
-        }
-      }
-    },
-    {
-      "rank": 7,
       "previousRank": 7,
       "tag": "#L9VRV8VLL",
       "name": "OneLife",
       "expLevel": 225,
-      "builderBaseTrophies": 6235,
-      "trophies": 6235,
+      "builderBaseTrophies": 6271,
+      "trophies": 6271,
       "clan": {
         "tag": "#2QQV8UVUU",
         "name": "KURD",
@@ -122,16 +104,34 @@
       }
     },
     {
-      "rank": 8,
+      "rank": 7,
       "previousRank": 8,
       "tag": "#PV08LCCYL",
       "name": "喵掬",
       "expLevel": 238,
-      "builderBaseTrophies": 6228,
-      "trophies": 6228,
+      "builderBaseTrophies": 6253,
+      "trophies": 6253,
       "clan": {
         "tag": "#2C098890Q",
         "name": "bilibili惜缘夜天凉水",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png"
+        }
+      }
+    },
+    {
+      "rank": 8,
+      "previousRank": 6,
+      "tag": "#8RLU2G9VP",
+      "name": "敏锐蓝天",
+      "expLevel": 182,
+      "builderBaseTrophies": 6238,
+      "trophies": 6238,
+      "clan": {
+        "tag": "#2JPUYRQUU",
+        "name": "111",
         "badgeUrls": {
           "small": "https://api-assets.clashofclans.com/badges/70/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
           "medium": "https://api-assets.clashofclans.com/badges/200/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
@@ -159,15 +159,15 @@
     },
     {
       "rank": 10,
-      "previousRank": 10,
-      "tag": "#GQVQC9U9Q",
-      "name": "HAo",
-      "expLevel": 164,
-      "builderBaseTrophies": 6205,
-      "trophies": 6205,
+      "previousRank": 31,
+      "tag": "#Y2LVQQRGQ",
+      "name": "るーく。",
+      "expLevel": 257,
+      "builderBaseTrophies": 6200,
+      "trophies": 6200,
       "clan": {
-        "tag": "#2U22GR02C",
-        "name": "？？？",
+        "tag": "#2CQ8P2LUV",
+        "name": "ぬーん",
         "badgeUrls": {
           "small": "https://api-assets.clashofclans.com/badges/70/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
           "medium": "https://api-assets.clashofclans.com/badges/200/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
@@ -177,30 +177,12 @@
     },
     {
       "rank": 11,
-      "previousRank": 11,
-      "tag": "#2PLCYQGV2",
-      "name": "☆★☆Dybala☆★☆",
-      "expLevel": 279,
-      "builderBaseTrophies": 6182,
-      "trophies": 6182,
-      "clan": {
-        "tag": "#PQU0YU2G",
-        "name": "Persian Power",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/-soYnGW69JVPxAVrElnkeSzb0wmdBlk5B1JETzZbUB4.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/-soYnGW69JVPxAVrElnkeSzb0wmdBlk5B1JETzZbUB4.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/-soYnGW69JVPxAVrElnkeSzb0wmdBlk5B1JETzZbUB4.png"
-        }
-      }
-    },
-    {
-      "rank": 12,
       "previousRank": 16,
       "tag": "#YV8RC9RR8",
       "name": "☠️AmiR GaminG☠️",
       "expLevel": 214,
-      "builderBaseTrophies": 6109,
-      "trophies": 6109,
+      "builderBaseTrophies": 6133,
+      "trophies": 6133,
       "clan": {
         "tag": "#9G9VL9VP",
         "name": "we are Iranian",
@@ -212,43 +194,25 @@
       }
     },
     {
+      "rank": 12,
+      "previousRank": 11,
+      "tag": "#2PLCYQGV2",
+      "name": "☆★☆Dybala☆★☆",
+      "expLevel": 279,
+      "builderBaseTrophies": 6075,
+      "trophies": 6075,
+      "clan": {
+        "tag": "#PQU0YU2G",
+        "name": "Persian Power",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/-soYnGW69JVPxAVrElnkeSzb0wmdBlk5B1JETzZbUB4.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/-soYnGW69JVPxAVrElnkeSzb0wmdBlk5B1JETzZbUB4.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/-soYnGW69JVPxAVrElnkeSzb0wmdBlk5B1JETzZbUB4.png"
+        }
+      }
+    },
+    {
       "rank": 13,
-      "previousRank": 32,
-      "tag": "#9JVYCQQLC",
-      "name": "DeAtHLy HaLLoWs",
-      "expLevel": 274,
-      "builderBaseTrophies": 6091,
-      "trophies": 6091,
-      "clan": {
-        "tag": "#VY89PL9Y",
-        "name": "Indian champion",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png"
-        }
-      }
-    },
-    {
-      "rank": 14,
-      "previousRank": 12,
-      "tag": "#LLQV0QRY0",
-      "name": "(Ravİ)™",
-      "expLevel": 225,
-      "builderBaseTrophies": 6087,
-      "trophies": 6087,
-      "clan": {
-        "tag": "#2CCRUQ2GL",
-        "name": "КАНАРЫ 2",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/2wTT1cmxO-hgK29Sd6t6BoMoHX3mhVxPBEC6Se5O_rc.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/2wTT1cmxO-hgK29Sd6t6BoMoHX3mhVxPBEC6Se5O_rc.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/2wTT1cmxO-hgK29Sd6t6BoMoHX3mhVxPBEC6Se5O_rc.png"
-        }
-      }
-    },
-    {
-      "rank": 15,
       "previousRank": 14,
       "tag": "#QCC28VJ80",
       "name": "Cà Rốt Nobita",
@@ -266,6 +230,42 @@
       }
     },
     {
+      "rank": 14,
+      "previousRank": 32,
+      "tag": "#9JVYCQQLC",
+      "name": "DeAtHLy HaLLoWs",
+      "expLevel": 274,
+      "builderBaseTrophies": 6041,
+      "trophies": 6041,
+      "clan": {
+        "tag": "#VY89PL9Y",
+        "name": "Indian champion",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png"
+        }
+      }
+    },
+    {
+      "rank": 15,
+      "previousRank": 25,
+      "tag": "#LUUJLVRU0",
+      "name": "☆Lion☆︻╤デ╦╾━",
+      "expLevel": 186,
+      "builderBaseTrophies": 6013,
+      "trophies": 6013,
+      "clan": {
+        "tag": "#2QQV8UVUU",
+        "name": "KURD",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/Z5FkVNSvEz6tulz3ldKEAZNEGh_Ho8s6blA3PwvPSEo.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/Z5FkVNSvEz6tulz3ldKEAZNEGh_Ho8s6blA3PwvPSEo.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/Z5FkVNSvEz6tulz3ldKEAZNEGh_Ho8s6blA3PwvPSEo.png"
+        }
+      }
+    },
+    {
       "rank": 16,
       "previousRank": 42,
       "tag": "#9VR8PUGJP",
@@ -277,9 +277,9 @@
         "tag": "#2QQV8UVUU",
         "name": "KURD",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/Z5FkVNSvEz6tulz3ldKEAZNEGh_Ho8s6blA3PwvPSEo.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/Z5FkVNSvEz6tulz3ldKEAZNEGh_Ho8s6blA3PwvPSEo.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/Z5FkVNSvEz6tulz3ldKEAZNEGh_Ho8s6blA3PwvPSEo.png"
         }
       }
     },
@@ -303,6 +303,42 @@
     },
     {
       "rank": 18,
+      "previousRank": 15,
+      "tag": "#PQRCGYQLJ",
+      "name": "CHN.BH❤️xgggggg",
+      "expLevel": 240,
+      "builderBaseTrophies": 5977,
+      "trophies": 5977,
+      "clan": {
+        "tag": "#2C098890Q",
+        "name": "bilibili惜缘夜天凉水",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png"
+        }
+      }
+    },
+    {
+      "rank": 19,
+      "previousRank": 19,
+      "tag": "#Y2R8VPCUR",
+      "name": "淮竹",
+      "expLevel": 221,
+      "builderBaseTrophies": 5976,
+      "trophies": 5976,
+      "clan": {
+        "tag": "#2C2YR8090",
+        "name": "第一章",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/OnyoVzsqn5OaD1w8kiki9N4Z_fVD5RkueWVuq1gkKiE.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/OnyoVzsqn5OaD1w8kiki9N4Z_fVD5RkueWVuq1gkKiE.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/OnyoVzsqn5OaD1w8kiki9N4Z_fVD5RkueWVuq1gkKiE.png"
+        }
+      }
+    },
+    {
+      "rank": 20,
       "previousRank": 18,
       "tag": "#9Q02UVUGP",
       "name": "tranquil east☄️",
@@ -320,25 +356,43 @@
       }
     },
     {
-      "rank": 19,
-      "previousRank": 19,
-      "tag": "#Y2R8VPCUR",
-      "name": "淮竹",
-      "expLevel": 221,
-      "builderBaseTrophies": 5963,
-      "trophies": 5963,
+      "rank": 21,
+      "previousRank": 45,
+      "tag": "#VG289Q0U",
+      "name": "Zero☠️",
+      "expLevel": 233,
+      "builderBaseTrophies": 5955,
+      "trophies": 5955,
       "clan": {
-        "tag": "#2C2YR8090",
-        "name": "第一章",
+        "tag": "#2898VUJC2",
+        "name": "涂山",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/OnyoVzsqn5OaD1w8kiki9N4Z_fVD5RkueWVuq1gkKiE.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/OnyoVzsqn5OaD1w8kiki9N4Z_fVD5RkueWVuq1gkKiE.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/OnyoVzsqn5OaD1w8kiki9N4Z_fVD5RkueWVuq1gkKiE.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/avJwnMOBHweX6g1iE8a0kxhNPjITwhEslCUjJsff4Dk.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/avJwnMOBHweX6g1iE8a0kxhNPjITwhEslCUjJsff4Dk.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/avJwnMOBHweX6g1iE8a0kxhNPjITwhEslCUjJsff4Dk.png"
         }
       }
     },
     {
-      "rank": 20,
+      "rank": 22,
+      "previousRank": 39,
+      "tag": "#LV8RJCGUV",
+      "name": "FighteR☠AFG☠",
+      "expLevel": 231,
+      "builderBaseTrophies": 5945,
+      "trophies": 5945,
+      "clan": {
+        "tag": "#2QQV8UVUU",
+        "name": "KURD",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/Z5FkVNSvEz6tulz3ldKEAZNEGh_Ho8s6blA3PwvPSEo.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/Z5FkVNSvEz6tulz3ldKEAZNEGh_Ho8s6blA3PwvPSEo.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/Z5FkVNSvEz6tulz3ldKEAZNEGh_Ho8s6blA3PwvPSEo.png"
+        }
+      }
+    },
+    {
+      "rank": 23,
       "previousRank": 21,
       "tag": "#L9RY20V8R",
       "name": "シ[M]ičkÿy戈TH7™√",
@@ -356,66 +410,20 @@
       }
     },
     {
-      "rank": 21,
-      "previousRank": 17,
-      "tag": "#G8PUL2C2C",
-      "name": "✈️Су-35✈️",
-      "expLevel": 132,
-      "builderBaseTrophies": 5934,
-      "trophies": 5934,
-      "clan": {
-        "tag": "#2UG9PLV0P",
-        "name": "✨✨✨",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png"
-        }
-      }
-    },
-    {
-      "rank": 22,
-      "previousRank": 20,
-      "tag": "#2GU0UVR9V",
-      "name": "P.A",
-      "expLevel": 231,
+      "rank": 24,
+      "previousRank": 12,
+      "tag": "#LLQV0QRY0",
+      "name": "(Ravİ)™",
+      "expLevel": 225,
       "builderBaseTrophies": 5929,
       "trophies": 5929,
       "clan": {
-        "tag": "#2QQV8UVUU",
-        "name": "KURD",
+        "tag": "#2CCRUQ2GL",
+        "name": "КАНАРЫ 2",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png"
-        }
-      }
-    },
-    {
-      "rank": 23,
-      "previousRank": 35,
-      "tag": "#9VJQVUUL2",
-      "name": "年年岁岁花相似",
-      "expLevel": 194,
-      "builderBaseTrophies": 5919,
-      "trophies": 5919,
-      "clan": null
-    },
-    {
-      "rank": 24,
-      "previousRank": 22,
-      "tag": "#Y0GPQVRL",
-      "name": "起风了",
-      "expLevel": 263,
-      "builderBaseTrophies": 5917,
-      "trophies": 5917,
-      "clan": {
-        "tag": "#2JPUYRQUU",
-        "name": "111",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/2wTT1cmxO-hgK29Sd6t6BoMoHX3mhVxPBEC6Se5O_rc.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/2wTT1cmxO-hgK29Sd6t6BoMoHX3mhVxPBEC6Se5O_rc.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/2wTT1cmxO-hgK29Sd6t6BoMoHX3mhVxPBEC6Se5O_rc.png"
         }
       }
     },
@@ -425,8 +433,8 @@
       "tag": "#22V8U0J8P",
       "name": "The Great X-Man",
       "expLevel": 237,
-      "builderBaseTrophies": 5911,
-      "trophies": 5911,
+      "builderBaseTrophies": 5927,
+      "trophies": 5927,
       "clan": {
         "tag": "#9Y00Y0VU",
         "name": "OTTO’s Warriors",
@@ -439,6 +447,44 @@
     },
     {
       "rank": 26,
+      "previousRank": 35,
+      "tag": "#9VJQVUUL2",
+      "name": "年年岁岁花相似",
+      "expLevel": 194,
+      "builderBaseTrophies": 5919,
+      "trophies": 5919,
+      "clan": null
+    },
+    {
+      "rank": 27,
+      "previousRank": 22,
+      "tag": "#Y0GPQVRL",
+      "name": "起风了",
+      "expLevel": 263,
+      "builderBaseTrophies": 5913,
+      "trophies": 5913,
+      "clan": {
+        "tag": "#2JPUYRQUU",
+        "name": "111",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png"
+        }
+      }
+    },
+    {
+      "rank": 28,
+      "previousRank": 30,
+      "tag": "#LRR90PG",
+      "name": "Henoch3",
+      "expLevel": 224,
+      "builderBaseTrophies": 5905,
+      "trophies": 5905,
+      "clan": null
+    },
+    {
+      "rank": 29,
       "previousRank": 24,
       "tag": "#GLC289U92",
       "name": "Clapmaster",
@@ -456,25 +502,25 @@
       }
     },
     {
-      "rank": 27,
-      "previousRank": 25,
-      "tag": "#LUUJLVRU0",
-      "name": "☆Lion☆︻╤デ╦╾━",
-      "expLevel": 186,
-      "builderBaseTrophies": 5892,
-      "trophies": 5892,
+      "rank": 30,
+      "previousRank": 17,
+      "tag": "#G8PUL2C2C",
+      "name": "✈️Су-35✈️",
+      "expLevel": 132,
+      "builderBaseTrophies": 5878,
+      "trophies": 5878,
       "clan": {
-        "tag": "#2QQV8UVUU",
-        "name": "KURD",
+        "tag": "#2UG9PLV0P",
+        "name": "✨✨✨",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png"
         }
       }
     },
     {
-      "rank": 28,
+      "rank": 31,
       "previousRank": 26,
       "tag": "#8L0VGQRGP",
       "name": "✨إســلام『❤️』",
@@ -492,25 +538,7 @@
       }
     },
     {
-      "rank": 29,
-      "previousRank": 44,
-      "tag": "#PQUCCP99J",
-      "name": "jaynoquera",
-      "expLevel": 255,
-      "builderBaseTrophies": 5869,
-      "trophies": 5869,
-      "clan": {
-        "tag": "#2Q00PLYLP",
-        "name": "reCOVERed_22",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/1Cgd3Zm-x3ZFpkEQk-F0GEgiie5ZDw_8QdC5MFsOYc4.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/1Cgd3Zm-x3ZFpkEQk-F0GEgiie5ZDw_8QdC5MFsOYc4.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/1Cgd3Zm-x3ZFpkEQk-F0GEgiie5ZDw_8QdC5MFsOYc4.png"
-        }
-      }
-    },
-    {
-      "rank": 30,
+      "rank": 32,
       "previousRank": 28,
       "tag": "#QVRVYJRJL",
       "name": "山曼陀珠",
@@ -528,43 +556,61 @@
       }
     },
     {
-      "rank": 31,
-      "previousRank": 15,
-      "tag": "#PQRCGYQLJ",
-      "name": "CHN.BH❤️xgggggg",
-      "expLevel": 240,
-      "builderBaseTrophies": 5864,
-      "trophies": 5864,
-      "clan": {
-        "tag": "#2C098890Q",
-        "name": "bilibili惜缘夜天凉水",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png"
-        }
-      }
-    },
-    {
-      "rank": 32,
-      "previousRank": 31,
-      "tag": "#Y2LVQQRGQ",
-      "name": "るーく。",
-      "expLevel": 257,
-      "builderBaseTrophies": 5859,
-      "trophies": 5859,
-      "clan": {
-        "tag": "#2CQ8P2LUV",
-        "name": "ぬーん",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png"
-        }
-      }
-    },
-    {
       "rank": 33,
+      "previousRank": 44,
+      "tag": "#PQUCCP99J",
+      "name": "jaynoquera",
+      "expLevel": 255,
+      "builderBaseTrophies": 5869,
+      "trophies": 5869,
+      "clan": {
+        "tag": "#2Q00PLYLP",
+        "name": "reCOVERed_22",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/1Cgd3Zm-x3ZFpkEQk-F0GEgiie5ZDw_8QdC5MFsOYc4.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/1Cgd3Zm-x3ZFpkEQk-F0GEgiie5ZDw_8QdC5MFsOYc4.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/1Cgd3Zm-x3ZFpkEQk-F0GEgiie5ZDw_8QdC5MFsOYc4.png"
+        }
+      }
+    },
+    {
+      "rank": 34,
+      "previousRank": -1,
+      "tag": "#2U8RJRRVG",
+      "name": "BEN",
+      "expLevel": 262,
+      "builderBaseTrophies": 5865,
+      "trophies": 5865,
+      "clan": {
+        "tag": "#2QQV8UVUU",
+        "name": "KURD",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/Z5FkVNSvEz6tulz3ldKEAZNEGh_Ho8s6blA3PwvPSEo.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/Z5FkVNSvEz6tulz3ldKEAZNEGh_Ho8s6blA3PwvPSEo.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/Z5FkVNSvEz6tulz3ldKEAZNEGh_Ho8s6blA3PwvPSEo.png"
+        }
+      }
+    },
+    {
+      "rank": 35,
+      "previousRank": 36,
+      "tag": "#Y0RRQLGY0",
+      "name": "❄️☁️Song.云安☁️❄️",
+      "expLevel": 218,
+      "builderBaseTrophies": 5862,
+      "trophies": 5862,
+      "clan": {
+        "tag": "#2JC2L2UYP",
+        "name": "风花雪月",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/rza2YKMlvQI8fDLGm3suKAoMeyL0oKNIw0qtfV8KSBQ.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/rza2YKMlvQI8fDLGm3suKAoMeyL0oKNIw0qtfV8KSBQ.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/rza2YKMlvQI8fDLGm3suKAoMeyL0oKNIw0qtfV8KSBQ.png"
+        }
+      }
+    },
+    {
+      "rank": 36,
       "previousRank": 29,
       "tag": "#P8CVR9G98",
       "name": "Morningstar98",
@@ -582,16 +628,52 @@
       }
     },
     {
-      "rank": 34,
-      "previousRank": 30,
-      "tag": "#LRR90PG",
-      "name": "Henoch3",
-      "expLevel": 224,
-      "builderBaseTrophies": 5852,
-      "trophies": 5852,
+      "rank": 37,
+      "previousRank": 40,
+      "tag": "#9LR0G2QYY",
+      "name": "DS⚜️Thanigai",
+      "expLevel": 295,
+      "builderBaseTrophies": 5847,
+      "trophies": 5847,
       "clan": {
-        "tag": "#2U22GR02C",
-        "name": "？？？",
+        "tag": "#2QYJ9JGP0",
+        "name": "warrior indo",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/gleInU799fdmj_-HlZa1CUqDbBhS2NwaV-5Of4g5ngs.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/gleInU799fdmj_-HlZa1CUqDbBhS2NwaV-5Of4g5ngs.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/gleInU799fdmj_-HlZa1CUqDbBhS2NwaV-5Of4g5ngs.png"
+        }
+      }
+    },
+    {
+      "rank": 38,
+      "previousRank": 73,
+      "tag": "#Q9RGRVULY",
+      "name": ".:*・゜.:*・゜ゅゆ",
+      "expLevel": 236,
+      "builderBaseTrophies": 5847,
+      "trophies": 5847,
+      "clan": {
+        "tag": "#2CUG8JYJL",
+        "name": "Ragnarök",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/FrpxGpjY4weWFhfe-RTAoFVvryBHTzeiMYfvULMh40A.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/FrpxGpjY4weWFhfe-RTAoFVvryBHTzeiMYfvULMh40A.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/FrpxGpjY4weWFhfe-RTAoFVvryBHTzeiMYfvULMh40A.png"
+        }
+      }
+    },
+    {
+      "rank": 39,
+      "previousRank": 10,
+      "tag": "#GQVQC9U9Q",
+      "name": "HAo",
+      "expLevel": 164,
+      "builderBaseTrophies": 5822,
+      "trophies": 5822,
+      "clan": {
+        "tag": "#2CV08GC92",
+        "name": "aaa",
         "badgeUrls": {
           "small": "https://api-assets.clashofclans.com/badges/70/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
           "medium": "https://api-assets.clashofclans.com/badges/200/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
@@ -600,79 +682,25 @@
       }
     },
     {
-      "rank": 35,
-      "previousRank": 33,
-      "tag": "#PQ08URGRQ",
-      "name": "NamMệtLắm!",
-      "expLevel": 239,
-      "builderBaseTrophies": 5836,
-      "trophies": 5836,
+      "rank": 40,
+      "previousRank": 48,
+      "tag": "#GPVVQRJ29",
+      "name": "❄️✨Song.冰霜✨❄️",
+      "expLevel": 169,
+      "builderBaseTrophies": 5814,
+      "trophies": 5814,
       "clan": {
-        "tag": "#2GCVL202J",
-        "name": "TÔI YÊU VIETNAM",
+        "tag": "#2RVQ9UQP9",
+        "name": "海枯石烂",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/rza2YKMlvQI8fDLGm3suKAoMeyL0oKNIw0qtfV8KSBQ.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/rza2YKMlvQI8fDLGm3suKAoMeyL0oKNIw0qtfV8KSBQ.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/rza2YKMlvQI8fDLGm3suKAoMeyL0oKNIw0qtfV8KSBQ.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/N3RDI6oRKwVJ2AWiqT_LtnDOlqscDS-D3dy7x4DQDzA.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/N3RDI6oRKwVJ2AWiqT_LtnDOlqscDS-D3dy7x4DQDzA.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/N3RDI6oRKwVJ2AWiqT_LtnDOlqscDS-D3dy7x4DQDzA.png"
         }
       }
     },
     {
-      "rank": 36,
-      "previousRank": 41,
-      "tag": "#92QJCYL90",
-      "name": "chanon",
-      "expLevel": 269,
-      "builderBaseTrophies": 5831,
-      "trophies": 5831,
-      "clan": {
-        "tag": "#2QQV8UVUU",
-        "name": "KURD",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png"
-        }
-      }
-    },
-    {
-      "rank": 37,
-      "previousRank": 40,
-      "tag": "#9LR0G2QYY",
-      "name": "DS⚜️Thanigai",
-      "expLevel": 295,
-      "builderBaseTrophies": 5823,
-      "trophies": 5823,
-      "clan": {
-        "tag": "#CQCP8QP2",
-        "name": "DiRtY SoUtH",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/RaxtPHkfA0yX_7aRYDvXW7eVU9argrCQ2mKJrKLmlWw.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/RaxtPHkfA0yX_7aRYDvXW7eVU9argrCQ2mKJrKLmlWw.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/RaxtPHkfA0yX_7aRYDvXW7eVU9argrCQ2mKJrKLmlWw.png"
-        }
-      }
-    },
-    {
-      "rank": 38,
-      "previousRank": 39,
-      "tag": "#LV8RJCGUV",
-      "name": "FighteR☠AFG☠",
-      "expLevel": 231,
-      "builderBaseTrophies": 5822,
-      "trophies": 5822,
-      "clan": {
-        "tag": "#2QQV8UVUU",
-        "name": "KURD",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png"
-        }
-      }
-    },
-    {
-      "rank": 39,
+      "rank": 41,
       "previousRank": 120,
       "tag": "#2LGLPJQ0J",
       "name": "☆ＹＡＫＵＺＡ☆︻╤デ╦╾━",
@@ -690,17 +718,7 @@
       }
     },
     {
-      "rank": 40,
-      "previousRank": 36,
-      "tag": "#Y0RRQLGY0",
-      "name": "❄️☁️Song.云安☁️❄️",
-      "expLevel": 218,
-      "builderBaseTrophies": 5812,
-      "trophies": 5812,
-      "clan": null
-    },
-    {
-      "rank": 41,
+      "rank": 42,
       "previousRank": 37,
       "tag": "#PLPG9UP2",
       "name": "Llane",
@@ -718,7 +736,7 @@
       }
     },
     {
-      "rank": 42,
+      "rank": 43,
       "previousRank": 38,
       "tag": "#29C8JY20C",
       "name": "Grantツ",
@@ -736,56 +754,38 @@
       }
     },
     {
-      "rank": 43,
-      "previousRank": 43,
-      "tag": "#RURY90LP",
-      "name": "ALI ⚔️",
-      "expLevel": 274,
-      "builderBaseTrophies": 5796,
-      "trophies": 5796,
-      "clan": {
-        "tag": "#2QQV8UVUU",
-        "name": "KURD",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png"
-        }
-      }
-    },
-    {
       "rank": 44,
-      "previousRank": 45,
-      "tag": "#VG289Q0U",
-      "name": "Zero☠️",
-      "expLevel": 233,
-      "builderBaseTrophies": 5790,
-      "trophies": 5790,
+      "previousRank": 86,
+      "tag": "#QU0P8RLQU",
+      "name": "KING OF COC",
+      "expLevel": 262,
+      "builderBaseTrophies": 5806,
+      "trophies": 5806,
       "clan": {
-        "tag": "#2898VUJC2",
-        "name": "涂山",
+        "tag": "#28UV9G8RL",
+        "name": "BROTHERS",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/avJwnMOBHweX6g1iE8a0kxhNPjITwhEslCUjJsff4Dk.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/avJwnMOBHweX6g1iE8a0kxhNPjITwhEslCUjJsff4Dk.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/avJwnMOBHweX6g1iE8a0kxhNPjITwhEslCUjJsff4Dk.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/MIw7OsZ9rVdSllLwSokVrVxNz7lyNxzquQdNEYgWrBU.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/MIw7OsZ9rVdSllLwSokVrVxNz7lyNxzquQdNEYgWrBU.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/MIw7OsZ9rVdSllLwSokVrVxNz7lyNxzquQdNEYgWrBU.png"
         }
       }
     },
     {
       "rank": 45,
-      "previousRank": 46,
-      "tag": "#YGCQCU8LP",
-      "name": "قاهر الجبارين",
-      "expLevel": 278,
-      "builderBaseTrophies": 5785,
-      "trophies": 5785,
+      "previousRank": 64,
+      "tag": "#JGJRP8C9",
+      "name": "Kostas2",
+      "expLevel": 254,
+      "builderBaseTrophies": 5798,
+      "trophies": 5798,
       "clan": {
-        "tag": "#22JRL0Y2C",
-        "name": "ابطال صعدة",
+        "tag": "#2PU9YPLUR",
+        "name": "Greek Builders",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/mFB6xc5lPvro-TR1fZxkhfNXVqsmnGFVW53uYwrNyd0.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/mFB6xc5lPvro-TR1fZxkhfNXVqsmnGFVW53uYwrNyd0.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/mFB6xc5lPvro-TR1fZxkhfNXVqsmnGFVW53uYwrNyd0.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/Fr1cJxCfrPUoy1LKd2zp2_FUx7dI6IEDIqUpaENNGy8.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/Fr1cJxCfrPUoy1LKd2zp2_FUx7dI6IEDIqUpaENNGy8.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/Fr1cJxCfrPUoy1LKd2zp2_FUx7dI6IEDIqUpaENNGy8.png"
         }
       }
     },
@@ -801,42 +801,114 @@
     },
     {
       "rank": 47,
-      "previousRank": 48,
-      "tag": "#GPVVQRJ29",
-      "name": "❄️✨Song.冰霜✨❄️",
-      "expLevel": 169,
-      "builderBaseTrophies": 5779,
-      "trophies": 5779,
+      "previousRank": 168,
+      "tag": "#QG0U0RGPQ",
+      "name": "Yurong",
+      "expLevel": 204,
+      "builderBaseTrophies": 5772,
+      "trophies": 5772,
       "clan": {
-        "tag": "#2RVQ9UQP9",
-        "name": "海枯石烂",
+        "tag": "#RJVQULP2",
+        "name": "518james",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/N3RDI6oRKwVJ2AWiqT_LtnDOlqscDS-D3dy7x4DQDzA.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/N3RDI6oRKwVJ2AWiqT_LtnDOlqscDS-D3dy7x4DQDzA.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/N3RDI6oRKwVJ2AWiqT_LtnDOlqscDS-D3dy7x4DQDzA.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/OnyoVzsqn5OaD1w8kiki9N4Z_fVD5RkueWVuq1gkKiE.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/OnyoVzsqn5OaD1w8kiki9N4Z_fVD5RkueWVuq1gkKiE.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/OnyoVzsqn5OaD1w8kiki9N4Z_fVD5RkueWVuq1gkKiE.png"
         }
       }
     },
     {
       "rank": 48,
-      "previousRank": 50,
-      "tag": "#P2QVPLYYQ",
-      "name": "MrSoad",
-      "expLevel": 250,
-      "builderBaseTrophies": 5764,
-      "trophies": 5764,
+      "previousRank": 96,
+      "tag": "#9VQY2J0Q9",
+      "name": "SURTASH.N",
+      "expLevel": 227,
+      "builderBaseTrophies": 5769,
+      "trophies": 5769,
       "clan": {
-        "tag": "#2QYQJGUJV",
-        "name": "YTREQCARLOMAGNO",
+        "tag": "#9Y00Y0VU",
+        "name": "OTTO’s Warriors",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/CFfbrAiU9lktQ6Mo5pWc7b-fCaiLsqRx_iXaabkxHcI.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/CFfbrAiU9lktQ6Mo5pWc7b-fCaiLsqRx_iXaabkxHcI.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/CFfbrAiU9lktQ6Mo5pWc7b-fCaiLsqRx_iXaabkxHcI.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/SYVA93oc2KmokhNnoNXDOMYkVL-58BrKnkEYEVkp6L8.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/SYVA93oc2KmokhNnoNXDOMYkVL-58BrKnkEYEVkp6L8.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/SYVA93oc2KmokhNnoNXDOMYkVL-58BrKnkEYEVkp6L8.png"
         }
       }
     },
     {
       "rank": 49,
+      "previousRank": 140,
+      "tag": "#8JPU0228P",
+      "name": "YokoEno",
+      "expLevel": 307,
+      "builderBaseTrophies": 5768,
+      "trophies": 5768,
+      "clan": {
+        "tag": "#822URC",
+        "name": "HardWrkPlayHard",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/m5lIrTRsT-IK96u_lwx87VZfFdpmCMDcBFdUODslwjU.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/m5lIrTRsT-IK96u_lwx87VZfFdpmCMDcBFdUODslwjU.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/m5lIrTRsT-IK96u_lwx87VZfFdpmCMDcBFdUODslwjU.png"
+        }
+      }
+    },
+    {
+      "rank": 50,
+      "previousRank": 129,
+      "tag": "#YJ8V9LUVR",
+      "name": "ger 2.0",
+      "expLevel": 243,
+      "builderBaseTrophies": 5765,
+      "trophies": 5765,
+      "clan": {
+        "tag": "#YC9Y0JG",
+        "name": "LOS TEMPLARIOS",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/rza2YKMlvQI8fDLGm3suKAoMeyL0oKNIw0qtfV8KSBQ.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/rza2YKMlvQI8fDLGm3suKAoMeyL0oKNIw0qtfV8KSBQ.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/rza2YKMlvQI8fDLGm3suKAoMeyL0oKNIw0qtfV8KSBQ.png"
+        }
+      }
+    },
+    {
+      "rank": 51,
+      "previousRank": 59,
+      "tag": "#8L8CR2PRJ",
+      "name": "ᵀʰᵉ¹⁰⁰Qᴜᴇɴᴛɪɴ.",
+      "expLevel": 136,
+      "builderBaseTrophies": 5764,
+      "trophies": 5764,
+      "clan": {
+        "tag": "#88L2L08P",
+        "name": "The Raven",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/fG8lVXQps8kelphi71OJGZcK53x_O9ibpAcw0XylqS4.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/fG8lVXQps8kelphi71OJGZcK53x_O9ibpAcw0XylqS4.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/fG8lVXQps8kelphi71OJGZcK53x_O9ibpAcw0XylqS4.png"
+        }
+      }
+    },
+    {
+      "rank": 52,
+      "previousRank": 49,
+      "tag": "#PLVUCRCY",
+      "name": "峰之力",
+      "expLevel": 259,
+      "builderBaseTrophies": 5762,
+      "trophies": 5762,
+      "clan": {
+        "tag": "#VY89PL9Y",
+        "name": "Indian champion",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png"
+        }
+      }
+    },
+    {
+      "rank": 53,
       "previousRank": 51,
       "tag": "#92JURYYRU",
       "name": "⚡ saeid ⚡",
@@ -854,7 +926,43 @@
       }
     },
     {
-      "rank": 50,
+      "rank": 54,
+      "previousRank": 60,
+      "tag": "#PGYU8QU9L",
+      "name": "EmPeRoR",
+      "expLevel": 259,
+      "builderBaseTrophies": 5758,
+      "trophies": 5758,
+      "clan": {
+        "tag": "#2QQY290YR",
+        "name": "Pakistan",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/CA5Wbb0u_guAvM00fbdx8qUclAK9Z-Wq09UZu6VEaIU.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/CA5Wbb0u_guAvM00fbdx8qUclAK9Z-Wq09UZu6VEaIU.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/CA5Wbb0u_guAvM00fbdx8qUclAK9Z-Wq09UZu6VEaIU.png"
+        }
+      }
+    },
+    {
+      "rank": 55,
+      "previousRank": 33,
+      "tag": "#PQ08URGRQ",
+      "name": "NamMệtLắm!",
+      "expLevel": 239,
+      "builderBaseTrophies": 5757,
+      "trophies": 5757,
+      "clan": {
+        "tag": "#2JPL0YLJP",
+        "name": "RAIJIN",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/H4OwwlPcHeNUnPHYVOxqxZ_wpM7vQgPtbQ8ic1Eoo2o.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/H4OwwlPcHeNUnPHYVOxqxZ_wpM7vQgPtbQ8ic1Eoo2o.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/H4OwwlPcHeNUnPHYVOxqxZ_wpM7vQgPtbQ8ic1Eoo2o.png"
+        }
+      }
+    },
+    {
+      "rank": 56,
       "previousRank": 52,
       "tag": "#PGV9J9PYR",
       "name": "BD's King",
@@ -872,25 +980,43 @@
       }
     },
     {
-      "rank": 51,
-      "previousRank": 54,
-      "tag": "#2CYJJCLV9",
-      "name": "ADRIIIX",
-      "expLevel": 247,
-      "builderBaseTrophies": 5746,
-      "trophies": 5746,
+      "rank": 57,
+      "previousRank": 88,
+      "tag": "#2R9CQPJQJ",
+      "name": "⚜️Mezzaluna⚜️",
+      "expLevel": 258,
+      "builderBaseTrophies": 5754,
+      "trophies": 5754,
       "clan": {
-        "tag": "#2J8YL2P0Q",
-        "name": "MDO FRANCE #1",
+        "tag": "#2QYJ9JGP0",
+        "name": "warrior indo",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/TJym7cCGTNG5qjGnzZG0KjbFVLN7Pqx_-PU-KMgi94Q.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/TJym7cCGTNG5qjGnzZG0KjbFVLN7Pqx_-PU-KMgi94Q.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/TJym7cCGTNG5qjGnzZG0KjbFVLN7Pqx_-PU-KMgi94Q.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/gleInU799fdmj_-HlZa1CUqDbBhS2NwaV-5Of4g5ngs.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/gleInU799fdmj_-HlZa1CUqDbBhS2NwaV-5Of4g5ngs.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/gleInU799fdmj_-HlZa1CUqDbBhS2NwaV-5Of4g5ngs.png"
         }
       }
     },
     {
-      "rank": 52,
+      "rank": 58,
+      "previousRank": 115,
+      "tag": "#9JPVCVV",
+      "name": "NN",
+      "expLevel": 279,
+      "builderBaseTrophies": 5744,
+      "trophies": 5744,
+      "clan": {
+        "tag": "#2G9UY0L90",
+        "name": "iran boys",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/TVBqknqXEjKvvL38r1aghOfiNMXKi29xyxu7Ld3pbFs.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/TVBqknqXEjKvvL38r1aghOfiNMXKi29xyxu7Ld3pbFs.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/TVBqknqXEjKvvL38r1aghOfiNMXKi29xyxu7Ld3pbFs.png"
+        }
+      }
+    },
+    {
+      "rank": 59,
       "previousRank": 55,
       "tag": "#J9QGLJVU",
       "name": "Nightstar98",
@@ -908,121 +1034,157 @@
       }
     },
     {
-      "rank": 53,
-      "previousRank": 34,
-      "tag": "#P9C9GU9VR",
-      "name": "1st Kerala Boy⭐",
-      "expLevel": 247,
-      "builderBaseTrophies": 5739,
-      "trophies": 5739,
-      "clan": {
-        "tag": "#2VV92YGY",
-        "name": "KERALA",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/gNZA4Inm1E_blz_aOa5n1TiXonpe2hVmToBWA8Ebk6s.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/gNZA4Inm1E_blz_aOa5n1TiXonpe2hVmToBWA8Ebk6s.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/gNZA4Inm1E_blz_aOa5n1TiXonpe2hVmToBWA8Ebk6s.png"
-        }
-      }
-    },
-    {
-      "rank": 54,
-      "previousRank": 140,
-      "tag": "#8JPU0228P",
-      "name": "YokoEno",
-      "expLevel": 307,
-      "builderBaseTrophies": 5737,
-      "trophies": 5737,
-      "clan": {
-        "tag": "#822URC",
-        "name": "HardWrkPlayHard",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/m5lIrTRsT-IK96u_lwx87VZfFdpmCMDcBFdUODslwjU.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/m5lIrTRsT-IK96u_lwx87VZfFdpmCMDcBFdUODslwjU.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/m5lIrTRsT-IK96u_lwx87VZfFdpmCMDcBFdUODslwjU.png"
-        }
-      }
-    },
-    {
-      "rank": 55,
-      "previousRank": 79,
-      "tag": "#L0Y002G99",
-      "name": "seint3",
-      "expLevel": 277,
-      "builderBaseTrophies": 5730,
-      "trophies": 5730,
-      "clan": {
-        "tag": "#LJLVGPU0",
-        "name": "+19 HEROS",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/C6_R5dXS9gzttASjR5ADYs6YHHgL7NaUoTh9WokyZRo.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/C6_R5dXS9gzttASjR5ADYs6YHHgL7NaUoTh9WokyZRo.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/C6_R5dXS9gzttASjR5ADYs6YHHgL7NaUoTh9WokyZRo.png"
-        }
-      }
-    },
-    {
-      "rank": 56,
-      "previousRank": 64,
-      "tag": "#JGJRP8C9",
-      "name": "Kostas2",
-      "expLevel": 254,
-      "builderBaseTrophies": 5729,
-      "trophies": 5729,
-      "clan": {
-        "tag": "#2PU9YPLUR",
-        "name": "Greek Builders",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/Fr1cJxCfrPUoy1LKd2zp2_FUx7dI6IEDIqUpaENNGy8.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/Fr1cJxCfrPUoy1LKd2zp2_FUx7dI6IEDIqUpaENNGy8.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/Fr1cJxCfrPUoy1LKd2zp2_FUx7dI6IEDIqUpaENNGy8.png"
-        }
-      }
-    },
-    {
-      "rank": 57,
-      "previousRank": 59,
-      "tag": "#8L8CR2PRJ",
-      "name": "ᵀʰᵉ¹⁰⁰Qᴜᴇɴᴛɪɴ.",
-      "expLevel": 136,
-      "builderBaseTrophies": 5726,
-      "trophies": 5726,
-      "clan": {
-        "tag": "#88L2L08P",
-        "name": "The Raven",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/fG8lVXQps8kelphi71OJGZcK53x_O9ibpAcw0XylqS4.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/fG8lVXQps8kelphi71OJGZcK53x_O9ibpAcw0XylqS4.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/fG8lVXQps8kelphi71OJGZcK53x_O9ibpAcw0XylqS4.png"
-        }
-      }
-    },
-    {
-      "rank": 58,
-      "previousRank": 60,
-      "tag": "#PGYU8QU9L",
-      "name": "EmPeRoR",
-      "expLevel": 259,
-      "builderBaseTrophies": 5724,
-      "trophies": 5724,
+      "rank": 60,
+      "previousRank": 634,
+      "tag": "#LYQ9C2UVG",
+      "name": "✨Clash OF Riez✨",
+      "expLevel": 224,
+      "builderBaseTrophies": 5733,
+      "trophies": 5733,
       "clan": {
         "tag": "#2QQV8UVUU",
         "name": "KURD",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/Z5FkVNSvEz6tulz3ldKEAZNEGh_Ho8s6blA3PwvPSEo.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/Z5FkVNSvEz6tulz3ldKEAZNEGh_Ho8s6blA3PwvPSEo.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/Z5FkVNSvEz6tulz3ldKEAZNEGh_Ho8s6blA3PwvPSEo.png"
         }
       }
     },
     {
-      "rank": 59,
-      "previousRank": 49,
-      "tag": "#PLVUCRCY",
-      "name": "峰之力",
-      "expLevel": 259,
-      "builderBaseTrophies": 5720,
-      "trophies": 5720,
+      "rank": 61,
+      "previousRank": 151,
+      "tag": "#LVR2Y889L",
+      "name": "moh3n kurd",
+      "expLevel": 258,
+      "builderBaseTrophies": 5732,
+      "trophies": 5732,
+      "clan": {
+        "tag": "#2GQV0Y90R",
+        "name": "ایران",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/kgK0jc04dM9UHn56N7KctM44c_Or4ZSkzA1XOqURheY.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/kgK0jc04dM9UHn56N7KctM44c_Or4ZSkzA1XOqURheY.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/kgK0jc04dM9UHn56N7KctM44c_Or4ZSkzA1XOqURheY.png"
+        }
+      }
+    },
+    {
+      "rank": 62,
+      "previousRank": 46,
+      "tag": "#YGCQCU8LP",
+      "name": "قاهر الجبارين",
+      "expLevel": 278,
+      "builderBaseTrophies": 5728,
+      "trophies": 5728,
+      "clan": {
+        "tag": "#22JRL0Y2C",
+        "name": "ابطال صعدة",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/mFB6xc5lPvro-TR1fZxkhfNXVqsmnGFVW53uYwrNyd0.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/mFB6xc5lPvro-TR1fZxkhfNXVqsmnGFVW53uYwrNyd0.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/mFB6xc5lPvro-TR1fZxkhfNXVqsmnGFVW53uYwrNyd0.png"
+        }
+      }
+    },
+    {
+      "rank": 63,
+      "previousRank": 43,
+      "tag": "#RURY90LP",
+      "name": "ALI ⚔️",
+      "expLevel": 274,
+      "builderBaseTrophies": 5726,
+      "trophies": 5726,
+      "clan": {
+        "tag": "#2QQV8UVUU",
+        "name": "KURD",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/Z5FkVNSvEz6tulz3ldKEAZNEGh_Ho8s6blA3PwvPSEo.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/Z5FkVNSvEz6tulz3ldKEAZNEGh_Ho8s6blA3PwvPSEo.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/Z5FkVNSvEz6tulz3ldKEAZNEGh_Ho8s6blA3PwvPSEo.png"
+        }
+      }
+    },
+    {
+      "rank": 64,
+      "previousRank": 41,
+      "tag": "#92QJCYL90",
+      "name": "chanon",
+      "expLevel": 269,
+      "builderBaseTrophies": 5725,
+      "trophies": 5725,
+      "clan": {
+        "tag": "#2QQV8UVUU",
+        "name": "KURD",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/Z5FkVNSvEz6tulz3ldKEAZNEGh_Ho8s6blA3PwvPSEo.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/Z5FkVNSvEz6tulz3ldKEAZNEGh_Ho8s6blA3PwvPSEo.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/Z5FkVNSvEz6tulz3ldKEAZNEGh_Ho8s6blA3PwvPSEo.png"
+        }
+      }
+    },
+    {
+      "rank": 65,
+      "previousRank": 69,
+      "tag": "#292V0PYR9",
+      "name": "Jesus is King✝️",
+      "expLevel": 254,
+      "builderBaseTrophies": 5722,
+      "trophies": 5722,
+      "clan": {
+        "tag": "#9Y00Y0VU",
+        "name": "OTTO’s Warriors",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/SYVA93oc2KmokhNnoNXDOMYkVL-58BrKnkEYEVkp6L8.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/SYVA93oc2KmokhNnoNXDOMYkVL-58BrKnkEYEVkp6L8.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/SYVA93oc2KmokhNnoNXDOMYkVL-58BrKnkEYEVkp6L8.png"
+        }
+      }
+    },
+    {
+      "rank": 66,
+      "previousRank": 63,
+      "tag": "#92RC9CY02",
+      "name": "diary",
+      "expLevel": 244,
+      "builderBaseTrophies": 5722,
+      "trophies": 5722,
+      "clan": {
+        "tag": "#2QQV8UVUU",
+        "name": "KURD",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/Z5FkVNSvEz6tulz3ldKEAZNEGh_Ho8s6blA3PwvPSEo.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/Z5FkVNSvEz6tulz3ldKEAZNEGh_Ho8s6blA3PwvPSEo.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/Z5FkVNSvEz6tulz3ldKEAZNEGh_Ho8s6blA3PwvPSEo.png"
+        }
+      }
+    },
+    {
+      "rank": 67,
+      "previousRank": 50,
+      "tag": "#P2QVPLYYQ",
+      "name": "MrSoad",
+      "expLevel": 250,
+      "builderBaseTrophies": 5722,
+      "trophies": 5722,
+      "clan": {
+        "tag": "#2QYQJGUJV",
+        "name": "YTREQCARLOMAGNO",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/CFfbrAiU9lktQ6Mo5pWc7b-fCaiLsqRx_iXaabkxHcI.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/CFfbrAiU9lktQ6Mo5pWc7b-fCaiLsqRx_iXaabkxHcI.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/CFfbrAiU9lktQ6Mo5pWc7b-fCaiLsqRx_iXaabkxHcI.png"
+        }
+      }
+    },
+    {
+      "rank": 68,
+      "previousRank": 65,
+      "tag": "#C8VLYQYR",
+      "name": "GodsOn3264",
+      "expLevel": 255,
+      "builderBaseTrophies": 5722,
+      "trophies": 5722,
       "clan": {
         "tag": "#VY89PL9Y",
         "name": "Indian champion",
@@ -1034,7 +1196,7 @@
       }
     },
     {
-      "rank": 60,
+      "rank": 69,
       "previousRank": 61,
       "tag": "#8U0JPU2U2",
       "name": "jedoo-x",
@@ -1052,25 +1214,7 @@
       }
     },
     {
-      "rank": 61,
-      "previousRank": 95,
-      "tag": "#LV2GCL902",
-      "name": "指尖部落",
-      "expLevel": 189,
-      "builderBaseTrophies": 5718,
-      "trophies": 5718,
-      "clan": {
-        "tag": "#2UQGRGLR0",
-        "name": "上分嘉微",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png"
-        }
-      }
-    },
-    {
-      "rank": 62,
+      "rank": 70,
       "previousRank": 62,
       "tag": "#PUJQ8VP2R",
       "name": "Khanh Xike",
@@ -1088,43 +1232,43 @@
       }
     },
     {
-      "rank": 63,
-      "previousRank": 63,
-      "tag": "#92RC9CY02",
-      "name": "diary",
-      "expLevel": 244,
-      "builderBaseTrophies": 5712,
-      "trophies": 5712,
+      "rank": 71,
+      "previousRank": 84,
+      "tag": "#2PPGVPRCL",
+      "name": "nadir shah",
+      "expLevel": 272,
+      "builderBaseTrophies": 5716,
+      "trophies": 5716,
       "clan": {
-        "tag": "#2QQV8UVUU",
-        "name": "KURD",
+        "tag": "#PYQP2J9Q",
+        "name": "shah brothers",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/rwPw0hO2vApEw7yLU9EecJtchP1bSwGm5IW1wc5e1JY.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/rwPw0hO2vApEw7yLU9EecJtchP1bSwGm5IW1wc5e1JY.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/rwPw0hO2vApEw7yLU9EecJtchP1bSwGm5IW1wc5e1JY.png"
         }
       }
     },
     {
-      "rank": 64,
-      "previousRank": 65,
-      "tag": "#C8VLYQYR",
-      "name": "GodsOn3264",
-      "expLevel": 255,
-      "builderBaseTrophies": 5711,
-      "trophies": 5711,
+      "rank": 72,
+      "previousRank": 176,
+      "tag": "#QRL98UJ22",
+      "name": "ماعندي اسم",
+      "expLevel": 237,
+      "builderBaseTrophies": 5714,
+      "trophies": 5714,
       "clan": {
-        "tag": "#VY89PL9Y",
-        "name": "Indian champion",
+        "tag": "#22JRL0Y2C",
+        "name": "ابطال صعدة",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/mFB6xc5lPvro-TR1fZxkhfNXVqsmnGFVW53uYwrNyd0.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/mFB6xc5lPvro-TR1fZxkhfNXVqsmnGFVW53uYwrNyd0.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/mFB6xc5lPvro-TR1fZxkhfNXVqsmnGFVW53uYwrNyd0.png"
         }
       }
     },
     {
-      "rank": 65,
+      "rank": 73,
       "previousRank": 66,
       "tag": "#8P9Q9VRVR",
       "name": "⛈️",
@@ -1142,25 +1286,25 @@
       }
     },
     {
-      "rank": 66,
-      "previousRank": 86,
-      "tag": "#QU0P8RLQU",
-      "name": "KING OF COC",
-      "expLevel": 261,
+      "rank": 74,
+      "previousRank": 27,
+      "tag": "#QYYG9R8LR",
+      "name": "⚜️彡aaaaa彡⚜️",
+      "expLevel": 229,
       "builderBaseTrophies": 5708,
       "trophies": 5708,
       "clan": {
-        "tag": "#28UV9G8RL",
-        "name": "BROTHERS",
+        "tag": "#2VV92YGY",
+        "name": "KERALA",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/MIw7OsZ9rVdSllLwSokVrVxNz7lyNxzquQdNEYgWrBU.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/MIw7OsZ9rVdSllLwSokVrVxNz7lyNxzquQdNEYgWrBU.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/MIw7OsZ9rVdSllLwSokVrVxNz7lyNxzquQdNEYgWrBU.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/gNZA4Inm1E_blz_aOa5n1TiXonpe2hVmToBWA8Ebk6s.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/gNZA4Inm1E_blz_aOa5n1TiXonpe2hVmToBWA8Ebk6s.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/gNZA4Inm1E_blz_aOa5n1TiXonpe2hVmToBWA8Ebk6s.png"
         }
       }
     },
     {
-      "rank": 67,
+      "rank": 75,
       "previousRank": 157,
       "tag": "#YJJQQCLCR",
       "name": "☀️King Cyrus☀️",
@@ -1178,7 +1322,7 @@
       }
     },
     {
-      "rank": 68,
+      "rank": 76,
       "previousRank": 67,
       "tag": "#P2PVG0PUY",
       "name": "P.E.K.K.A.M.A.N",
@@ -1196,7 +1340,7 @@
       }
     },
     {
-      "rank": 69,
+      "rank": 77,
       "previousRank": 68,
       "tag": "#QR92CLUVU",
       "name": "Banana",
@@ -1214,25 +1358,25 @@
       }
     },
     {
-      "rank": 70,
-      "previousRank": 69,
-      "tag": "#292V0PYR9",
-      "name": "Jesus is King✝️",
-      "expLevel": 254,
-      "builderBaseTrophies": 5705,
-      "trophies": 5705,
+      "rank": 78,
+      "previousRank": 20,
+      "tag": "#2GU0UVR9V",
+      "name": "P.A",
+      "expLevel": 231,
+      "builderBaseTrophies": 5703,
+      "trophies": 5703,
       "clan": {
-        "tag": "#9Y00Y0VU",
-        "name": "OTTO’s Warriors",
+        "tag": "#2QQV8UVUU",
+        "name": "KURD",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/SYVA93oc2KmokhNnoNXDOMYkVL-58BrKnkEYEVkp6L8.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/SYVA93oc2KmokhNnoNXDOMYkVL-58BrKnkEYEVkp6L8.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/SYVA93oc2KmokhNnoNXDOMYkVL-58BrKnkEYEVkp6L8.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/Z5FkVNSvEz6tulz3ldKEAZNEGh_Ho8s6blA3PwvPSEo.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/Z5FkVNSvEz6tulz3ldKEAZNEGh_Ho8s6blA3PwvPSEo.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/Z5FkVNSvEz6tulz3ldKEAZNEGh_Ho8s6blA3PwvPSEo.png"
         }
       }
     },
     {
-      "rank": 71,
+      "rank": 79,
       "previousRank": 70,
       "tag": "#8GJ298R8",
       "name": "Daniel",
@@ -1250,43 +1394,7 @@
       }
     },
     {
-      "rank": 72,
-      "previousRank": 84,
-      "tag": "#2PPGVPRCL",
-      "name": "nadir shah",
-      "expLevel": 272,
-      "builderBaseTrophies": 5700,
-      "trophies": 5700,
-      "clan": {
-        "tag": "#PYQP2J9Q",
-        "name": "shah brothers",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/rwPw0hO2vApEw7yLU9EecJtchP1bSwGm5IW1wc5e1JY.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/rwPw0hO2vApEw7yLU9EecJtchP1bSwGm5IW1wc5e1JY.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/rwPw0hO2vApEw7yLU9EecJtchP1bSwGm5IW1wc5e1JY.png"
-        }
-      }
-    },
-    {
-      "rank": 73,
-      "previousRank": 56,
-      "tag": "#G8RVJVVCJ",
-      "name": "solaiman007",
-      "expLevel": 233,
-      "builderBaseTrophies": 5700,
-      "trophies": 5700,
-      "clan": {
-        "tag": "#VY89PL9Y",
-        "name": "Indian champion",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png"
-        }
-      }
-    },
-    {
-      "rank": 74,
+      "rank": 80,
       "previousRank": 131,
       "tag": "#PVPU0GRJ",
       "name": "mani",
@@ -1304,17 +1412,7 @@
       }
     },
     {
-      "rank": 75,
-      "previousRank": 57,
-      "tag": "#P992CL8CR",
-      "name": "7G$7G10J$17",
-      "expLevel": 271,
-      "builderBaseTrophies": 5697,
-      "trophies": 5697,
-      "clan": null
-    },
-    {
-      "rank": 76,
+      "rank": 81,
       "previousRank": 78,
       "tag": "#2GRG2VC0L",
       "name": "saint",
@@ -1332,25 +1430,25 @@
       }
     },
     {
-      "rank": 77,
-      "previousRank": 58,
-      "tag": "#8Y0JPLP9L",
-      "name": "Arie Bahock☠️",
-      "expLevel": 250,
-      "builderBaseTrophies": 5694,
-      "trophies": 5694,
+      "rank": 82,
+      "previousRank": 79,
+      "tag": "#L0Y002G99",
+      "name": "seint3",
+      "expLevel": 277,
+      "builderBaseTrophies": 5695,
+      "trophies": 5695,
       "clan": {
-        "tag": "#VY89PL9Y",
-        "name": "Indian champion",
+        "tag": "#LJLVGPU0",
+        "name": "+19 HEROS",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/C6_R5dXS9gzttASjR5ADYs6YHHgL7NaUoTh9WokyZRo.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/C6_R5dXS9gzttASjR5ADYs6YHHgL7NaUoTh9WokyZRo.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/C6_R5dXS9gzttASjR5ADYs6YHHgL7NaUoTh9WokyZRo.png"
         }
       }
     },
     {
-      "rank": 78,
+      "rank": 83,
       "previousRank": 83,
       "tag": "#9YGCCYL2J",
       "name": "D R I G E R",
@@ -1368,43 +1466,7 @@
       }
     },
     {
-      "rank": 79,
-      "previousRank": 88,
-      "tag": "#2R9CQPJQJ",
-      "name": "⚜️Mezzaluna⚜️",
-      "expLevel": 258,
-      "builderBaseTrophies": 5692,
-      "trophies": 5692,
-      "clan": {
-        "tag": "#2QYJ9JGP0",
-        "name": "warrior indo",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/gleInU799fdmj_-HlZa1CUqDbBhS2NwaV-5Of4g5ngs.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/gleInU799fdmj_-HlZa1CUqDbBhS2NwaV-5Of4g5ngs.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/gleInU799fdmj_-HlZa1CUqDbBhS2NwaV-5Of4g5ngs.png"
-        }
-      }
-    },
-    {
-      "rank": 80,
-      "previousRank": 73,
-      "tag": "#Q9RGRVULY",
-      "name": ".:*・゜.:*・゜ゅゆ",
-      "expLevel": 236,
-      "builderBaseTrophies": 5691,
-      "trophies": 5691,
-      "clan": {
-        "tag": "#2CUG8JYJL",
-        "name": "Ragnarök",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/FrpxGpjY4weWFhfe-RTAoFVvryBHTzeiMYfvULMh40A.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/FrpxGpjY4weWFhfe-RTAoFVvryBHTzeiMYfvULMh40A.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/FrpxGpjY4weWFhfe-RTAoFVvryBHTzeiMYfvULMh40A.png"
-        }
-      }
-    },
-    {
-      "rank": 81,
+      "rank": 84,
       "previousRank": 72,
       "tag": "#VJC2QC0Q",
       "name": "Mugiwara",
@@ -1412,17 +1474,17 @@
       "builderBaseTrophies": 5691,
       "trophies": 5691,
       "clan": {
-        "tag": "#88L2L08P",
-        "name": "The Raven",
+        "tag": "#20VLQ9YYR",
+        "name": "MONNAIE CLAN",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/fG8lVXQps8kelphi71OJGZcK53x_O9ibpAcw0XylqS4.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/fG8lVXQps8kelphi71OJGZcK53x_O9ibpAcw0XylqS4.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/fG8lVXQps8kelphi71OJGZcK53x_O9ibpAcw0XylqS4.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/NJngz8BoXuKMAUVl5UuavpXGDaE4chERulCJtAwmGLU.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/NJngz8BoXuKMAUVl5UuavpXGDaE4chERulCJtAwmGLU.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/NJngz8BoXuKMAUVl5UuavpXGDaE4chERulCJtAwmGLU.png"
         }
       }
     },
     {
-      "rank": 82,
+      "rank": 85,
       "previousRank": 74,
       "tag": "#LQGV00JR8",
       "name": "Mugiwara",
@@ -1440,7 +1502,7 @@
       }
     },
     {
-      "rank": 83,
+      "rank": 86,
       "previousRank": 75,
       "tag": "#200Q9RQ0V",
       "name": "Mugiwara",
@@ -1458,13 +1520,13 @@
       }
     },
     {
-      "rank": 84,
+      "rank": 87,
       "previousRank": 76,
       "tag": "#J8R2LVJQ",
       "name": "UsedTubesock",
       "expLevel": 230,
-      "builderBaseTrophies": 5683,
-      "trophies": 5683,
+      "builderBaseTrophies": 5685,
+      "trophies": 5685,
       "clan": {
         "tag": "#2QQV8UVUU",
         "name": "KURD",
@@ -1476,7 +1538,25 @@
       }
     },
     {
-      "rank": 85,
+      "rank": 88,
+      "previousRank": 95,
+      "tag": "#LV2GCL902",
+      "name": "指尖部落",
+      "expLevel": 189,
+      "builderBaseTrophies": 5683,
+      "trophies": 5683,
+      "clan": {
+        "tag": "#2UQGRGLR0",
+        "name": "上分嘉微",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png"
+        }
+      }
+    },
+    {
+      "rank": 89,
       "previousRank": 77,
       "tag": "#QU002L88P",
       "name": "Mẽo",
@@ -1494,25 +1574,7 @@
       }
     },
     {
-      "rank": 86,
-      "previousRank": 151,
-      "tag": "#LVR2Y889L",
-      "name": "moh3n kurd",
-      "expLevel": 258,
-      "builderBaseTrophies": 5681,
-      "trophies": 5681,
-      "clan": {
-        "tag": "#2GQV0Y90R",
-        "name": "ایران",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/kgK0jc04dM9UHn56N7KctM44c_Or4ZSkzA1XOqURheY.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/kgK0jc04dM9UHn56N7KctM44c_Or4ZSkzA1XOqURheY.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/kgK0jc04dM9UHn56N7KctM44c_Or4ZSkzA1XOqURheY.png"
-        }
-      }
-    },
-    {
-      "rank": 87,
+      "rank": 90,
       "previousRank": 80,
       "tag": "#P9JV29VU0",
       "name": "DS⚜️Tanvir",
@@ -1530,7 +1592,7 @@
       }
     },
     {
-      "rank": 88,
+      "rank": 91,
       "previousRank": 89,
       "tag": "#QCJCY822Q",
       "name": "RAMBO",
@@ -1548,25 +1610,7 @@
       }
     },
     {
-      "rank": 89,
-      "previousRank": 27,
-      "tag": "#QYYG9R8LR",
-      "name": "⚜️彡aaaaa彡⚜️",
-      "expLevel": 229,
-      "builderBaseTrophies": 5676,
-      "trophies": 5676,
-      "clan": {
-        "tag": "#2VV92YGY",
-        "name": "KERALA",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/gNZA4Inm1E_blz_aOa5n1TiXonpe2hVmToBWA8Ebk6s.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/gNZA4Inm1E_blz_aOa5n1TiXonpe2hVmToBWA8Ebk6s.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/gNZA4Inm1E_blz_aOa5n1TiXonpe2hVmToBWA8Ebk6s.png"
-        }
-      }
-    },
-    {
-      "rank": 90,
+      "rank": 92,
       "previousRank": 82,
       "tag": "#QP89QRRQC",
       "name": "Tony",
@@ -1584,7 +1628,7 @@
       }
     },
     {
-      "rank": 91,
+      "rank": 93,
       "previousRank": 85,
       "tag": "#2LPYJLU2",
       "name": "YUYOGA",
@@ -1602,7 +1646,25 @@
       }
     },
     {
-      "rank": 92,
+      "rank": 94,
+      "previousRank": 208,
+      "tag": "#GQ22LCG8P",
+      "name": "rain wash me",
+      "expLevel": 266,
+      "builderBaseTrophies": 5674,
+      "trophies": 5674,
+      "clan": {
+        "tag": "#2GGYQUCR9",
+        "name": "GÜÇ TR",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/fG8lVXQps8kelphi71OJGZcK53x_O9ibpAcw0XylqS4.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/fG8lVXQps8kelphi71OJGZcK53x_O9ibpAcw0XylqS4.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/fG8lVXQps8kelphi71OJGZcK53x_O9ibpAcw0XylqS4.png"
+        }
+      }
+    },
+    {
+      "rank": 95,
       "previousRank": 87,
       "tag": "#P08PUP9PP",
       "name": "Bang Bang",
@@ -1620,7 +1682,7 @@
       }
     },
     {
-      "rank": 93,
+      "rank": 96,
       "previousRank": 100,
       "tag": "#CRGRRRLY",
       "name": "Choola",
@@ -1638,7 +1700,25 @@
       }
     },
     {
-      "rank": 94,
+      "rank": 97,
+      "previousRank": 500,
+      "tag": "#PQV0ULPPJ",
+      "name": "Dok _ SHerali",
+      "expLevel": 269,
+      "builderBaseTrophies": 5667,
+      "trophies": 5667,
+      "clan": {
+        "tag": "#2Q8CUUJJ9",
+        "name": "Black Воин",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/oCrb7lGeJ-DuyC2cj_mKYd7PyFyk1U_Da_c7s3xNYpM.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/oCrb7lGeJ-DuyC2cj_mKYd7PyFyk1U_Da_c7s3xNYpM.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/oCrb7lGeJ-DuyC2cj_mKYd7PyFyk1U_Da_c7s3xNYpM.png"
+        }
+      }
+    },
+    {
+      "rank": 98,
       "previousRank": 91,
       "tag": "#LRUPGCGC9",
       "name": "ghamdan7",
@@ -1656,7 +1736,43 @@
       }
     },
     {
-      "rank": 95,
+      "rank": 99,
+      "previousRank": 237,
+      "tag": "#LV099Y0LY",
+      "name": "Kisandu",
+      "expLevel": 226,
+      "builderBaseTrophies": 5664,
+      "trophies": 5664,
+      "clan": {
+        "tag": "#VY89PL9Y",
+        "name": "Indian champion",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png"
+        }
+      }
+    },
+    {
+      "rank": 100,
+      "previousRank": 158,
+      "tag": "#LUJRGY8P2",
+      "name": "❤️ Bé Nguyệt ❤️",
+      "expLevel": 211,
+      "builderBaseTrophies": 5662,
+      "trophies": 5662,
+      "clan": {
+        "tag": "#2QQV8UVUU",
+        "name": "KURD",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png"
+        }
+      }
+    },
+    {
+      "rank": 101,
       "previousRank": 92,
       "tag": "#2U982CCQG",
       "name": "Amed SK",
@@ -1674,25 +1790,43 @@
       }
     },
     {
-      "rank": 96,
-      "previousRank": 115,
-      "tag": "#9JPVCVV",
-      "name": "NN",
-      "expLevel": 279,
+      "rank": 102,
+      "previousRank": 143,
+      "tag": "#RJCYGU9G",
+      "name": "=Dedy89=",
+      "expLevel": 246,
       "builderBaseTrophies": 5660,
       "trophies": 5660,
       "clan": {
-        "tag": "#2G9UY0L90",
-        "name": "iran boys",
+        "tag": "#LV8QCVV",
+        "name": "MAKASSAR",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/TVBqknqXEjKvvL38r1aghOfiNMXKi29xyxu7Ld3pbFs.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/TVBqknqXEjKvvL38r1aghOfiNMXKi29xyxu7Ld3pbFs.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/TVBqknqXEjKvvL38r1aghOfiNMXKi29xyxu7Ld3pbFs.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/f6Yglz_HpPjYzfVEgnowYO5L4EjNR3buOu32Pw5a0SI.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/f6Yglz_HpPjYzfVEgnowYO5L4EjNR3buOu32Pw5a0SI.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/f6Yglz_HpPjYzfVEgnowYO5L4EjNR3buOu32Pw5a0SI.png"
         }
       }
     },
     {
-      "rank": 97,
+      "rank": 103,
+      "previousRank": 138,
+      "tag": "#YRPRPPUGJ",
+      "name": "صقر اليمن",
+      "expLevel": 272,
+      "builderBaseTrophies": 5660,
+      "trophies": 5660,
+      "clan": {
+        "tag": "#22JRL0Y2C",
+        "name": "ابطال صعدة",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/mFB6xc5lPvro-TR1fZxkhfNXVqsmnGFVW53uYwrNyd0.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/mFB6xc5lPvro-TR1fZxkhfNXVqsmnGFVW53uYwrNyd0.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/mFB6xc5lPvro-TR1fZxkhfNXVqsmnGFVW53uYwrNyd0.png"
+        }
+      }
+    },
+    {
+      "rank": 104,
       "previousRank": 93,
       "tag": "#QUCU8LRCY",
       "name": "火田角蔵/Kakuzooooo",
@@ -1710,49 +1844,31 @@
       }
     },
     {
-      "rank": 98,
+      "rank": 105,
+      "previousRank": 34,
+      "tag": "#P9C9GU9VR",
+      "name": "1st Kerala Boy⭐",
+      "expLevel": 247,
+      "builderBaseTrophies": 5658,
+      "trophies": 5658,
+      "clan": {
+        "tag": "#2VV92YGY",
+        "name": "KERALA",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/gNZA4Inm1E_blz_aOa5n1TiXonpe2hVmToBWA8Ebk6s.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/gNZA4Inm1E_blz_aOa5n1TiXonpe2hVmToBWA8Ebk6s.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/gNZA4Inm1E_blz_aOa5n1TiXonpe2hVmToBWA8Ebk6s.png"
+        }
+      }
+    },
+    {
+      "rank": 106,
       "previousRank": 94,
       "tag": "#PQYPULQC2",
       "name": "✨️Ahmed❤️",
       "expLevel": 223,
       "builderBaseTrophies": 5658,
       "trophies": 5658,
-      "clan": {
-        "tag": "#2CCRUQ2GL",
-        "name": "КАНАРЫ 2",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/2wTT1cmxO-hgK29Sd6t6BoMoHX3mhVxPBEC6Se5O_rc.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/2wTT1cmxO-hgK29Sd6t6BoMoHX3mhVxPBEC6Se5O_rc.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/2wTT1cmxO-hgK29Sd6t6BoMoHX3mhVxPBEC6Se5O_rc.png"
-        }
-      }
-    },
-    {
-      "rank": 99,
-      "previousRank": 116,
-      "tag": "#Y9YU02U2P",
-      "name": "DSM ♦️ MoHammeD",
-      "expLevel": 255,
-      "builderBaseTrophies": 5657,
-      "trophies": 5657,
-      "clan": {
-        "tag": "#2GLRY9V9U",
-        "name": "الدسم",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/fG8lVXQps8kelphi71OJGZcK53x_O9ibpAcw0XylqS4.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/fG8lVXQps8kelphi71OJGZcK53x_O9ibpAcw0XylqS4.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/fG8lVXQps8kelphi71OJGZcK53x_O9ibpAcw0XylqS4.png"
-        }
-      }
-    },
-    {
-      "rank": 100,
-      "previousRank": 96,
-      "tag": "#9VQY2J0Q9",
-      "name": "SURTASH.N",
-      "expLevel": 227,
-      "builderBaseTrophies": 5655,
-      "trophies": 5655,
       "clan": {
         "tag": "#9Y00Y0VU",
         "name": "OTTO’s Warriors",
@@ -1764,7 +1880,7 @@
       }
     },
     {
-      "rank": 101,
+      "rank": 107,
       "previousRank": 97,
       "tag": "#LR9QJQP8G",
       "name": "Cherry",
@@ -1782,7 +1898,43 @@
       }
     },
     {
-      "rank": 102,
+      "rank": 108,
+      "previousRank": 107,
+      "tag": "#QRPUUPJ22",
+      "name": "♦️Amir Dark♦️",
+      "expLevel": 225,
+      "builderBaseTrophies": 5652,
+      "trophies": 5652,
+      "clan": {
+        "tag": "#2QUQUGLQY",
+        "name": "♥BEST FRIND♥",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/2wTT1cmxO-hgK29Sd6t6BoMoHX3mhVxPBEC6Se5O_rc.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/2wTT1cmxO-hgK29Sd6t6BoMoHX3mhVxPBEC6Se5O_rc.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/2wTT1cmxO-hgK29Sd6t6BoMoHX3mhVxPBEC6Se5O_rc.png"
+        }
+      }
+    },
+    {
+      "rank": 109,
+      "previousRank": 53,
+      "tag": "#9PUY2009",
+      "name": "kanpeen",
+      "expLevel": 228,
+      "builderBaseTrophies": 5652,
+      "trophies": 5652,
+      "clan": {
+        "tag": "#2CQ8P2LUV",
+        "name": "ぬーん",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png"
+        }
+      }
+    },
+    {
+      "rank": 110,
       "previousRank": 105,
       "tag": "#PQURV280",
       "name": "Burger-Son",
@@ -1800,7 +1952,7 @@
       }
     },
     {
-      "rank": 103,
+      "rank": 111,
       "previousRank": 99,
       "tag": "#GRCYRCYPQ",
       "name": "panz preset",
@@ -1818,7 +1970,61 @@
       }
     },
     {
-      "rank": 104,
+      "rank": 112,
+      "previousRank": 926,
+      "tag": "#9RVCR8L8J",
+      "name": "︻╦̵̵͇̿̿̿̿╤─AFG",
+      "expLevel": 226,
+      "builderBaseTrophies": 5645,
+      "trophies": 5645,
+      "clan": {
+        "tag": "#2RUVQ2YP0",
+        "name": "⚜️King Cyrus ⚜️",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/ME2zZKXHLAsUcEryVdEE9zq7ZJXuOvauXXcC6FyKFMI.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/ME2zZKXHLAsUcEryVdEE9zq7ZJXuOvauXXcC6FyKFMI.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/ME2zZKXHLAsUcEryVdEE9zq7ZJXuOvauXXcC6FyKFMI.png"
+        }
+      }
+    },
+    {
+      "rank": 113,
+      "previousRank": 354,
+      "tag": "#GGQ0VJ2Q",
+      "name": "David Goggins",
+      "expLevel": 291,
+      "builderBaseTrophies": 5643,
+      "trophies": 5643,
+      "clan": {
+        "tag": "#2C88J898V",
+        "name": "Men Qazaq",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/DAt3F4VShTIS5aSa_I7FJ8uBZNw914CUaeoSAvN17Sc.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/DAt3F4VShTIS5aSa_I7FJ8uBZNw914CUaeoSAvN17Sc.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/DAt3F4VShTIS5aSa_I7FJ8uBZNw914CUaeoSAvN17Sc.png"
+        }
+      }
+    },
+    {
+      "rank": 114,
+      "previousRank": 57,
+      "tag": "#P992CL8CR",
+      "name": "7G$7G10J$17",
+      "expLevel": 271,
+      "builderBaseTrophies": 5642,
+      "trophies": 5642,
+      "clan": {
+        "tag": "#2GGQRG9YP",
+        "name": "Coffee Creme",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/CA5Wbb0u_guAvM00fbdx8qUclAK9Z-Wq09UZu6VEaIU.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/CA5Wbb0u_guAvM00fbdx8qUclAK9Z-Wq09UZu6VEaIU.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/CA5Wbb0u_guAvM00fbdx8qUclAK9Z-Wq09UZu6VEaIU.png"
+        }
+      }
+    },
+    {
+      "rank": 115,
       "previousRank": 102,
       "tag": "#9L2VUQRVP",
       "name": "Banshee",
@@ -1836,7 +2042,7 @@
       }
     },
     {
-      "rank": 105,
+      "rank": 116,
       "previousRank": 103,
       "tag": "#CYGRUGP8",
       "name": "1STAR 49% ★☆☆",
@@ -1854,7 +2060,7 @@
       }
     },
     {
-      "rank": 106,
+      "rank": 117,
       "previousRank": 104,
       "tag": "#GRL0U9LCV",
       "name": "✈️",
@@ -1872,7 +2078,7 @@
       }
     },
     {
-      "rank": 107,
+      "rank": 118,
       "previousRank": 106,
       "tag": "#9CRGRQJ9",
       "name": "Mugiwara",
@@ -1890,25 +2096,7 @@
       }
     },
     {
-      "rank": 108,
-      "previousRank": 107,
-      "tag": "#QRPUUPJ22",
-      "name": "♦️Amir Dark♦️",
-      "expLevel": 225,
-      "builderBaseTrophies": 5635,
-      "trophies": 5635,
-      "clan": {
-        "tag": "#2QUQUGLQY",
-        "name": "♥BEST FRIND♥",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/2wTT1cmxO-hgK29Sd6t6BoMoHX3mhVxPBEC6Se5O_rc.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/2wTT1cmxO-hgK29Sd6t6BoMoHX3mhVxPBEC6Se5O_rc.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/2wTT1cmxO-hgK29Sd6t6BoMoHX3mhVxPBEC6Se5O_rc.png"
-        }
-      }
-    },
-    {
-      "rank": 109,
+      "rank": 119,
       "previousRank": 108,
       "tag": "#8R8QCJJQ8",
       "name": "《\"miguelito\"》",
@@ -1918,25 +2106,7 @@
       "clan": null
     },
     {
-      "rank": 110,
-      "previousRank": 128,
-      "tag": "#808VCVUPR",
-      "name": "EOS ⚜ CN",
-      "expLevel": 255,
-      "builderBaseTrophies": 5634,
-      "trophies": 5634,
-      "clan": {
-        "tag": "#2VV92YGY",
-        "name": "KERALA",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/gNZA4Inm1E_blz_aOa5n1TiXonpe2hVmToBWA8Ebk6s.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/gNZA4Inm1E_blz_aOa5n1TiXonpe2hVmToBWA8Ebk6s.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/gNZA4Inm1E_blz_aOa5n1TiXonpe2hVmToBWA8Ebk6s.png"
-        }
-      }
-    },
-    {
-      "rank": 111,
+      "rank": 120,
       "previousRank": 109,
       "tag": "#P8CLUPJ0G",
       "name": "Eclipesin",
@@ -1954,7 +2124,7 @@
       }
     },
     {
-      "rank": 112,
+      "rank": 121,
       "previousRank": 110,
       "tag": "#G0U8G8QQ",
       "name": "P.E.K.K.A.M.A.N",
@@ -1972,7 +2142,25 @@
       }
     },
     {
-      "rank": 113,
+      "rank": 122,
+      "previousRank": 56,
+      "tag": "#G8RVJVVCJ",
+      "name": "solaiman007",
+      "expLevel": 233,
+      "builderBaseTrophies": 5632,
+      "trophies": 5632,
+      "clan": {
+        "tag": "#VY89PL9Y",
+        "name": "Indian champion",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png"
+        }
+      }
+    },
+    {
+      "rank": 123,
       "previousRank": 71,
       "tag": "#8PVLYGQLC",
       "name": "bubu",
@@ -1990,7 +2178,7 @@
       }
     },
     {
-      "rank": 114,
+      "rank": 124,
       "previousRank": 111,
       "tag": "#PVY9JJQRC",
       "name": "E❤️I✨Jihan✨✨✨✨",
@@ -2008,7 +2196,25 @@
       }
     },
     {
-      "rank": 115,
+      "rank": 125,
+      "previousRank": 160,
+      "tag": "#YRQ28Y0PV",
+      "name": "1zcedric",
+      "expLevel": 231,
+      "builderBaseTrophies": 5628,
+      "trophies": 5628,
+      "clan": {
+        "tag": "#2U9C9CL0J",
+        "name": "HAZ HAMBURG",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/yvbD84HLE0XXLeldiwkWCmSmZS6w_WIMNEZp6wxTACo.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/yvbD84HLE0XXLeldiwkWCmSmZS6w_WIMNEZp6wxTACo.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/yvbD84HLE0XXLeldiwkWCmSmZS6w_WIMNEZp6wxTACo.png"
+        }
+      }
+    },
+    {
+      "rank": 126,
       "previousRank": 112,
       "tag": "#L92VQJPRU",
       "name": "pyreneo",
@@ -2026,25 +2232,43 @@
       }
     },
     {
-      "rank": 116,
-      "previousRank": 135,
-      "tag": "#PRCR0PLC8",
-      "name": "wai",
-      "expLevel": 258,
+      "rank": 127,
+      "previousRank": 152,
+      "tag": "#LQV92LUQL",
+      "name": "GENDL 08",
+      "expLevel": 247,
       "builderBaseTrophies": 5627,
       "trophies": 5627,
       "clan": {
-        "tag": "#RVVULCCG",
-        "name": "TO THE TOP",
+        "tag": "#2R2C0VQY8",
+        "name": "TJK'LEGEN'S™",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/N0-0A9MU2iS84X0n4hDnN8as1kXz9wJCFcP30dnulT8.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/N0-0A9MU2iS84X0n4hDnN8as1kXz9wJCFcP30dnulT8.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/N0-0A9MU2iS84X0n4hDnN8as1kXz9wJCFcP30dnulT8.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/zCX8Brj9tIvPxhnb-i6N8DPYAfyWwXkPDzy1khMDFSA.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/zCX8Brj9tIvPxhnb-i6N8DPYAfyWwXkPDzy1khMDFSA.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/zCX8Brj9tIvPxhnb-i6N8DPYAfyWwXkPDzy1khMDFSA.png"
         }
       }
     },
     {
-      "rank": 117,
+      "rank": 128,
+      "previousRank": 136,
+      "tag": "#Q2P0PJG0C",
+      "name": "꧁☬Gia☆Bảo☬꧂",
+      "expLevel": 163,
+      "builderBaseTrophies": 5627,
+      "trophies": 5627,
+      "clan": {
+        "tag": "#2CYCYY200",
+        "name": "AE✅",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/X91gQHeyHWCUPhwYPK3sNfZ3QYEXxwXuS51ncyenkt0.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/X91gQHeyHWCUPhwYPK3sNfZ3QYEXxwXuS51ncyenkt0.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/X91gQHeyHWCUPhwYPK3sNfZ3QYEXxwXuS51ncyenkt0.png"
+        }
+      }
+    },
+    {
+      "rank": 129,
       "previousRank": 113,
       "tag": "#YJJL8JU80",
       "name": "✨失去ni的世界✨",
@@ -2062,7 +2286,25 @@
       }
     },
     {
-      "rank": 118,
+      "rank": 130,
+      "previousRank": 299,
+      "tag": "#Y2YQQ2Y8G",
+      "name": "Солнышко",
+      "expLevel": 254,
+      "builderBaseTrophies": 5626,
+      "trophies": 5626,
+      "clan": {
+        "tag": "#RGYP9CJG",
+        "name": "КАНАРЫ",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/2wTT1cmxO-hgK29Sd6t6BoMoHX3mhVxPBEC6Se5O_rc.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/2wTT1cmxO-hgK29Sd6t6BoMoHX3mhVxPBEC6Se5O_rc.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/2wTT1cmxO-hgK29Sd6t6BoMoHX3mhVxPBEC6Se5O_rc.png"
+        }
+      }
+    },
+    {
+      "rank": 131,
       "previousRank": 117,
       "tag": "#29G29GCQP",
       "name": "Setit",
@@ -2080,7 +2322,25 @@
       }
     },
     {
-      "rank": 119,
+      "rank": 132,
+      "previousRank": 116,
+      "tag": "#Y9YU02U2P",
+      "name": "DSM ♦️ MoHammeD",
+      "expLevel": 255,
+      "builderBaseTrophies": 5623,
+      "trophies": 5623,
+      "clan": {
+        "tag": "#2GLRY9V9U",
+        "name": "الدسم",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/fG8lVXQps8kelphi71OJGZcK53x_O9ibpAcw0XylqS4.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/fG8lVXQps8kelphi71OJGZcK53x_O9ibpAcw0XylqS4.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/fG8lVXQps8kelphi71OJGZcK53x_O9ibpAcw0XylqS4.png"
+        }
+      }
+    },
+    {
+      "rank": 133,
       "previousRank": 118,
       "tag": "#9J0GULLG2",
       "name": "HACHE !",
@@ -2098,13 +2358,13 @@
       }
     },
     {
-      "rank": 120,
+      "rank": 134,
       "previousRank": 121,
       "tag": "#8P0GJ800",
       "name": "Josueob",
       "expLevel": 276,
-      "builderBaseTrophies": 5621,
-      "trophies": 5621,
+      "builderBaseTrophies": 5620,
+      "trophies": 5620,
       "clan": {
         "tag": "#882PG9RV",
         "name": "AeternaeGloriae",
@@ -2116,25 +2376,7 @@
       }
     },
     {
-      "rank": 121,
-      "previousRank": 123,
-      "tag": "#222UG9JU0",
-      "name": "khashayar shah",
-      "expLevel": 258,
-      "builderBaseTrophies": 5620,
-      "trophies": 5620,
-      "clan": {
-        "tag": "#VY89PL9Y",
-        "name": "Indian champion",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png"
-        }
-      }
-    },
-    {
-      "rank": 122,
+      "rank": 135,
       "previousRank": 122,
       "tag": "#2UG9VV9PG",
       "name": "LICANCITO",
@@ -2152,7 +2394,25 @@
       }
     },
     {
-      "rank": 123,
+      "rank": 136,
+      "previousRank": 123,
+      "tag": "#222UG9JU0",
+      "name": "khashayar shah",
+      "expLevel": 258,
+      "builderBaseTrophies": 5620,
+      "trophies": 5620,
+      "clan": {
+        "tag": "#VY89PL9Y",
+        "name": "Indian champion",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png"
+        }
+      }
+    },
+    {
+      "rank": 137,
       "previousRank": 124,
       "tag": "#9VPYV2CPY",
       "name": "ķįńģ 007",
@@ -2170,7 +2430,7 @@
       }
     },
     {
-      "rank": 124,
+      "rank": 138,
       "previousRank": 126,
       "tag": "#9J09GJR0Q",
       "name": "легионер",
@@ -2188,25 +2448,7 @@
       }
     },
     {
-      "rank": 125,
-      "previousRank": 90,
-      "tag": "#LQ99UJLQ",
-      "name": "ll Mahonry ll ♤",
-      "expLevel": 245,
-      "builderBaseTrophies": 5618,
-      "trophies": 5618,
-      "clan": {
-        "tag": "#2G9LR8P08",
-        "name": "Caguamos",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png"
-        }
-      }
-    },
-    {
-      "rank": 126,
+      "rank": 139,
       "previousRank": 125,
       "tag": "#20UJ8U0CG",
       "name": "mapour",
@@ -2224,79 +2466,25 @@
       }
     },
     {
-      "rank": 127,
-      "previousRank": 160,
-      "tag": "#YRQ28Y0PV",
-      "name": "1zcedric",
-      "expLevel": 231,
-      "builderBaseTrophies": 5616,
-      "trophies": 5616,
+      "rank": 140,
+      "previousRank": 54,
+      "tag": "#2CYJJCLV9",
+      "name": "ADRIIIX",
+      "expLevel": 247,
+      "builderBaseTrophies": 5617,
+      "trophies": 5617,
       "clan": {
-        "tag": "#2U9C9CL0J",
-        "name": "HAZ HAMBURG",
+        "tag": "#2J8YL2P0Q",
+        "name": "MDO FRANCE #1",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/yvbD84HLE0XXLeldiwkWCmSmZS6w_WIMNEZp6wxTACo.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/yvbD84HLE0XXLeldiwkWCmSmZS6w_WIMNEZp6wxTACo.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/yvbD84HLE0XXLeldiwkWCmSmZS6w_WIMNEZp6wxTACo.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/TJym7cCGTNG5qjGnzZG0KjbFVLN7Pqx_-PU-KMgi94Q.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/TJym7cCGTNG5qjGnzZG0KjbFVLN7Pqx_-PU-KMgi94Q.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/TJym7cCGTNG5qjGnzZG0KjbFVLN7Pqx_-PU-KMgi94Q.png"
         }
       }
     },
     {
-      "rank": 128,
-      "previousRank": 53,
-      "tag": "#9PUY2009",
-      "name": "kanpeen",
-      "expLevel": 228,
-      "builderBaseTrophies": 5615,
-      "trophies": 5615,
-      "clan": {
-        "tag": "#2CQ8P2LUV",
-        "name": "ぬーん",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png"
-        }
-      }
-    },
-    {
-      "rank": 129,
-      "previousRank": 168,
-      "tag": "#QG0U0RGPQ",
-      "name": "Yurong",
-      "expLevel": 204,
-      "builderBaseTrophies": 5614,
-      "trophies": 5614,
-      "clan": {
-        "tag": "#RJVQULP2",
-        "name": "518james",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/OnyoVzsqn5OaD1w8kiki9N4Z_fVD5RkueWVuq1gkKiE.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/OnyoVzsqn5OaD1w8kiki9N4Z_fVD5RkueWVuq1gkKiE.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/OnyoVzsqn5OaD1w8kiki9N4Z_fVD5RkueWVuq1gkKiE.png"
-        }
-      }
-    },
-    {
-      "rank": 130,
-      "previousRank": 129,
-      "tag": "#YJ8V9LUVR",
-      "name": "ger 2.0",
-      "expLevel": 243,
-      "builderBaseTrophies": 5612,
-      "trophies": 5612,
-      "clan": {
-        "tag": "#YC9Y0JG",
-        "name": "LOS TEMPLARIOS",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/rza2YKMlvQI8fDLGm3suKAoMeyL0oKNIw0qtfV8KSBQ.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/rza2YKMlvQI8fDLGm3suKAoMeyL0oKNIw0qtfV8KSBQ.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/rza2YKMlvQI8fDLGm3suKAoMeyL0oKNIw0qtfV8KSBQ.png"
-        }
-      }
-    },
-    {
-      "rank": 131,
+      "rank": 141,
       "previousRank": 130,
       "tag": "#LCC9PLGRU",
       "name": "®KinG~IvaY®",
@@ -2314,7 +2502,7 @@
       }
     },
     {
-      "rank": 132,
+      "rank": 142,
       "previousRank": 195,
       "tag": "#LJ92UV802",
       "name": "⭐⭐Ms star...⭐⭐",
@@ -2332,61 +2520,61 @@
       }
     },
     {
-      "rank": 133,
-      "previousRank": 119,
-      "tag": "#980UGPGY",
-      "name": "BarneyPurplDino",
-      "expLevel": 242,
+      "rank": 143,
+      "previousRank": 148,
+      "tag": "#208P0PU9",
+      "name": "Spyros",
+      "expLevel": 288,
       "builderBaseTrophies": 5610,
       "trophies": 5610,
       "clan": {
-        "tag": "#YQUJLYVP",
-        "name": "Dark Eternal",
+        "tag": "#L0JUL2C0",
+        "name": "GREEK TITANS",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/VNKjK5xu_cPgeUdQqpuOzBgJQSF2ha0TdWlbgv3i5Bk.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/VNKjK5xu_cPgeUdQqpuOzBgJQSF2ha0TdWlbgv3i5Bk.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/VNKjK5xu_cPgeUdQqpuOzBgJQSF2ha0TdWlbgv3i5Bk.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/fO7W0PZBZDofV70rlDdRfVQ7DRks8icmxRViCh4SSA0.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/fO7W0PZBZDofV70rlDdRfVQ7DRks8icmxRViCh4SSA0.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/fO7W0PZBZDofV70rlDdRfVQ7DRks8icmxRViCh4SSA0.png"
         }
       }
     },
     {
-      "rank": 134,
-      "previousRank": 174,
-      "tag": "#2LPJYUCPQ",
-      "name": "TornadeGlaciale",
-      "expLevel": 249,
+      "rank": 144,
+      "previousRank": 198,
+      "tag": "#PQC28022G",
+      "name": "$Nafiz$",
+      "expLevel": 203,
       "builderBaseTrophies": 5608,
       "trophies": 5608,
       "clan": {
-        "tag": "#JPL00J8J",
-        "name": "APF donneurs",
+        "tag": "#2QQV8UVUU",
+        "name": "KURD",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/N0-0A9MU2iS84X0n4hDnN8as1kXz9wJCFcP30dnulT8.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/N0-0A9MU2iS84X0n4hDnN8as1kXz9wJCFcP30dnulT8.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/N0-0A9MU2iS84X0n4hDnN8as1kXz9wJCFcP30dnulT8.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png"
         }
       }
     },
     {
-      "rank": 135,
-      "previousRank": 132,
-      "tag": "#P92P208L0",
-      "name": "☔ѕᴍᴏᴋɪᴇ☔",
-      "expLevel": 242,
+      "rank": 145,
+      "previousRank": 394,
+      "tag": "#820GGUC0U",
+      "name": "Capten Jack",
+      "expLevel": 224,
       "builderBaseTrophies": 5607,
       "trophies": 5607,
       "clan": {
-        "tag": "#2VV92YGY",
-        "name": "KERALA",
+        "tag": "#2QYJ9JGP0",
+        "name": "warrior indo",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/gNZA4Inm1E_blz_aOa5n1TiXonpe2hVmToBWA8Ebk6s.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/gNZA4Inm1E_blz_aOa5n1TiXonpe2hVmToBWA8Ebk6s.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/gNZA4Inm1E_blz_aOa5n1TiXonpe2hVmToBWA8Ebk6s.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/gleInU799fdmj_-HlZa1CUqDbBhS2NwaV-5Of4g5ngs.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/gleInU799fdmj_-HlZa1CUqDbBhS2NwaV-5Of4g5ngs.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/gleInU799fdmj_-HlZa1CUqDbBhS2NwaV-5Of4g5ngs.png"
         }
       }
     },
     {
-      "rank": 136,
+      "rank": 146,
       "previousRank": 133,
       "tag": "#8VQ9LLRJG",
       "name": "$القناص $",
@@ -2404,7 +2592,25 @@
       }
     },
     {
-      "rank": 137,
+      "rank": 147,
+      "previousRank": 127,
+      "tag": "#2UJUQUR88",
+      "name": "不是早谢✨不想浪费time",
+      "expLevel": 221,
+      "builderBaseTrophies": 5606,
+      "trophies": 5606,
+      "clan": {
+        "tag": "#2JPUYRQUU",
+        "name": "111",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png"
+        }
+      }
+    },
+    {
+      "rank": 148,
       "previousRank": 134,
       "tag": "#2PJLQG2RP",
       "name": "Hamed fard",
@@ -2422,71 +2628,25 @@
       }
     },
     {
-      "rank": 138,
-      "previousRank": 81,
-      "tag": "#9CY0RGLGR",
-      "name": "thói đời",
-      "expLevel": 265,
+      "rank": 149,
+      "previousRank": 98,
+      "tag": "#PQGQ20RUU",
+      "name": "VN.HẢI TUỔI TRẺ",
+      "expLevel": 232,
       "builderBaseTrophies": 5604,
       "trophies": 5604,
       "clan": {
-        "tag": "#2QV9GPUQ",
-        "name": "VN Friend Legen",
+        "tag": "#2C8JG2JR2",
+        "name": "King 2Light",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/avJwnMOBHweX6g1iE8a0kxhNPjITwhEslCUjJsff4Dk.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/avJwnMOBHweX6g1iE8a0kxhNPjITwhEslCUjJsff4Dk.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/avJwnMOBHweX6g1iE8a0kxhNPjITwhEslCUjJsff4Dk.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/ODxgaw7m9h0kQQfjHHgszEFopYOF6E5pAFt8AQF8doQ.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/ODxgaw7m9h0kQQfjHHgszEFopYOF6E5pAFt8AQF8doQ.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/ODxgaw7m9h0kQQfjHHgszEFopYOF6E5pAFt8AQF8doQ.png"
         }
       }
     },
     {
-      "rank": 139,
-      "previousRank": 136,
-      "tag": "#Q2P0PJG0C",
-      "name": "꧁☬Gia☆Bảo☬꧂",
-      "expLevel": 163,
-      "builderBaseTrophies": 5604,
-      "trophies": 5604,
-      "clan": {
-        "tag": "#2CYCYY200",
-        "name": "AE✅",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/X91gQHeyHWCUPhwYPK3sNfZ3QYEXxwXuS51ncyenkt0.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/X91gQHeyHWCUPhwYPK3sNfZ3QYEXxwXuS51ncyenkt0.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/X91gQHeyHWCUPhwYPK3sNfZ3QYEXxwXuS51ncyenkt0.png"
-        }
-      }
-    },
-    {
-      "rank": 140,
-      "previousRank": 138,
-      "tag": "#YRPRPPUGJ",
-      "name": "صقر اليمن",
-      "expLevel": 272,
-      "builderBaseTrophies": 5602,
-      "trophies": 5602,
-      "clan": {
-        "tag": "#22JRL0Y2C",
-        "name": "ابطال صعدة",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/mFB6xc5lPvro-TR1fZxkhfNXVqsmnGFVW53uYwrNyd0.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/mFB6xc5lPvro-TR1fZxkhfNXVqsmnGFVW53uYwrNyd0.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/mFB6xc5lPvro-TR1fZxkhfNXVqsmnGFVW53uYwrNyd0.png"
-        }
-      }
-    },
-    {
-      "rank": 141,
-      "previousRank": 208,
-      "tag": "#GQ22LCG8P",
-      "name": "rain wash me",
-      "expLevel": 266,
-      "builderBaseTrophies": 5601,
-      "trophies": 5601,
-      "clan": null
-    },
-    {
-      "rank": 142,
+      "rank": 150,
       "previousRank": 139,
       "tag": "#GG0LY88RQ",
       "name": "pezdus",
@@ -2504,7 +2664,7 @@
       }
     },
     {
-      "rank": 143,
+      "rank": 151,
       "previousRank": 153,
       "tag": "#Y2LR2QY",
       "name": "Wg4ndalf",
@@ -2522,7 +2682,25 @@
       }
     },
     {
-      "rank": 144,
+      "rank": 152,
+      "previousRank": 156,
+      "tag": "#YR2RGP2PG",
+      "name": "عاشق مجنون",
+      "expLevel": 246,
+      "builderBaseTrophies": 5597,
+      "trophies": 5597,
+      "clan": {
+        "tag": "#22JRL0Y2C",
+        "name": "ابطال صعدة",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/mFB6xc5lPvro-TR1fZxkhfNXVqsmnGFVW53uYwrNyd0.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/mFB6xc5lPvro-TR1fZxkhfNXVqsmnGFVW53uYwrNyd0.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/mFB6xc5lPvro-TR1fZxkhfNXVqsmnGFVW53uYwrNyd0.png"
+        }
+      }
+    },
+    {
+      "rank": 153,
       "previousRank": 141,
       "tag": "#QC29JL8Q8",
       "name": "ALTHAFEYYYᵍᵒᵃᵗ",
@@ -2540,61 +2718,43 @@
       }
     },
     {
-      "rank": 145,
-      "previousRank": 127,
-      "tag": "#2UJUQUR88",
-      "name": "不是早谢✨不想浪费time",
-      "expLevel": 221,
+      "rank": 154,
+      "previousRank": 348,
+      "tag": "#YQRQLURGQ",
+      "name": "GG⚜️cocchamp2",
+      "expLevel": 255,
       "builderBaseTrophies": 5595,
       "trophies": 5595,
       "clan": {
-        "tag": "#2JPUYRQUU",
-        "name": "111",
+        "tag": "#2YL0U0VJR",
+        "name": "RedMoon",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/H39b_-WLZGtZVWQ0hqTkE-Tn2AaQnQWy_Iz4yBlvL0M.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/3BhL3JPqzF-UGhbY8ddbbBPbcrsPWSZ7jevXoRLzPqw.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/3BhL3JPqzF-UGhbY8ddbbBPbcrsPWSZ7jevXoRLzPqw.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/3BhL3JPqzF-UGhbY8ddbbBPbcrsPWSZ7jevXoRLzPqw.png"
         }
       }
     },
     {
-      "rank": 146,
-      "previousRank": 158,
-      "tag": "#LUJRGY8P2",
-      "name": "❤️ Bé Nguyệt ❤️",
-      "expLevel": 211,
-      "builderBaseTrophies": 5594,
-      "trophies": 5594,
+      "rank": 155,
+      "previousRank": 119,
+      "tag": "#980UGPGY",
+      "name": "BarneyPurplDino",
+      "expLevel": 242,
+      "builderBaseTrophies": 5590,
+      "trophies": 5590,
       "clan": {
-        "tag": "#2QQV8UVUU",
-        "name": "KURD",
+        "tag": "#YQUJLYVP",
+        "name": "Dark Eternal",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/VNKjK5xu_cPgeUdQqpuOzBgJQSF2ha0TdWlbgv3i5Bk.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/VNKjK5xu_cPgeUdQqpuOzBgJQSF2ha0TdWlbgv3i5Bk.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/VNKjK5xu_cPgeUdQqpuOzBgJQSF2ha0TdWlbgv3i5Bk.png"
         }
       }
     },
     {
-      "rank": 147,
-      "previousRank": 299,
-      "tag": "#Y2YQQ2Y8G",
-      "name": "Солнышко",
-      "expLevel": 254,
-      "builderBaseTrophies": 5591,
-      "trophies": 5591,
-      "clan": {
-        "tag": "#RGYP9CJG",
-        "name": "КАНАРЫ",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/2wTT1cmxO-hgK29Sd6t6BoMoHX3mhVxPBEC6Se5O_rc.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/2wTT1cmxO-hgK29Sd6t6BoMoHX3mhVxPBEC6Se5O_rc.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/2wTT1cmxO-hgK29Sd6t6BoMoHX3mhVxPBEC6Se5O_rc.png"
-        }
-      }
-    },
-    {
-      "rank": 148,
+      "rank": 156,
       "previousRank": 149,
       "tag": "#Q02VGLUV",
       "name": "ViRuS_eYin",
@@ -2612,79 +2772,79 @@
       }
     },
     {
-      "rank": 149,
-      "previousRank": 144,
-      "tag": "#RYYV8PJR",
-      "name": "DaanB",
-      "expLevel": 246,
+      "rank": 157,
+      "previousRank": 209,
+      "tag": "#2LCYGU9J9",
+      "name": "사시스세소",
+      "expLevel": 276,
+      "builderBaseTrophies": 5584,
+      "trophies": 5584,
+      "clan": {
+        "tag": "#VY89PL9Y",
+        "name": "Indian champion",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png"
+        }
+      }
+    },
+    {
+      "rank": 158,
+      "previousRank": 191,
+      "tag": "#J09QY0GL",
+      "name": "작은하나",
+      "expLevel": 251,
       "builderBaseTrophies": 5582,
       "trophies": 5582,
       "clan": {
-        "tag": "#2CUGPYUUJ",
-        "name": "RoyalGhostsNano",
+        "tag": "#2PPYRQJUG",
+        "name": "우주먼지",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/V9sdlbwA810p3b0hUrucW4I8kdnzGqLTwbELx1KBMgQ.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/V9sdlbwA810p3b0hUrucW4I8kdnzGqLTwbELx1KBMgQ.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/V9sdlbwA810p3b0hUrucW4I8kdnzGqLTwbELx1KBMgQ.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/f6Yglz_HpPjYzfVEgnowYO5L4EjNR3buOu32Pw5a0SI.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/f6Yglz_HpPjYzfVEgnowYO5L4EjNR3buOu32Pw5a0SI.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/f6Yglz_HpPjYzfVEgnowYO5L4EjNR3buOu32Pw5a0SI.png"
         }
       }
     },
     {
-      "rank": 150,
-      "previousRank": 277,
-      "tag": "#PGLVVVVP2",
-      "name": "Johnny's",
-      "expLevel": 205,
+      "rank": 159,
+      "previousRank": 135,
+      "tag": "#PRCR0PLC8",
+      "name": "wai",
+      "expLevel": 258,
       "builderBaseTrophies": 5580,
       "trophies": 5580,
       "clan": {
-        "tag": "#2PU9YPLUR",
-        "name": "Greek Builders",
+        "tag": "#RVVULCCG",
+        "name": "TO THE TOP",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/Fr1cJxCfrPUoy1LKd2zp2_FUx7dI6IEDIqUpaENNGy8.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/Fr1cJxCfrPUoy1LKd2zp2_FUx7dI6IEDIqUpaENNGy8.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/Fr1cJxCfrPUoy1LKd2zp2_FUx7dI6IEDIqUpaENNGy8.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/N0-0A9MU2iS84X0n4hDnN8as1kXz9wJCFcP30dnulT8.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/N0-0A9MU2iS84X0n4hDnN8as1kXz9wJCFcP30dnulT8.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/N0-0A9MU2iS84X0n4hDnN8as1kXz9wJCFcP30dnulT8.png"
         }
       }
     },
     {
-      "rank": 151,
-      "previousRank": 98,
-      "tag": "#PQGQ20RUU",
-      "name": "VN.HẢI TUỔI TRẺ",
-      "expLevel": 232,
+      "rank": 160,
+      "previousRank": 182,
+      "tag": "#QRQ0VRQP2",
+      "name": "ViRuS",
+      "expLevel": 243,
       "builderBaseTrophies": 5578,
       "trophies": 5578,
       "clan": {
-        "tag": "#2C8JG2JR2",
-        "name": "King 2Light",
+        "tag": "#Y9GGL8GV",
+        "name": "mitbbs9",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/ODxgaw7m9h0kQQfjHHgszEFopYOF6E5pAFt8AQF8doQ.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/ODxgaw7m9h0kQQfjHHgszEFopYOF6E5pAFt8AQF8doQ.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/ODxgaw7m9h0kQQfjHHgszEFopYOF6E5pAFt8AQF8doQ.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/xxgxQ7psaG0LhvfyfX4hH59EAcXx2tlxOAGkWV33WOs.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/xxgxQ7psaG0LhvfyfX4hH59EAcXx2tlxOAGkWV33WOs.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/xxgxQ7psaG0LhvfyfX4hH59EAcXx2tlxOAGkWV33WOs.png"
         }
       }
     },
     {
-      "rank": 152,
-      "previousRank": 142,
-      "tag": "#LJGCR20YY",
-      "name": "king",
-      "expLevel": 233,
-      "builderBaseTrophies": 5576,
-      "trophies": 5576,
-      "clan": {
-        "tag": "#2RPGG8L89",
-        "name": "ˢᴸFROZEN FLAMES",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/g-68O8l0KWA22W__XU5zHEAXhmpqchdzRma_n5Hpdi0.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/g-68O8l0KWA22W__XU5zHEAXhmpqchdzRma_n5Hpdi0.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/g-68O8l0KWA22W__XU5zHEAXhmpqchdzRma_n5Hpdi0.png"
-        }
-      }
-    },
-    {
-      "rank": 153,
+      "rank": 161,
       "previousRank": 145,
       "tag": "#9UQ2U2YYL",
       "name": "sreenu",
@@ -2702,35 +2862,7 @@
       }
     },
     {
-      "rank": 154,
-      "previousRank": 290,
-      "tag": "#GQCP89QUU",
-      "name": "ÖZBEKISTAN_23",
-      "expLevel": 203,
-      "builderBaseTrophies": 5576,
-      "trophies": 5576,
-      "clan": {
-        "tag": "#2VV92YGY",
-        "name": "KERALA",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/gNZA4Inm1E_blz_aOa5n1TiXonpe2hVmToBWA8Ebk6s.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/gNZA4Inm1E_blz_aOa5n1TiXonpe2hVmToBWA8Ebk6s.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/gNZA4Inm1E_blz_aOa5n1TiXonpe2hVmToBWA8Ebk6s.png"
-        }
-      }
-    },
-    {
-      "rank": 155,
-      "previousRank": 114,
-      "tag": "#8U0J00JQ",
-      "name": "Ruthles Fighter",
-      "expLevel": 242,
-      "builderBaseTrophies": 5575,
-      "trophies": 5575,
-      "clan": null
-    },
-    {
-      "rank": 156,
+      "rank": 162,
       "previousRank": 146,
       "tag": "#RUCQJGY9",
       "name": "ALI",
@@ -2748,7 +2880,7 @@
       }
     },
     {
-      "rank": 157,
+      "rank": 163,
       "previousRank": 147,
       "tag": "#Q2QPGU8UR",
       "name": "HELL.BOY",
@@ -2766,7 +2898,25 @@
       }
     },
     {
-      "rank": 158,
+      "rank": 164,
+      "previousRank": 132,
+      "tag": "#P92P208L0",
+      "name": "☔ѕᴍᴏᴋɪᴇ☔",
+      "expLevel": 242,
+      "builderBaseTrophies": 5570,
+      "trophies": 5570,
+      "clan": {
+        "tag": "#2VV92YGY",
+        "name": "KERALA",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/gNZA4Inm1E_blz_aOa5n1TiXonpe2hVmToBWA8Ebk6s.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/gNZA4Inm1E_blz_aOa5n1TiXonpe2hVmToBWA8Ebk6s.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/gNZA4Inm1E_blz_aOa5n1TiXonpe2hVmToBWA8Ebk6s.png"
+        }
+      }
+    },
+    {
+      "rank": 165,
       "previousRank": 150,
       "tag": "#2QG2J8GV9",
       "name": "ARC⚡vitecom01",
@@ -2784,85 +2934,49 @@
       }
     },
     {
-      "rank": 159,
-      "previousRank": 164,
-      "tag": "#9G2VJU99P",
-      "name": "ＰＲＯＦＥＳＳＩＯＮＡＬ™",
-      "expLevel": 250,
-      "builderBaseTrophies": 5569,
-      "trophies": 5569,
-      "clan": {
-        "tag": "#2QQV8UVUU",
-        "name": "KURD",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png"
-        }
-      }
-    },
-    {
-      "rank": 160,
-      "previousRank": 152,
-      "tag": "#LQV92LUQL",
-      "name": "GENDL 08",
-      "expLevel": 247,
+      "rank": 166,
+      "previousRank": 290,
+      "tag": "#GQCP89QUU",
+      "name": "ÖZBEKISTAN_23",
+      "expLevel": 203,
       "builderBaseTrophies": 5568,
       "trophies": 5568,
       "clan": {
-        "tag": "#2R2C0VQY8",
-        "name": "TJK'LEGEN'S™",
+        "tag": "#2VV92YGY",
+        "name": "KERALA",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/zCX8Brj9tIvPxhnb-i6N8DPYAfyWwXkPDzy1khMDFSA.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/zCX8Brj9tIvPxhnb-i6N8DPYAfyWwXkPDzy1khMDFSA.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/zCX8Brj9tIvPxhnb-i6N8DPYAfyWwXkPDzy1khMDFSA.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/gNZA4Inm1E_blz_aOa5n1TiXonpe2hVmToBWA8Ebk6s.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/gNZA4Inm1E_blz_aOa5n1TiXonpe2hVmToBWA8Ebk6s.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/gNZA4Inm1E_blz_aOa5n1TiXonpe2hVmToBWA8Ebk6s.png"
         }
       }
     },
     {
-      "rank": 161,
-      "previousRank": 148,
-      "tag": "#208P0PU9",
-      "name": "Spyros",
-      "expLevel": 288,
-      "builderBaseTrophies": 5560,
-      "trophies": 5560,
+      "rank": 167,
+      "previousRank": 142,
+      "tag": "#LJGCR20YY",
+      "name": "king",
+      "expLevel": 233,
+      "builderBaseTrophies": 5564,
+      "trophies": 5564,
       "clan": {
-        "tag": "#L0JUL2C0",
-        "name": "GREEK TITANS",
+        "tag": "#2RPGG8L89",
+        "name": "ˢᴸFROZEN FLAMES",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/fO7W0PZBZDofV70rlDdRfVQ7DRks8icmxRViCh4SSA0.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/fO7W0PZBZDofV70rlDdRfVQ7DRks8icmxRViCh4SSA0.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/fO7W0PZBZDofV70rlDdRfVQ7DRks8icmxRViCh4SSA0.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/g-68O8l0KWA22W__XU5zHEAXhmpqchdzRma_n5Hpdi0.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/g-68O8l0KWA22W__XU5zHEAXhmpqchdzRma_n5Hpdi0.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/g-68O8l0KWA22W__XU5zHEAXhmpqchdzRma_n5Hpdi0.png"
         }
       }
     },
     {
-      "rank": 162,
-      "previousRank": 188,
-      "tag": "#Q99YVCVVL",
-      "name": "Venom",
-      "expLevel": 241,
-      "builderBaseTrophies": 5560,
-      "trophies": 5560,
-      "clan": {
-        "tag": "#2J2CV2GRC",
-        "name": "M I A M I",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/C7XKVZnPspVnVM_wtUWvqdNEj8ot-WoADUWeu6PL_z0.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/C7XKVZnPspVnVM_wtUWvqdNEj8ot-WoADUWeu6PL_z0.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/C7XKVZnPspVnVM_wtUWvqdNEj8ot-WoADUWeu6PL_z0.png"
-        }
-      }
-    },
-    {
-      "rank": 163,
+      "rank": 168,
       "previousRank": 154,
       "tag": "#YQY90PJQG",
       "name": "Bando",
       "expLevel": 232,
-      "builderBaseTrophies": 5557,
-      "trophies": 5557,
+      "builderBaseTrophies": 5564,
+      "trophies": 5564,
       "clan": {
         "tag": "#2RC28RQ88",
         "name": "The Creators",
@@ -2874,49 +2988,59 @@
       }
     },
     {
-      "rank": 164,
-      "previousRank": 155,
-      "tag": "#PGVQUCRL8",
-      "name": "E❤️I✨Jihan✨✨✨",
-      "expLevel": 271,
-      "builderBaseTrophies": 5555,
-      "trophies": 5555,
+      "rank": 169,
+      "previousRank": 114,
+      "tag": "#8U0J00JQ",
+      "name": "Ruthles Fighter",
+      "expLevel": 242,
+      "builderBaseTrophies": 5564,
+      "trophies": 5564,
+      "clan": null
+    },
+    {
+      "rank": 170,
+      "previousRank": 188,
+      "tag": "#Q99YVCVVL",
+      "name": "Venom",
+      "expLevel": 241,
+      "builderBaseTrophies": 5562,
+      "trophies": 5562,
       "clan": {
-        "tag": "#2YP9V0GY8",
-        "name": "INDO CLAN",
+        "tag": "#2J2CV2GRC",
+        "name": "M I A M I",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/gleInU799fdmj_-HlZa1CUqDbBhS2NwaV-5Of4g5ngs.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/gleInU799fdmj_-HlZa1CUqDbBhS2NwaV-5Of4g5ngs.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/gleInU799fdmj_-HlZa1CUqDbBhS2NwaV-5Of4g5ngs.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/C7XKVZnPspVnVM_wtUWvqdNEj8ot-WoADUWeu6PL_z0.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/C7XKVZnPspVnVM_wtUWvqdNEj8ot-WoADUWeu6PL_z0.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/C7XKVZnPspVnVM_wtUWvqdNEj8ot-WoADUWeu6PL_z0.png"
         }
       }
     },
     {
-      "rank": 165,
-      "previousRank": 156,
-      "tag": "#YR2RGP2PG",
-      "name": "عاشق مجنون",
+      "rank": 171,
+      "previousRank": 144,
+      "tag": "#RYYV8PJR",
+      "name": "DaanB",
       "expLevel": 246,
-      "builderBaseTrophies": 5555,
-      "trophies": 5555,
+      "builderBaseTrophies": 5561,
+      "trophies": 5561,
       "clan": {
-        "tag": "#22JRL0Y2C",
-        "name": "ابطال صعدة",
+        "tag": "#2YL0RQL8J",
+        "name": "RoyalGhosts2",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/mFB6xc5lPvro-TR1fZxkhfNXVqsmnGFVW53uYwrNyd0.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/mFB6xc5lPvro-TR1fZxkhfNXVqsmnGFVW53uYwrNyd0.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/mFB6xc5lPvro-TR1fZxkhfNXVqsmnGFVW53uYwrNyd0.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/V9sdlbwA810p3b0hUrucW4I8kdnzGqLTwbELx1KBMgQ.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/V9sdlbwA810p3b0hUrucW4I8kdnzGqLTwbELx1KBMgQ.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/V9sdlbwA810p3b0hUrucW4I8kdnzGqLTwbELx1KBMgQ.png"
         }
       }
     },
     {
-      "rank": 166,
+      "rank": 172,
       "previousRank": 159,
       "tag": "#Q2VJ988QP",
       "name": "Qaytmasbek",
       "expLevel": 231,
-      "builderBaseTrophies": 5551,
-      "trophies": 5551,
+      "builderBaseTrophies": 5560,
+      "trophies": 5560,
       "clan": {
         "tag": "#88JCRQR0",
         "name": "Qarshi City",
@@ -2928,13 +3052,31 @@
       }
     },
     {
-      "rank": 167,
+      "rank": 173,
+      "previousRank": 174,
+      "tag": "#2LPJYUCPQ",
+      "name": "TornadeGlaciale",
+      "expLevel": 249,
+      "builderBaseTrophies": 5560,
+      "trophies": 5560,
+      "clan": {
+        "tag": "#JPL00J8J",
+        "name": "APF donneurs",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/N0-0A9MU2iS84X0n4hDnN8as1kXz9wJCFcP30dnulT8.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/N0-0A9MU2iS84X0n4hDnN8as1kXz9wJCFcP30dnulT8.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/N0-0A9MU2iS84X0n4hDnN8as1kXz9wJCFcP30dnulT8.png"
+        }
+      }
+    },
+    {
+      "rank": 174,
       "previousRank": 244,
       "tag": "#PV0CPVVRR",
       "name": "Tường",
       "expLevel": 258,
-      "builderBaseTrophies": 5546,
-      "trophies": 5546,
+      "builderBaseTrophies": 5557,
+      "trophies": 5557,
       "clan": {
         "tag": "#2RPL29JV2",
         "name": "Hắc long war 2",
@@ -2946,85 +3088,13 @@
       }
     },
     {
-      "rank": 168,
-      "previousRank": 177,
-      "tag": "#YP0LLCJ2V",
-      "name": "Jeet Chaudhary",
-      "expLevel": 237,
-      "builderBaseTrophies": 5546,
-      "trophies": 5546,
-      "clan": {
-        "tag": "#2RUVQ2YP0",
-        "name": "⚜️King Cyrus ⚜️",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/ME2zZKXHLAsUcEryVdEE9zq7ZJXuOvauXXcC6FyKFMI.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/ME2zZKXHLAsUcEryVdEE9zq7ZJXuOvauXXcC6FyKFMI.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/ME2zZKXHLAsUcEryVdEE9zq7ZJXuOvauXXcC6FyKFMI.png"
-        }
-      }
-    },
-    {
-      "rank": 169,
-      "previousRank": 191,
-      "tag": "#J09QY0GL",
-      "name": "작은하나",
-      "expLevel": 251,
-      "builderBaseTrophies": 5544,
-      "trophies": 5544,
-      "clan": {
-        "tag": "#2PPYRQJUG",
-        "name": "우주먼지",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/f6Yglz_HpPjYzfVEgnowYO5L4EjNR3buOu32Pw5a0SI.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/f6Yglz_HpPjYzfVEgnowYO5L4EjNR3buOu32Pw5a0SI.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/f6Yglz_HpPjYzfVEgnowYO5L4EjNR3buOu32Pw5a0SI.png"
-        }
-      }
-    },
-    {
-      "rank": 170,
-      "previousRank": 207,
-      "tag": "#YYJ9UCY9V",
-      "name": "LORD MOHAMAD",
-      "expLevel": 222,
-      "builderBaseTrophies": 5542,
-      "trophies": 5542,
-      "clan": {
-        "tag": "#VY09G2V9",
-        "name": "رفیق باشی فداتم",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/SZyyo2SBpCN-7_FAVnHWd58sx2an7S3wU3Kopjsg3RQ.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/SZyyo2SBpCN-7_FAVnHWd58sx2an7S3wU3Kopjsg3RQ.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/SZyyo2SBpCN-7_FAVnHWd58sx2an7S3wU3Kopjsg3RQ.png"
-        }
-      }
-    },
-    {
-      "rank": 171,
-      "previousRank": 101,
-      "tag": "#P922Y2Q8J",
-      "name": "AnemiA",
-      "expLevel": 231,
-      "builderBaseTrophies": 5541,
-      "trophies": 5541,
-      "clan": {
-        "tag": "#2YP9V0GY8",
-        "name": "INDO CLAN",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/gleInU799fdmj_-HlZa1CUqDbBhS2NwaV-5Of4g5ngs.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/gleInU799fdmj_-HlZa1CUqDbBhS2NwaV-5Of4g5ngs.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/gleInU799fdmj_-HlZa1CUqDbBhS2NwaV-5Of4g5ngs.png"
-        }
-      }
-    },
-    {
-      "rank": 172,
+      "rank": 175,
       "previousRank": 241,
       "tag": "#9GUYVVJY",
       "name": "Arman/Mcduffy",
       "expLevel": 264,
-      "builderBaseTrophies": 5540,
-      "trophies": 5540,
+      "builderBaseTrophies": 5556,
+      "trophies": 5556,
       "clan": {
         "tag": "#2JLR92J9R",
         "name": "Legend's Force2",
@@ -3036,7 +3106,133 @@
       }
     },
     {
-      "rank": 173,
+      "rank": 176,
+      "previousRank": 215,
+      "tag": "#QYUR9LRQQ",
+      "name": "bmw m8",
+      "expLevel": 225,
+      "builderBaseTrophies": 5552,
+      "trophies": 5552,
+      "clan": {
+        "tag": "#VY89PL9Y",
+        "name": "Indian champion",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png"
+        }
+      }
+    },
+    {
+      "rank": 177,
+      "previousRank": 164,
+      "tag": "#9G2VJU99P",
+      "name": "ＰＲＯＦＥＳＳＩＯＮＡＬ™",
+      "expLevel": 250,
+      "builderBaseTrophies": 5548,
+      "trophies": 5548,
+      "clan": {
+        "tag": "#2QQV8UVUU",
+        "name": "KURD",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/Z5FkVNSvEz6tulz3ldKEAZNEGh_Ho8s6blA3PwvPSEo.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/Z5FkVNSvEz6tulz3ldKEAZNEGh_Ho8s6blA3PwvPSEo.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/Z5FkVNSvEz6tulz3ldKEAZNEGh_Ho8s6blA3PwvPSEo.png"
+        }
+      }
+    },
+    {
+      "rank": 178,
+      "previousRank": 728,
+      "tag": "#9CC8Q90CV",
+      "name": "Nariman",
+      "expLevel": 261,
+      "builderBaseTrophies": 5546,
+      "trophies": 5546,
+      "clan": {
+        "tag": "#2C88J898V",
+        "name": "Men Qazaq",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/DAt3F4VShTIS5aSa_I7FJ8uBZNw914CUaeoSAvN17Sc.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/DAt3F4VShTIS5aSa_I7FJ8uBZNw914CUaeoSAvN17Sc.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/DAt3F4VShTIS5aSa_I7FJ8uBZNw914CUaeoSAvN17Sc.png"
+        }
+      }
+    },
+    {
+      "rank": 179,
+      "previousRank": 177,
+      "tag": "#YP0LLCJ2V",
+      "name": "Jeet Chaudhary",
+      "expLevel": 237,
+      "builderBaseTrophies": 5544,
+      "trophies": 5544,
+      "clan": {
+        "tag": "#2RUVQ2YP0",
+        "name": "⚜️King Cyrus ⚜️",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/ME2zZKXHLAsUcEryVdEE9zq7ZJXuOvauXXcC6FyKFMI.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/ME2zZKXHLAsUcEryVdEE9zq7ZJXuOvauXXcC6FyKFMI.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/ME2zZKXHLAsUcEryVdEE9zq7ZJXuOvauXXcC6FyKFMI.png"
+        }
+      }
+    },
+    {
+      "rank": 180,
+      "previousRank": 155,
+      "tag": "#PGVQUCRL8",
+      "name": "E❤️I✨Jihan✨✨✨",
+      "expLevel": 271,
+      "builderBaseTrophies": 5542,
+      "trophies": 5542,
+      "clan": {
+        "tag": "#2YP9V0GY8",
+        "name": "INDO CLAN",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/gleInU799fdmj_-HlZa1CUqDbBhS2NwaV-5Of4g5ngs.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/gleInU799fdmj_-HlZa1CUqDbBhS2NwaV-5Of4g5ngs.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/gleInU799fdmj_-HlZa1CUqDbBhS2NwaV-5Of4g5ngs.png"
+        }
+      }
+    },
+    {
+      "rank": 181,
+      "previousRank": 161,
+      "tag": "#L2JQ8LQL9",
+      "name": "Mad arrow",
+      "expLevel": 239,
+      "builderBaseTrophies": 5541,
+      "trophies": 5541,
+      "clan": {
+        "tag": "#2CUJRU202",
+        "name": "Mine",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/fO7W0PZBZDofV70rlDdRfVQ7DRks8icmxRViCh4SSA0.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/fO7W0PZBZDofV70rlDdRfVQ7DRks8icmxRViCh4SSA0.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/fO7W0PZBZDofV70rlDdRfVQ7DRks8icmxRViCh4SSA0.png"
+        }
+      }
+    },
+    {
+      "rank": 182,
+      "previousRank": 621,
+      "tag": "#20VGRQRRL",
+      "name": "LORD TiTAN",
+      "expLevel": 258,
+      "builderBaseTrophies": 5540,
+      "trophies": 5540,
+      "clan": {
+        "tag": "#VY09G2V9",
+        "name": "رفیق باشی فداتم",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/SZyyo2SBpCN-7_FAVnHWd58sx2an7S3wU3Kopjsg3RQ.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/SZyyo2SBpCN-7_FAVnHWd58sx2an7S3wU3Kopjsg3RQ.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/SZyyo2SBpCN-7_FAVnHWd58sx2an7S3wU3Kopjsg3RQ.png"
+        }
+      }
+    },
+    {
+      "rank": 183,
       "previousRank": 162,
       "tag": "#G0RGRQPL0",
       "name": "Hansel",
@@ -3054,7 +3250,25 @@
       }
     },
     {
-      "rank": 174,
+      "rank": 184,
+      "previousRank": 207,
+      "tag": "#YYJ9UCY9V",
+      "name": "LORD MOHAMAD",
+      "expLevel": 222,
+      "builderBaseTrophies": 5537,
+      "trophies": 5537,
+      "clan": {
+        "tag": "#VY09G2V9",
+        "name": "رفیق باشی فداتم",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/SZyyo2SBpCN-7_FAVnHWd58sx2an7S3wU3Kopjsg3RQ.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/SZyyo2SBpCN-7_FAVnHWd58sx2an7S3wU3Kopjsg3RQ.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/SZyyo2SBpCN-7_FAVnHWd58sx2an7S3wU3Kopjsg3RQ.png"
+        }
+      }
+    },
+    {
+      "rank": 185,
       "previousRank": 166,
       "tag": "#GQJJVYRP8",
       "name": "YUYOGA YTB",
@@ -3072,43 +3286,61 @@
       }
     },
     {
-      "rank": 175,
-      "previousRank": 348,
-      "tag": "#YQRQLURGQ",
-      "name": "GG⚜️cocchamp2",
-      "expLevel": 255,
+      "rank": 186,
+      "previousRank": 205,
+      "tag": "#8PJ90Y2CQ",
+      "name": "redex5",
+      "expLevel": 232,
+      "builderBaseTrophies": 5535,
+      "trophies": 5535,
+      "clan": {
+        "tag": "#VC2URJYP",
+        "name": "The assassins",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/8EQBE6OT2lO2k7IAB6UnIZFU_duNd9iJG0kSvlZHi4Y.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/8EQBE6OT2lO2k7IAB6UnIZFU_duNd9iJG0kSvlZHi4Y.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/8EQBE6OT2lO2k7IAB6UnIZFU_duNd9iJG0kSvlZHi4Y.png"
+        }
+      }
+    },
+    {
+      "rank": 187,
+      "previousRank": 277,
+      "tag": "#PGLVVVVP2",
+      "name": "Johnny's",
+      "expLevel": 205,
+      "builderBaseTrophies": 5534,
+      "trophies": 5534,
+      "clan": {
+        "tag": "#2PU9YPLUR",
+        "name": "Greek Builders",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/Fr1cJxCfrPUoy1LKd2zp2_FUx7dI6IEDIqUpaENNGy8.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/Fr1cJxCfrPUoy1LKd2zp2_FUx7dI6IEDIqUpaENNGy8.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/Fr1cJxCfrPUoy1LKd2zp2_FUx7dI6IEDIqUpaENNGy8.png"
+        }
+      }
+    },
+    {
+      "rank": 188,
+      "previousRank": 341,
+      "tag": "#9ULRJUVRP",
+      "name": "²³/⁰²/¹⁸HRIDOY❤",
+      "expLevel": 175,
       "builderBaseTrophies": 5532,
       "trophies": 5532,
       "clan": {
-        "tag": "#2YL0U0VJR",
-        "name": "RedMoon",
+        "tag": "#2QQV8UVUU",
+        "name": "KURD",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/3BhL3JPqzF-UGhbY8ddbbBPbcrsPWSZ7jevXoRLzPqw.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/3BhL3JPqzF-UGhbY8ddbbBPbcrsPWSZ7jevXoRLzPqw.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/3BhL3JPqzF-UGhbY8ddbbBPbcrsPWSZ7jevXoRLzPqw.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/0mIIvT1qMEwyYZIFEWCcGSfI0L3yixIp9ZlMPnZpHXg.png"
         }
       }
     },
     {
-      "rank": 176,
-      "previousRank": 210,
-      "tag": "#9Q8UU9GQ",
-      "name": "Hossein_ZN",
-      "expLevel": 260,
-      "builderBaseTrophies": 5531,
-      "trophies": 5531,
-      "clan": {
-        "tag": "#JC0PU0RQ",
-        "name": "امپراطوران",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/plY4H-lsOapFoPrOTbanC9uigjCVJnvc0Oaa1x4Pltw.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/plY4H-lsOapFoPrOTbanC9uigjCVJnvc0Oaa1x4Pltw.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/plY4H-lsOapFoPrOTbanC9uigjCVJnvc0Oaa1x4Pltw.png"
-        }
-      }
-    },
-    {
-      "rank": 177,
+      "rank": 189,
       "previousRank": 169,
       "tag": "#P89LQY0YL",
       "name": "KURDSTAN",
@@ -3126,25 +3358,25 @@
       }
     },
     {
-      "rank": 178,
-      "previousRank": 170,
-      "tag": "#YQ82R8PLJ",
-      "name": "الوحش المفترس",
-      "expLevel": 252,
+      "rank": 190,
+      "previousRank": 259,
+      "tag": "#2RR80PLR",
+      "name": "Sp6men",
+      "expLevel": 285,
       "builderBaseTrophies": 5530,
       "trophies": 5530,
       "clan": {
-        "tag": "#22JRL0Y2C",
-        "name": "ابطال صعدة",
+        "tag": "#2GRUGJ9GL",
+        "name": "FIREWORK RUSH",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/mFB6xc5lPvro-TR1fZxkhfNXVqsmnGFVW53uYwrNyd0.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/mFB6xc5lPvro-TR1fZxkhfNXVqsmnGFVW53uYwrNyd0.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/mFB6xc5lPvro-TR1fZxkhfNXVqsmnGFVW53uYwrNyd0.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/C7XKVZnPspVnVM_wtUWvqdNEj8ot-WoADUWeu6PL_z0.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/C7XKVZnPspVnVM_wtUWvqdNEj8ot-WoADUWeu6PL_z0.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/C7XKVZnPspVnVM_wtUWvqdNEj8ot-WoADUWeu6PL_z0.png"
         }
       }
     },
     {
-      "rank": 179,
+      "rank": 191,
       "previousRank": 172,
       "tag": "#GPCLPJRVJ",
       "name": "Beka KGZ",
@@ -3162,61 +3394,97 @@
       }
     },
     {
-      "rank": 180,
-      "previousRank": 176,
-      "tag": "#QRL98UJ22",
-      "name": "ماعندي اسم",
-      "expLevel": 236,
-      "builderBaseTrophies": 5523,
-      "trophies": 5523,
+      "rank": 192,
+      "previousRank": 294,
+      "tag": "#PP9L8YVUY",
+      "name": "Pardeep 1Moktan",
+      "expLevel": 218,
+      "builderBaseTrophies": 5527,
+      "trophies": 5527,
       "clan": {
-        "tag": "#22JRL0Y2C",
-        "name": "ابطال صعدة",
+        "tag": "#YU0LQRG0",
+        "name": "Rock N Roll",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/mFB6xc5lPvro-TR1fZxkhfNXVqsmnGFVW53uYwrNyd0.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/mFB6xc5lPvro-TR1fZxkhfNXVqsmnGFVW53uYwrNyd0.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/mFB6xc5lPvro-TR1fZxkhfNXVqsmnGFVW53uYwrNyd0.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/Xpogm0PWv7c3PWaylKB_UTVbCiWHw1kIqrtJiY23u-U.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/Xpogm0PWv7c3PWaylKB_UTVbCiWHw1kIqrtJiY23u-U.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/Xpogm0PWv7c3PWaylKB_UTVbCiWHw1kIqrtJiY23u-U.png"
         }
       }
     },
     {
-      "rank": 181,
-      "previousRank": 137,
-      "tag": "#YUPJYRQL0",
-      "name": "Đức Lương°5",
-      "expLevel": 238,
-      "builderBaseTrophies": 5521,
-      "trophies": 5521,
+      "rank": 193,
+      "previousRank": 336,
+      "tag": "#99R9L8CUY",
+      "name": "Johnny",
+      "expLevel": 336,
+      "builderBaseTrophies": 5527,
+      "trophies": 5527,
       "clan": {
-        "tag": "#J2GRP2V8",
-        "name": "ThẤt...HùNg..7.",
+        "tag": "#8L82C20U",
+        "name": "Malaysia Turtle",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/Cwv049fhReK4-S_v8WWaSQvIm6a_eY7vluj02_YmPbo.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/Cwv049fhReK4-S_v8WWaSQvIm6a_eY7vluj02_YmPbo.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/Cwv049fhReK4-S_v8WWaSQvIm6a_eY7vluj02_YmPbo.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/KwlS4621f_lHhq4V59K1kKetYYCg_CPUoaYZKrkBJAw.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/KwlS4621f_lHhq4V59K1kKetYYCg_CPUoaYZKrkBJAw.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/KwlS4621f_lHhq4V59K1kKetYYCg_CPUoaYZKrkBJAw.png"
         }
       }
     },
     {
-      "rank": 182,
-      "previousRank": 173,
-      "tag": "#28882QPCL",
-      "name": "SurreyCCC",
-      "expLevel": 166,
-      "builderBaseTrophies": 5519,
-      "trophies": 5519,
+      "rank": 194,
+      "previousRank": 300,
+      "tag": "#GGRU00C8",
+      "name": "САБЫР АСКАРОВИЧ",
+      "expLevel": 256,
+      "builderBaseTrophies": 5524,
+      "trophies": 5524,
       "clan": {
-        "tag": "#2QCVPJ9VJ",
-        "name": "Legend Empires",
+        "tag": "#2C88J898V",
+        "name": "Men Qazaq",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/fvoF2pJTtXkG7nzx6jWYwQPbK_KyECrRV8z7Mt2KRT0.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/fvoF2pJTtXkG7nzx6jWYwQPbK_KyECrRV8z7Mt2KRT0.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/fvoF2pJTtXkG7nzx6jWYwQPbK_KyECrRV8z7Mt2KRT0.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/DAt3F4VShTIS5aSa_I7FJ8uBZNw914CUaeoSAvN17Sc.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/DAt3F4VShTIS5aSa_I7FJ8uBZNw914CUaeoSAvN17Sc.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/DAt3F4VShTIS5aSa_I7FJ8uBZNw914CUaeoSAvN17Sc.png"
         }
       }
     },
     {
-      "rank": 183,
+      "rank": 195,
+      "previousRank": 217,
+      "tag": "#PR9YVQ20R",
+      "name": "ONDA D'URTO1977",
+      "expLevel": 230,
+      "builderBaseTrophies": 5522,
+      "trophies": 5522,
+      "clan": {
+        "tag": "#2RJC2GGGV",
+        "name": "ORDINE AUREO",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/JYJNl9HOl5eUwFog3Zb8wTZunxyJ5_rcn6RHUGXuR0s.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/JYJNl9HOl5eUwFog3Zb8wTZunxyJ5_rcn6RHUGXuR0s.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/JYJNl9HOl5eUwFog3Zb8wTZunxyJ5_rcn6RHUGXuR0s.png"
+        }
+      }
+    },
+    {
+      "rank": 196,
+      "previousRank": 81,
+      "tag": "#9CY0RGLGR",
+      "name": "thói đời",
+      "expLevel": 265,
+      "builderBaseTrophies": 5522,
+      "trophies": 5522,
+      "clan": {
+        "tag": "#QQLRYQLY",
+        "name": "Đụng Là Đẩy",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/l4WQrf4P4cXncnwpcI91aPW6rrsbZDkLLzvRMOR4XTU.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/l4WQrf4P4cXncnwpcI91aPW6rrsbZDkLLzvRMOR4XTU.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/l4WQrf4P4cXncnwpcI91aPW6rrsbZDkLLzvRMOR4XTU.png"
+        }
+      }
+    },
+    {
+      "rank": 197,
       "previousRank": 388,
       "tag": "#2RY9V0R80",
       "name": "Galactus",
@@ -3234,25 +3502,7 @@
       }
     },
     {
-      "rank": 184,
-      "previousRank": 371,
-      "tag": "#2VJ00QQL",
-      "name": "L Cole 22",
-      "expLevel": 254,
-      "builderBaseTrophies": 5519,
-      "trophies": 5519,
-      "clan": {
-        "tag": "#YPGLGRJY",
-        "name": "PANCAL MUBAL",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/gleInU799fdmj_-HlZa1CUqDbBhS2NwaV-5Of4g5ngs.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/gleInU799fdmj_-HlZa1CUqDbBhS2NwaV-5Of4g5ngs.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/gleInU799fdmj_-HlZa1CUqDbBhS2NwaV-5Of4g5ngs.png"
-        }
-      }
-    },
-    {
-      "rank": 185,
+      "rank": 198,
       "previousRank": 178,
       "tag": "#U8PPPQU2",
       "name": "Dimas",
@@ -3270,7 +3520,7 @@
       }
     },
     {
-      "rank": 186,
+      "rank": 199,
       "previousRank": 181,
       "tag": "#YQPV0LYP8",
       "name": "bazergio 1",
@@ -3288,246 +3538,20 @@
       }
     },
     {
-      "rank": 187,
-      "previousRank": 182,
-      "tag": "#QRQ0VRQP2",
-      "name": "ViRuS",
-      "expLevel": 243,
-      "builderBaseTrophies": 5514,
-      "trophies": 5514,
-      "clan": {
-        "tag": "#Y9GGL8GV",
-        "name": "mitbbs9",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/xxgxQ7psaG0LhvfyfX4hH59EAcXx2tlxOAGkWV33WOs.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/xxgxQ7psaG0LhvfyfX4hH59EAcXx2tlxOAGkWV33WOs.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/xxgxQ7psaG0LhvfyfX4hH59EAcXx2tlxOAGkWV33WOs.png"
-        }
-      }
-    },
-    {
-      "rank": 188,
-      "previousRank": 183,
-      "tag": "#82CRLUYL0",
-      "name": "**Synix**",
-      "expLevel": 238,
-      "builderBaseTrophies": 5514,
-      "trophies": 5514,
-      "clan": {
-        "tag": "#2GUC0V022",
-        "name": "FRENCH WARRIOR2",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/X3K6hZjRBbC3GSHimRpF0Exz6dNIwWwxFiyqcRI6m2c.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/X3K6hZjRBbC3GSHimRpF0Exz6dNIwWwxFiyqcRI6m2c.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/X3K6hZjRBbC3GSHimRpF0Exz6dNIwWwxFiyqcRI6m2c.png"
-        }
-      }
-    },
-    {
-      "rank": 189,
-      "previousRank": 217,
-      "tag": "#PR9YVQ20R",
-      "name": "ONDA D'URTO1977",
-      "expLevel": 230,
-      "builderBaseTrophies": 5511,
-      "trophies": 5511,
-      "clan": {
-        "tag": "#2RJC2GGGV",
-        "name": "ORDINE AUREO",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/JYJNl9HOl5eUwFog3Zb8wTZunxyJ5_rcn6RHUGXuR0s.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/JYJNl9HOl5eUwFog3Zb8wTZunxyJ5_rcn6RHUGXuR0s.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/JYJNl9HOl5eUwFog3Zb8wTZunxyJ5_rcn6RHUGXuR0s.png"
-        }
-      }
-    },
-    {
-      "rank": 190,
-      "previousRank": 202,
-      "tag": "#8LQGJ0UUR",
-      "name": "jac_K",
-      "expLevel": 246,
-      "builderBaseTrophies": 5511,
-      "trophies": 5511,
-      "clan": {
-        "tag": "#YY9CPPLR",
-        "name": "直線運動",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/MIw7OsZ9rVdSllLwSokVrVxNz7lyNxzquQdNEYgWrBU.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/MIw7OsZ9rVdSllLwSokVrVxNz7lyNxzquQdNEYgWrBU.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/MIw7OsZ9rVdSllLwSokVrVxNz7lyNxzquQdNEYgWrBU.png"
-        }
-      }
-    },
-    {
-      "rank": 191,
-      "previousRank": 185,
-      "tag": "#UU9LJQGL",
-      "name": "MercifulAJ",
-      "expLevel": 252,
-      "builderBaseTrophies": 5511,
-      "trophies": 5511,
-      "clan": {
-        "tag": "#9Y00Y0VU",
-        "name": "OTTO’s Warriors",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/SYVA93oc2KmokhNnoNXDOMYkVL-58BrKnkEYEVkp6L8.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/SYVA93oc2KmokhNnoNXDOMYkVL-58BrKnkEYEVkp6L8.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/SYVA93oc2KmokhNnoNXDOMYkVL-58BrKnkEYEVkp6L8.png"
-        }
-      }
-    },
-    {
-      "rank": 192,
-      "previousRank": 179,
-      "tag": "#GQJJCVPP8",
-      "name": "STERLING ARCHER",
-      "expLevel": 219,
-      "builderBaseTrophies": 5510,
-      "trophies": 5510,
-      "clan": {
-        "tag": "#2JU0QY089",
-        "name": "!<{SLAYERS}>!",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/_w5e72ZHU9XRrM-RIhh4zEP_JGBUfdUyZ5pKqers8uw.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/_w5e72ZHU9XRrM-RIhh4zEP_JGBUfdUyZ5pKqers8uw.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/_w5e72ZHU9XRrM-RIhh4zEP_JGBUfdUyZ5pKqers8uw.png"
-        }
-      }
-    },
-    {
-      "rank": 193,
-      "previousRank": 186,
-      "tag": "#9C8GLQCG9",
-      "name": "Tanishq legend",
-      "expLevel": 229,
-      "builderBaseTrophies": 5510,
-      "trophies": 5510,
-      "clan": null
-    },
-    {
-      "rank": 194,
-      "previousRank": 187,
-      "tag": "#YJ8C9URR",
-      "name": "MAX RABBY",
-      "expLevel": 245,
-      "builderBaseTrophies": 5509,
-      "trophies": 5509,
-      "clan": {
-        "tag": "#VY89PL9Y",
-        "name": "Indian champion",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/tB5Xxc-UzzMYgMuKUoDhIY_Z_jW9cYK_u9NapLBZIiY.png"
-        }
-      }
-    },
-    {
-      "rank": 195,
-      "previousRank": 190,
-      "tag": "#G28G8J28G",
-      "name": "butter",
-      "expLevel": 234,
-      "builderBaseTrophies": 5507,
-      "trophies": 5507,
-      "clan": {
-        "tag": "#2G2PUVLCJ",
-        "name": "bleavly",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/ju0PUTOBUrRUGe9y59D2Wls3S9ype4PNbwDg6hr9_Rw.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/ju0PUTOBUrRUGe9y59D2Wls3S9ype4PNbwDg6hr9_Rw.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/ju0PUTOBUrRUGe9y59D2Wls3S9ype4PNbwDg6hr9_Rw.png"
-        }
-      }
-    },
-    {
-      "rank": 196,
-      "previousRank": 343,
-      "tag": "#CJ0UUCPC",
-      "name": "!-Dark Lucid✨",
-      "expLevel": 239,
-      "builderBaseTrophies": 5507,
-      "trophies": 5507,
-      "clan": {
-        "tag": "#2QJLLLLJJ",
-        "name": "Aussie might",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/GuP1llaaqf64kZ5fF7YXX0VZE6QIkKwBewVK9k1eMDw.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/GuP1llaaqf64kZ5fF7YXX0VZE6QIkKwBewVK9k1eMDw.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/GuP1llaaqf64kZ5fF7YXX0VZE6QIkKwBewVK9k1eMDw.png"
-        }
-      }
-    },
-    {
-      "rank": 197,
-      "previousRank": 192,
-      "tag": "#QCPL8GGGP",
-      "name": "Zero",
-      "expLevel": 144,
-      "builderBaseTrophies": 5506,
-      "trophies": 5506,
-      "clan": {
-        "tag": "#2G0L8GR99",
-        "name": "午后朝阳",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/gg0uZagixJ1BfB093NPAl361BiKu1jkXSekw3pZDRsA.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/gg0uZagixJ1BfB093NPAl361BiKu1jkXSekw3pZDRsA.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/gg0uZagixJ1BfB093NPAl361BiKu1jkXSekw3pZDRsA.png"
-        }
-      }
-    },
-    {
-      "rank": 198,
-      "previousRank": 193,
-      "tag": "#2LYQ28JCQ",
-      "name": "sukipirate",
-      "expLevel": 285,
-      "builderBaseTrophies": 5506,
-      "trophies": 5506,
-      "clan": {
-        "tag": "#U9RV9GLC",
-        "name": "Victorious",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/3BhL3JPqzF-UGhbY8ddbbBPbcrsPWSZ7jevXoRLzPqw.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/3BhL3JPqzF-UGhbY8ddbbBPbcrsPWSZ7jevXoRLzPqw.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/3BhL3JPqzF-UGhbY8ddbbBPbcrsPWSZ7jevXoRLzPqw.png"
-        }
-      }
-    },
-    {
-      "rank": 199,
-      "previousRank": 500,
-      "tag": "#PQV0ULPPJ",
-      "name": "Dok _ SHerali",
-      "expLevel": 269,
-      "builderBaseTrophies": 5505,
-      "trophies": 5505,
-      "clan": {
-        "tag": "#2Q8CUUJJ9",
-        "name": "Black Воин",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/oCrb7lGeJ-DuyC2cj_mKYd7PyFyk1U_Da_c7s3xNYpM.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/oCrb7lGeJ-DuyC2cj_mKYd7PyFyk1U_Da_c7s3xNYpM.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/oCrb7lGeJ-DuyC2cj_mKYd7PyFyk1U_Da_c7s3xNYpM.png"
-        }
-      }
-    },
-    {
       "rank": 200,
-      "previousRank": 194,
-      "tag": "#UQ8V8U2P",
-      "name": "Nico",
-      "expLevel": 262,
-      "builderBaseTrophies": 5505,
-      "trophies": 5505,
+      "previousRank": 317,
+      "tag": "#QR9V8L8",
+      "name": "JBPR",
+      "expLevel": 240,
+      "builderBaseTrophies": 5515,
+      "trophies": 5515,
       "clan": {
-        "tag": "#2PGQPLGLG",
-        "name": "DARK LIGA",
+        "tag": "#2R8RJ28L9",
+        "name": "GarageHäng",
         "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/Vs_blw9UbuT3GwqOLI5uik_YhP_xlYhoxdAJFwuksZc.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/Vs_blw9UbuT3GwqOLI5uik_YhP_xlYhoxdAJFwuksZc.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/Vs_blw9UbuT3GwqOLI5uik_YhP_xlYhoxdAJFwuksZc.png"
+          "small": "https://api-assets.clashofclans.com/badges/70/knYuxu4pCc0CogrP0c_9pmDJubm_ELKNIg43BcGYbS8.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/knYuxu4pCc0CogrP0c_9pmDJubm_ELKNIg43BcGYbS8.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/knYuxu4pCc0CogrP0c_9pmDJubm_ELKNIg43BcGYbS8.png"
         }
       }
     }
