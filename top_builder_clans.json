@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T17:00:15.652Z",
+  "updatedAt": "2026-12-17T23:00:20.289Z",
   "total": 200,
   "source": "Clash of Clans API",
   "clans": [
@@ -10,8 +10,8 @@
       "name": "KURD",
       "clanLevel": 21,
       "members": 50,
-      "clanBuilderBasePoints": 58870,
-      "clanVersusPoints": 58870,
+      "clanBuilderBasePoints": 59022,
+      "clanVersusPoints": 59022,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/EX4x9UkqU6dwIzoWxsPpC_egaq_lrE5BJVQw82ZjMjE.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/EX4x9UkqU6dwIzoWxsPpC_egaq_lrE5BJVQw82ZjMjE.png",
@@ -24,9 +24,9 @@
       "tag": "#2VV92YGY",
       "name": "KERALA",
       "clanLevel": 25,
-      "members": 49,
-      "clanBuilderBasePoints": 57712,
-      "clanVersusPoints": 57712,
+      "members": 50,
+      "clanBuilderBasePoints": 57770,
+      "clanVersusPoints": 57770,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/461RcLB-A1y36tUXvUtR87dwiH-Kh2FrvOLAucI7b9A.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/461RcLB-A1y36tUXvUtR87dwiH-Kh2FrvOLAucI7b9A.png",
@@ -40,8 +40,8 @@
       "name": "Indian champion",
       "clanLevel": 23,
       "members": 50,
-      "clanBuilderBasePoints": 56732,
-      "clanVersusPoints": 56732,
+      "clanBuilderBasePoints": 56929,
+      "clanVersusPoints": 56929,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/TAEH17VieIjaoKeDaR6OdXi0RoN_hU6OsZVtEqJnh88.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/TAEH17VieIjaoKeDaR6OdXi0RoN_hU6OsZVtEqJnh88.png",
@@ -50,32 +50,32 @@
     },
     {
       "rank": 4,
+      "previousRank": 5,
+      "tag": "#2QYJ9JGP0",
+      "name": "warrior indo",
+      "clanLevel": 26,
+      "members": 45,
+      "clanBuilderBasePoints": 53957,
+      "clanVersusPoints": 53957,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/eq5lNI_U695MYxwBlxTRwWpbezozVyWWW3EUkHP00oI.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/eq5lNI_U695MYxwBlxTRwWpbezozVyWWW3EUkHP00oI.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/eq5lNI_U695MYxwBlxTRwWpbezozVyWWW3EUkHP00oI.png"
+      }
+    },
+    {
+      "rank": 5,
       "previousRank": 4,
       "tag": "#2RC28RQ88",
       "name": "The Creators",
       "clanLevel": 18,
       "members": 48,
-      "clanBuilderBasePoints": 53780,
-      "clanVersusPoints": 53780,
+      "clanBuilderBasePoints": 53729,
+      "clanVersusPoints": 53729,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/8vn0MGwyWi1F6D3k3Z3zWHz69fV0dSXF5ZIUz10HZ-g.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/8vn0MGwyWi1F6D3k3Z3zWHz69fV0dSXF5ZIUz10HZ-g.png",
         "large": "https://api-assets.clashofclans.com/badges/512/8vn0MGwyWi1F6D3k3Z3zWHz69fV0dSXF5ZIUz10HZ-g.png"
-      }
-    },
-    {
-      "rank": 5,
-      "previousRank": 5,
-      "tag": "#2QYJ9JGP0",
-      "name": "warrior indo",
-      "clanLevel": 26,
-      "members": 44,
-      "clanBuilderBasePoints": 53195,
-      "clanVersusPoints": 53195,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/eq5lNI_U695MYxwBlxTRwWpbezozVyWWW3EUkHP00oI.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/eq5lNI_U695MYxwBlxTRwWpbezozVyWWW3EUkHP00oI.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/eq5lNI_U695MYxwBlxTRwWpbezozVyWWW3EUkHP00oI.png"
       }
     },
     {
@@ -85,8 +85,8 @@
       "name": "Tribo_Periferia",
       "clanLevel": 30,
       "members": 50,
-      "clanBuilderBasePoints": 52316,
-      "clanVersusPoints": 52316,
+      "clanBuilderBasePoints": 52343,
+      "clanVersusPoints": 52343,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/14mWwD6mGyvQcBj8GThLrujlclEWxi9fKiwgG65cEy8.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/14mWwD6mGyvQcBj8GThLrujlclEWxi9fKiwgG65cEy8.png",
@@ -99,9 +99,9 @@
       "tag": "#RGYP9CJG",
       "name": "КАНАРЫ",
       "clanLevel": 22,
-      "members": 47,
-      "clanBuilderBasePoints": 51333,
-      "clanVersusPoints": 51333,
+      "members": 48,
+      "clanBuilderBasePoints": 51531,
+      "clanVersusPoints": 51531,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/xjnw7oIXhhS9AkjmQ505ZNvvH67o6SoO-kwgwxlAdnQ.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/xjnw7oIXhhS9AkjmQ505ZNvvH67o6SoO-kwgwxlAdnQ.png",
@@ -110,32 +110,32 @@
     },
     {
       "rank": 8,
+      "previousRank": 10,
+      "tag": "#2QJLLLLJJ",
+      "name": "Aussie might",
+      "clanLevel": 28,
+      "members": 49,
+      "clanBuilderBasePoints": 50672,
+      "clanVersusPoints": 50672,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/-q1qhjjlBxzy36zqJy8o9tg-DRs0PyegKSQogu_3EIc.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/-q1qhjjlBxzy36zqJy8o9tg-DRs0PyegKSQogu_3EIc.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/-q1qhjjlBxzy36zqJy8o9tg-DRs0PyegKSQogu_3EIc.png"
+      }
+    },
+    {
+      "rank": 9,
       "previousRank": 9,
       "tag": "#29Y28LU2R",
       "name": "REQ CARLO MAGNO",
       "clanLevel": 29,
       "members": 49,
-      "clanBuilderBasePoints": 50565,
-      "clanVersusPoints": 50565,
+      "clanBuilderBasePoints": 50535,
+      "clanVersusPoints": 50535,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/vptGKF2GQQAv94mX6JGGFmqvcqeC6kHWfN-ekFwanCI.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/vptGKF2GQQAv94mX6JGGFmqvcqeC6kHWfN-ekFwanCI.png",
         "large": "https://api-assets.clashofclans.com/badges/512/vptGKF2GQQAv94mX6JGGFmqvcqeC6kHWfN-ekFwanCI.png"
-      }
-    },
-    {
-      "rank": 9,
-      "previousRank": 10,
-      "tag": "#2QJLLLLJJ",
-      "name": "Aussie might",
-      "clanLevel": 28,
-      "members": 48,
-      "clanBuilderBasePoints": 50561,
-      "clanVersusPoints": 50561,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/-q1qhjjlBxzy36zqJy8o9tg-DRs0PyegKSQogu_3EIc.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/-q1qhjjlBxzy36zqJy8o9tg-DRs0PyegKSQogu_3EIc.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/-q1qhjjlBxzy36zqJy8o9tg-DRs0PyegKSQogu_3EIc.png"
       }
     },
     {
@@ -145,8 +145,8 @@
       "name": "ابطال صعدة",
       "clanLevel": 32,
       "members": 50,
-      "clanBuilderBasePoints": 50429,
-      "clanVersusPoints": 50429,
+      "clanBuilderBasePoints": 50386,
+      "clanVersusPoints": 50386,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/A4RFyD7budqktbfE18eqhPJvXSbiUYpcBraPc6A17WE.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/A4RFyD7budqktbfE18eqhPJvXSbiUYpcBraPc6A17WE.png",
@@ -160,8 +160,8 @@
       "name": "⚜️King Cyrus ⚜️",
       "clanLevel": 16,
       "members": 41,
-      "clanBuilderBasePoints": 50293,
-      "clanVersusPoints": 50293,
+      "clanBuilderBasePoints": 50252,
+      "clanVersusPoints": 50252,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/LP4rkhRcekQr9F6yB67TBNRGoNyw62JewktB92vyOFY.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/LP4rkhRcekQr9F6yB67TBNRGoNyw62JewktB92vyOFY.png",
@@ -170,13 +170,28 @@
     },
     {
       "rank": 12,
+      "previousRank": 20,
+      "tag": "#2YYP2JJ0J",
+      "name": "$KING OUVRIER$",
+      "clanLevel": 30,
+      "members": 47,
+      "clanBuilderBasePoints": 50162,
+      "clanVersusPoints": 50162,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/62QBJEipC5NakkwFVQygTuFhK76DaYvqU3Ea3nl6-gM.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/62QBJEipC5NakkwFVQygTuFhK76DaYvqU3Ea3nl6-gM.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/62QBJEipC5NakkwFVQygTuFhK76DaYvqU3Ea3nl6-gM.png"
+      }
+    },
+    {
+      "rank": 13,
       "previousRank": 13,
       "tag": "#CQCP8QP2",
       "name": "DiRtY SoUtH",
       "clanLevel": 29,
       "members": 43,
-      "clanBuilderBasePoints": 50110,
-      "clanVersusPoints": 50110,
+      "clanBuilderBasePoints": 50154,
+      "clanVersusPoints": 50154,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/UjPy-T58agTkVYqBH4Z7fxge2u89mozVZQLYcD3wDkE.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/UjPy-T58agTkVYqBH4Z7fxge2u89mozVZQLYcD3wDkE.png",
@@ -184,14 +199,14 @@
       }
     },
     {
-      "rank": 13,
+      "rank": 14,
       "previousRank": 12,
       "tag": "#YU0LQRG0",
       "name": "Rock N Roll",
       "clanLevel": 32,
       "members": 45,
-      "clanBuilderBasePoints": 49987,
-      "clanVersusPoints": 49987,
+      "clanBuilderBasePoints": 49948,
+      "clanVersusPoints": 49948,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/R9U4V47rFMyx0NF_99AsdVBvBDRufnMrhFzSxzhZX4I.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/R9U4V47rFMyx0NF_99AsdVBvBDRufnMrhFzSxzhZX4I.png",
@@ -199,14 +214,14 @@
       }
     },
     {
-      "rank": 14,
+      "rank": 15,
       "previousRank": 15,
       "tag": "#PGPUR982",
       "name": "UZBEKISTAN",
       "clanLevel": 35,
       "members": 47,
-      "clanBuilderBasePoints": 49884,
-      "clanVersusPoints": 49884,
+      "clanBuilderBasePoints": 49896,
+      "clanVersusPoints": 49896,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/YeZVZXGUY9z5NmTHEmCK1on8WT45ADXQNWJ1m1BiGY0.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/YeZVZXGUY9z5NmTHEmCK1on8WT45ADXQNWJ1m1BiGY0.png",
@@ -214,7 +229,7 @@
       }
     },
     {
-      "rank": 15,
+      "rank": 16,
       "previousRank": 14,
       "tag": "#Q29V9Y82",
       "name": "GUERRILHEIROS",
@@ -226,21 +241,6 @@
         "small": "https://api-assets.clashofclans.com/badges/70/PZupVVMzcF7IhADPCCwSro_tBd1-ufshtD_5i-C8EAo.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/PZupVVMzcF7IhADPCCwSro_tBd1-ufshtD_5i-C8EAo.png",
         "large": "https://api-assets.clashofclans.com/badges/512/PZupVVMzcF7IhADPCCwSro_tBd1-ufshtD_5i-C8EAo.png"
-      }
-    },
-    {
-      "rank": 16,
-      "previousRank": 20,
-      "tag": "#2YYP2JJ0J",
-      "name": "$KING OUVRIER$",
-      "clanLevel": 30,
-      "members": 45,
-      "clanBuilderBasePoints": 49520,
-      "clanVersusPoints": 49520,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/62QBJEipC5NakkwFVQygTuFhK76DaYvqU3Ea3nl6-gM.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/62QBJEipC5NakkwFVQygTuFhK76DaYvqU3Ea3nl6-gM.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/62QBJEipC5NakkwFVQygTuFhK76DaYvqU3Ea3nl6-gM.png"
       }
     },
     {
@@ -260,28 +260,13 @@
     },
     {
       "rank": 18,
-      "previousRank": 18,
-      "tag": "#VG9JCJV8",
-      "name": "Sofaplex",
-      "clanLevel": 28,
-      "members": 43,
-      "clanBuilderBasePoints": 49377,
-      "clanVersusPoints": 49377,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/6GjCNSkl0bmjckRod1XNXYGG1GuYVzhf3ed-6VDDfOY.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/6GjCNSkl0bmjckRod1XNXYGG1GuYVzhf3ed-6VDDfOY.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/6GjCNSkl0bmjckRod1XNXYGG1GuYVzhf3ed-6VDDfOY.png"
-      }
-    },
-    {
-      "rank": 19,
       "previousRank": 19,
       "tag": "#YP9L88VY",
       "name": "Tribo_Periferia",
       "clanLevel": 31,
       "members": 50,
-      "clanBuilderBasePoints": 49286,
-      "clanVersusPoints": 49286,
+      "clanBuilderBasePoints": 49320,
+      "clanVersusPoints": 49320,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/PUoVRHFZV4-aybwIw8viRoKkA5eSU3nvAu3c8vrjOtU.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/PUoVRHFZV4-aybwIw8viRoKkA5eSU3nvAu3c8vrjOtU.png",
@@ -289,7 +274,37 @@
       }
     },
     {
+      "rank": 19,
+      "previousRank": 18,
+      "tag": "#VG9JCJV8",
+      "name": "Sofaplex",
+      "clanLevel": 28,
+      "members": 42,
+      "clanBuilderBasePoints": 49120,
+      "clanVersusPoints": 49120,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/6GjCNSkl0bmjckRod1XNXYGG1GuYVzhf3ed-6VDDfOY.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/6GjCNSkl0bmjckRod1XNXYGG1GuYVzhf3ed-6VDDfOY.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/6GjCNSkl0bmjckRod1XNXYGG1GuYVzhf3ed-6VDDfOY.png"
+      }
+    },
+    {
       "rank": 20,
+      "previousRank": 23,
+      "tag": "#82VG9CQV",
+      "name": "swe ! no cw",
+      "clanLevel": 32,
+      "members": 49,
+      "clanBuilderBasePoints": 49108,
+      "clanVersusPoints": 49108,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/IheMqJ-IaU3sh_f0QOMUKeBsoVtPEjLWockoBmA_X9g.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/IheMqJ-IaU3sh_f0QOMUKeBsoVtPEjLWockoBmA_X9g.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/IheMqJ-IaU3sh_f0QOMUKeBsoVtPEjLWockoBmA_X9g.png"
+      }
+    },
+    {
+      "rank": 21,
       "previousRank": 21,
       "tag": "#28CV0288",
       "name": "Friends2.0",
@@ -304,48 +319,33 @@
       }
     },
     {
-      "rank": 21,
-      "previousRank": 22,
-      "tag": "#2RRVQ0PRU",
-      "name": "Dragon Knights",
-      "clanLevel": 24,
-      "members": 50,
-      "clanBuilderBasePoints": 49097,
-      "clanVersusPoints": 49097,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/HpYf_rf1TI1RQ8Ln05LDorbowE0UxlUtTYB58dI6HZ0.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/HpYf_rf1TI1RQ8Ln05LDorbowE0UxlUtTYB58dI6HZ0.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/HpYf_rf1TI1RQ8Ln05LDorbowE0UxlUtTYB58dI6HZ0.png"
-      }
-    },
-    {
       "rank": 22,
-      "previousRank": 23,
-      "tag": "#82VG9CQV",
-      "name": "swe ! no cw",
-      "clanLevel": 32,
-      "members": 49,
-      "clanBuilderBasePoints": 49093,
-      "clanVersusPoints": 49093,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/IheMqJ-IaU3sh_f0QOMUKeBsoVtPEjLWockoBmA_X9g.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/IheMqJ-IaU3sh_f0QOMUKeBsoVtPEjLWockoBmA_X9g.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/IheMqJ-IaU3sh_f0QOMUKeBsoVtPEjLWockoBmA_X9g.png"
-      }
-    },
-    {
-      "rank": 23,
       "previousRank": 24,
       "tag": "#CLUP8RPC",
       "name": "Rejects",
       "clanLevel": 31,
       "members": 49,
-      "clanBuilderBasePoints": 48900,
-      "clanVersusPoints": 48900,
+      "clanBuilderBasePoints": 48904,
+      "clanVersusPoints": 48904,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/v-dt5RN2cVvmHtyBmiIxG8Ss7C9qPAFmVkemh2BnjYs.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/v-dt5RN2cVvmHtyBmiIxG8Ss7C9qPAFmVkemh2BnjYs.png",
         "large": "https://api-assets.clashofclans.com/badges/512/v-dt5RN2cVvmHtyBmiIxG8Ss7C9qPAFmVkemh2BnjYs.png"
+      }
+    },
+    {
+      "rank": 23,
+      "previousRank": 22,
+      "tag": "#2RRVQ0PRU",
+      "name": "Dragon Knights",
+      "clanLevel": 24,
+      "members": 49,
+      "clanBuilderBasePoints": 48867,
+      "clanVersusPoints": 48867,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/HpYf_rf1TI1RQ8Ln05LDorbowE0UxlUtTYB58dI6HZ0.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/HpYf_rf1TI1RQ8Ln05LDorbowE0UxlUtTYB58dI6HZ0.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/HpYf_rf1TI1RQ8Ln05LDorbowE0UxlUtTYB58dI6HZ0.png"
       }
     },
     {
@@ -355,8 +355,8 @@
       "name": "TOWN OF LIONS",
       "clanLevel": 25,
       "members": 50,
-      "clanBuilderBasePoints": 48854,
-      "clanVersusPoints": 48854,
+      "clanBuilderBasePoints": 48830,
+      "clanVersusPoints": 48830,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
@@ -365,28 +365,13 @@
     },
     {
       "rank": 25,
-      "previousRank": 16,
-      "tag": "#UCR0CJY",
-      "name": "#Puzzles",
-      "clanLevel": 32,
-      "members": 37,
-      "clanBuilderBasePoints": 48824,
-      "clanVersusPoints": 48824,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/uCLDuKIJGWxYsGNBrFa_yvWxJEP5Kw4-w-DkhkDr9CM.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/uCLDuKIJGWxYsGNBrFa_yvWxJEP5Kw4-w-DkhkDr9CM.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/uCLDuKIJGWxYsGNBrFa_yvWxJEP5Kw4-w-DkhkDr9CM.png"
-      }
-    },
-    {
-      "rank": 26,
       "previousRank": 26,
       "tag": "#2Q0JGGYVC",
       "name": "ANK RANTAU 1",
       "clanLevel": 27,
       "members": 46,
-      "clanBuilderBasePoints": 48625,
-      "clanVersusPoints": 48625,
+      "clanBuilderBasePoints": 48634,
+      "clanVersusPoints": 48634,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/KVfCIswE4vbw7NxpLvaueUjqBkULMMe_EHjTvh2J-TA.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/KVfCIswE4vbw7NxpLvaueUjqBkULMMe_EHjTvh2J-TA.png",
@@ -394,14 +379,14 @@
       }
     },
     {
-      "rank": 27,
+      "rank": 26,
       "previousRank": 27,
       "tag": "#UYP9G2J",
       "name": "Gamereactor",
       "clanLevel": 29,
       "members": 49,
-      "clanBuilderBasePoints": 48446,
-      "clanVersusPoints": 48446,
+      "clanBuilderBasePoints": 48476,
+      "clanVersusPoints": 48476,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/Vy2HKzbWBg9GBEklIVZSt3nNFZOWdiKGQWAHx8TSI1U.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/Vy2HKzbWBg9GBEklIVZSt3nNFZOWdiKGQWAHx8TSI1U.png",
@@ -409,7 +394,7 @@
       }
     },
     {
-      "rank": 28,
+      "rank": 27,
       "previousRank": 28,
       "tag": "#ULRPGLLV",
       "name": "umpelum",
@@ -424,18 +409,33 @@
       }
     },
     {
-      "rank": 29,
+      "rank": 28,
       "previousRank": 29,
       "tag": "#2VRR90VL",
       "name": "椋鳥ギルド",
       "clanLevel": 35,
       "members": 50,
-      "clanBuilderBasePoints": 48381,
-      "clanVersusPoints": 48381,
+      "clanBuilderBasePoints": 48378,
+      "clanVersusPoints": 48378,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/RRNOYjVo3um_2fxX3xLD5rFnPuZ4OzzFlqkxF8GGMOc.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/RRNOYjVo3um_2fxX3xLD5rFnPuZ4OzzFlqkxF8GGMOc.png",
         "large": "https://api-assets.clashofclans.com/badges/512/RRNOYjVo3um_2fxX3xLD5rFnPuZ4OzzFlqkxF8GGMOc.png"
+      }
+    },
+    {
+      "rank": 29,
+      "previousRank": 45,
+      "tag": "#C2P9QCGQ",
+      "name": "Midnite Bash",
+      "clanLevel": 32,
+      "members": 42,
+      "clanBuilderBasePoints": 48256,
+      "clanVersusPoints": 48256,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/cu3U_5dsmhdinvUGpajmmentbGqHzFehDO-wEybh9aE.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/cu3U_5dsmhdinvUGpajmmentbGqHzFehDO-wEybh9aE.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/cu3U_5dsmhdinvUGpajmmentbGqHzFehDO-wEybh9aE.png"
       }
     },
     {
@@ -445,8 +445,8 @@
       "name": "Jamais 2 ss 3",
       "clanLevel": 30,
       "members": 49,
-      "clanBuilderBasePoints": 48182,
-      "clanVersusPoints": 48182,
+      "clanBuilderBasePoints": 48250,
+      "clanVersusPoints": 48250,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/rNG36YK4VVqj-N2haNbO0VJgIu2ffjbLkd3lymOAGtA.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/rNG36YK4VVqj-N2haNbO0VJgIu2ffjbLkd3lymOAGtA.png",
@@ -455,28 +455,13 @@
     },
     {
       "rank": 31,
-      "previousRank": 45,
-      "tag": "#C2P9QCGQ",
-      "name": "Midnite Bash",
-      "clanLevel": 32,
-      "members": 41,
-      "clanBuilderBasePoints": 48175,
-      "clanVersusPoints": 48175,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/cu3U_5dsmhdinvUGpajmmentbGqHzFehDO-wEybh9aE.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/cu3U_5dsmhdinvUGpajmmentbGqHzFehDO-wEybh9aE.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/cu3U_5dsmhdinvUGpajmmentbGqHzFehDO-wEybh9aE.png"
-      }
-    },
-    {
-      "rank": 32,
       "previousRank": 30,
       "tag": "#2LRGCURC",
       "name": "Ingemennene",
       "clanLevel": 33,
       "members": 48,
-      "clanBuilderBasePoints": 48166,
-      "clanVersusPoints": 48166,
+      "clanBuilderBasePoints": 48168,
+      "clanVersusPoints": 48168,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/yVswkdeVCiDQX6zFC2laT_g56Gqjjs47uGsZUTOLz2k.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/yVswkdeVCiDQX6zFC2laT_g56Gqjjs47uGsZUTOLz2k.png",
@@ -484,7 +469,7 @@
       }
     },
     {
-      "rank": 33,
+      "rank": 32,
       "previousRank": 31,
       "tag": "#2QVP2UPY",
       "name": "MUFFIN TOPS",
@@ -499,14 +484,14 @@
       }
     },
     {
-      "rank": 34,
+      "rank": 33,
       "previousRank": 33,
       "tag": "#2PGQPLGLG",
       "name": "DARK LIGA",
       "clanLevel": 30,
       "members": 43,
-      "clanBuilderBasePoints": 48097,
-      "clanVersusPoints": 48097,
+      "clanBuilderBasePoints": 48087,
+      "clanVersusPoints": 48087,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/jjj0QA_vyb0DiauBastxVGXmAK6c9SUtUn7Ids0AMhA.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/jjj0QA_vyb0DiauBastxVGXmAK6c9SUtUn7Ids0AMhA.png",
@@ -514,14 +499,44 @@
       }
     },
     {
+      "rank": 34,
+      "previousRank": 36,
+      "tag": "#L9V92CJP",
+      "name": "A R E A 5 1",
+      "clanLevel": 29,
+      "members": 48,
+      "clanBuilderBasePoints": 48013,
+      "clanVersusPoints": 48013,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/tNr3QiUu8Pxv7UbPdooq9N2MRj-rqMM5crwTZu-AHHI.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/tNr3QiUu8Pxv7UbPdooq9N2MRj-rqMM5crwTZu-AHHI.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/tNr3QiUu8Pxv7UbPdooq9N2MRj-rqMM5crwTZu-AHHI.png"
+      }
+    },
+    {
       "rank": 35,
+      "previousRank": 35,
+      "tag": "#P9QG8GPC",
+      "name": "EnerGiz.1PING",
+      "clanLevel": 34,
+      "members": 46,
+      "clanBuilderBasePoints": 47988,
+      "clanVersusPoints": 47988,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/RnoPAxoG7-0FG524X7EaAtAFWoNBn9kkMIv43CRw-0Q.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/RnoPAxoG7-0FG524X7EaAtAFWoNBn9kkMIv43CRw-0Q.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/RnoPAxoG7-0FG524X7EaAtAFWoNBn9kkMIv43CRw-0Q.png"
+      }
+    },
+    {
+      "rank": 36,
       "previousRank": 38,
       "tag": "#2LRRP90U8",
       "name": "TÜRKİYE",
       "clanLevel": 28,
       "members": 47,
-      "clanBuilderBasePoints": 47894,
-      "clanVersusPoints": 47894,
+      "clanBuilderBasePoints": 47891,
+      "clanVersusPoints": 47891,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/dkVSMg8m9hgPQPBDjg8maSyeAfb2-E1FMPC6JASKuds.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/dkVSMg8m9hgPQPBDjg8maSyeAfb2-E1FMPC6JASKuds.png",
@@ -529,7 +544,7 @@
       }
     },
     {
-      "rank": 36,
+      "rank": 37,
       "previousRank": 39,
       "tag": "#9GCVCVG8",
       "name": "BLACK TIGERS",
@@ -541,21 +556,6 @@
         "small": "https://api-assets.clashofclans.com/badges/70/zH0vPysp7fagRd41oNNS5RYUxc0jdl7CWFS1UH3PUiI.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/zH0vPysp7fagRd41oNNS5RYUxc0jdl7CWFS1UH3PUiI.png",
         "large": "https://api-assets.clashofclans.com/badges/512/zH0vPysp7fagRd41oNNS5RYUxc0jdl7CWFS1UH3PUiI.png"
-      }
-    },
-    {
-      "rank": 37,
-      "previousRank": 40,
-      "tag": "#C8Q2RUG2",
-      "name": "Hebrew Hammer™2",
-      "clanLevel": 35,
-      "members": 50,
-      "clanBuilderBasePoints": 47859,
-      "clanVersusPoints": 47859,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/7P1v1lIzg6pEivDvqzncKrqsmd2WIjbyEx_JIaijSoA.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/7P1v1lIzg6pEivDvqzncKrqsmd2WIjbyEx_JIaijSoA.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/7P1v1lIzg6pEivDvqzncKrqsmd2WIjbyEx_JIaijSoA.png"
       }
     },
     {
@@ -575,32 +575,32 @@
     },
     {
       "rank": 39,
-      "previousRank": 36,
-      "tag": "#L9V92CJP",
-      "name": "A R E A 5 1",
-      "clanLevel": 29,
-      "members": 47,
-      "clanBuilderBasePoints": 47837,
-      "clanVersusPoints": 47837,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/tNr3QiUu8Pxv7UbPdooq9N2MRj-rqMM5crwTZu-AHHI.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/tNr3QiUu8Pxv7UbPdooq9N2MRj-rqMM5crwTZu-AHHI.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/tNr3QiUu8Pxv7UbPdooq9N2MRj-rqMM5crwTZu-AHHI.png"
-      }
-    },
-    {
-      "rank": 40,
       "previousRank": 42,
       "tag": "#U08RJ88Y",
       "name": "Україна",
       "clanLevel": 38,
       "members": 50,
-      "clanBuilderBasePoints": 47825,
-      "clanVersusPoints": 47825,
+      "clanBuilderBasePoints": 47816,
+      "clanVersusPoints": 47816,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/moUobgaT2S5P7iqsEXBuZ4aqIL3dOvI52bWveJx1NlY.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/moUobgaT2S5P7iqsEXBuZ4aqIL3dOvI52bWveJx1NlY.png",
         "large": "https://api-assets.clashofclans.com/badges/512/moUobgaT2S5P7iqsEXBuZ4aqIL3dOvI52bWveJx1NlY.png"
+      }
+    },
+    {
+      "rank": 40,
+      "previousRank": 44,
+      "tag": "#LJLVGPU0",
+      "name": "+19 HEROS",
+      "clanLevel": 38,
+      "members": 48,
+      "clanBuilderBasePoints": 47807,
+      "clanVersusPoints": 47807,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/nVPfeigjysscLyYcoSYGt02JRmU1PE8XqVMkEXQ5EgI.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/nVPfeigjysscLyYcoSYGt02JRmU1PE8XqVMkEXQ5EgI.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/nVPfeigjysscLyYcoSYGt02JRmU1PE8XqVMkEXQ5EgI.png"
       }
     },
     {
@@ -610,8 +610,8 @@
       "name": "Class Action",
       "clanLevel": 31,
       "members": 49,
-      "clanBuilderBasePoints": 47783,
-      "clanVersusPoints": 47783,
+      "clanBuilderBasePoints": 47772,
+      "clanVersusPoints": 47772,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/HEwtGmCunsXIPb5MzyM-i6lDk8FsplGk4IHmHuDOQCs.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/HEwtGmCunsXIPb5MzyM-i6lDk8FsplGk4IHmHuDOQCs.png",
@@ -620,43 +620,13 @@
     },
     {
       "rank": 42,
-      "previousRank": 44,
-      "tag": "#LJLVGPU0",
-      "name": "+19 HEROS",
-      "clanLevel": 38,
-      "members": 48,
-      "clanBuilderBasePoints": 47775,
-      "clanVersusPoints": 47775,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/nVPfeigjysscLyYcoSYGt02JRmU1PE8XqVMkEXQ5EgI.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/nVPfeigjysscLyYcoSYGt02JRmU1PE8XqVMkEXQ5EgI.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/nVPfeigjysscLyYcoSYGt02JRmU1PE8XqVMkEXQ5EgI.png"
-      }
-    },
-    {
-      "rank": 43,
-      "previousRank": 50,
-      "tag": "#V8VRQP9P",
-      "name": "✌ريتأج✌",
-      "clanLevel": 27,
-      "members": 50,
-      "clanBuilderBasePoints": 47775,
-      "clanVersusPoints": 47775,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/hb-iXKGXyCiIcNEnuX1GSzqrDco4Lr_iEPY1vdVAeIo.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/hb-iXKGXyCiIcNEnuX1GSzqrDco4Lr_iEPY1vdVAeIo.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/hb-iXKGXyCiIcNEnuX1GSzqrDco4Lr_iEPY1vdVAeIo.png"
-      }
-    },
-    {
-      "rank": 44,
       "previousRank": 47,
       "tag": "#29CL8GV0R",
       "name": "Vikings",
       "clanLevel": 30,
       "members": 50,
-      "clanBuilderBasePoints": 47763,
-      "clanVersusPoints": 47763,
+      "clanBuilderBasePoints": 47770,
+      "clanVersusPoints": 47770,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/7fLOX2gJGj-MaluaJX_2GMpgRHE6Op2B5m3NPhnwqt0.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/7fLOX2gJGj-MaluaJX_2GMpgRHE6Op2B5m3NPhnwqt0.png",
@@ -664,14 +634,29 @@
       }
     },
     {
-      "rank": 45,
+      "rank": 43,
+      "previousRank": 46,
+      "tag": "#2P9PCQYPU",
+      "name": "GermanyElite",
+      "clanLevel": 29,
+      "members": 44,
+      "clanBuilderBasePoints": 47761,
+      "clanVersusPoints": 47761,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/47NALY5hxMZPNIU9joGkciuLo9rwFRIxMX94iv3Q9Rk.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/47NALY5hxMZPNIU9joGkciuLo9rwFRIxMX94iv3Q9Rk.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/47NALY5hxMZPNIU9joGkciuLo9rwFRIxMX94iv3Q9Rk.png"
+      }
+    },
+    {
+      "rank": 44,
       "previousRank": 37,
       "tag": "#29JJUJJ02",
       "name": "Saints of Light",
       "clanLevel": 28,
       "members": 48,
-      "clanBuilderBasePoints": 47752,
-      "clanVersusPoints": 47752,
+      "clanBuilderBasePoints": 47751,
+      "clanVersusPoints": 47751,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/_Gmf3if12hlIe2YBawbn3xlzOjhU2LUvY2QLuvZwSlw.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/_Gmf3if12hlIe2YBawbn3xlzOjhU2LUvY2QLuvZwSlw.png",
@@ -679,37 +664,22 @@
       }
     },
     {
+      "rank": 45,
+      "previousRank": 40,
+      "tag": "#C8Q2RUG2",
+      "name": "Hebrew Hammer™2",
+      "clanLevel": 35,
+      "members": 50,
+      "clanBuilderBasePoints": 47743,
+      "clanVersusPoints": 47743,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/7P1v1lIzg6pEivDvqzncKrqsmd2WIjbyEx_JIaijSoA.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/7P1v1lIzg6pEivDvqzncKrqsmd2WIjbyEx_JIaijSoA.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/7P1v1lIzg6pEivDvqzncKrqsmd2WIjbyEx_JIaijSoA.png"
+      }
+    },
+    {
       "rank": 46,
-      "previousRank": 48,
-      "tag": "#VPPU2V0",
-      "name": "Vlaamse Draken",
-      "clanLevel": 34,
-      "members": 50,
-      "clanBuilderBasePoints": 47741,
-      "clanVersusPoints": 47741,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/Na5QJfAtN1N6faH6OsKEMr2i4x9BvwSwy7en5b_XzQ4.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/Na5QJfAtN1N6faH6OsKEMr2i4x9BvwSwy7en5b_XzQ4.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/Na5QJfAtN1N6faH6OsKEMr2i4x9BvwSwy7en5b_XzQ4.png"
-      }
-    },
-    {
-      "rank": 47,
-      "previousRank": 66,
-      "tag": "#8Y88920U",
-      "name": "ENYGMA",
-      "clanLevel": 40,
-      "members": 50,
-      "clanBuilderBasePoints": 47739,
-      "clanVersusPoints": 47739,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/jEKYvmsiVeSgXRjtYTs1wQ_aagLyhm33QgASXvT13-Y.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/jEKYvmsiVeSgXRjtYTs1wQ_aagLyhm33QgASXvT13-Y.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/jEKYvmsiVeSgXRjtYTs1wQ_aagLyhm33QgASXvT13-Y.png"
-      }
-    },
-    {
-      "rank": 48,
       "previousRank": 49,
       "tag": "#R988RC2L",
       "name": "파밍 모임",
@@ -724,44 +694,29 @@
       }
     },
     {
-      "rank": 49,
-      "previousRank": 35,
-      "tag": "#P9QG8GPC",
-      "name": "EnerGiz.1PING",
+      "rank": 47,
+      "previousRank": 48,
+      "tag": "#VPPU2V0",
+      "name": "Vlaamse Draken",
       "clanLevel": 34,
-      "members": 45,
-      "clanBuilderBasePoints": 47710,
-      "clanVersusPoints": 47710,
+      "members": 50,
+      "clanBuilderBasePoints": 47704,
+      "clanVersusPoints": 47704,
       "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/RnoPAxoG7-0FG524X7EaAtAFWoNBn9kkMIv43CRw-0Q.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/RnoPAxoG7-0FG524X7EaAtAFWoNBn9kkMIv43CRw-0Q.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/RnoPAxoG7-0FG524X7EaAtAFWoNBn9kkMIv43CRw-0Q.png"
+        "small": "https://api-assets.clashofclans.com/badges/70/Na5QJfAtN1N6faH6OsKEMr2i4x9BvwSwy7en5b_XzQ4.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/Na5QJfAtN1N6faH6OsKEMr2i4x9BvwSwy7en5b_XzQ4.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/Na5QJfAtN1N6faH6OsKEMr2i4x9BvwSwy7en5b_XzQ4.png"
       }
     },
     {
-      "rank": 50,
-      "previousRank": 32,
-      "tag": "#2G9UY0L90",
-      "name": "iran boys",
-      "clanLevel": 13,
-      "members": 48,
-      "clanBuilderBasePoints": 47709,
-      "clanVersusPoints": 47709,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/3ZNnelltVLkNfR3k6q22mK9fat6D568jR237ojM4NpI.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/3ZNnelltVLkNfR3k6q22mK9fat6D568jR237ojM4NpI.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/3ZNnelltVLkNfR3k6q22mK9fat6D568jR237ojM4NpI.png"
-      }
-    },
-    {
-      "rank": 51,
+      "rank": 48,
       "previousRank": 61,
       "tag": "#CCV2CL80",
       "name": "Wise Rabbits",
       "clanLevel": 31,
       "members": 44,
-      "clanBuilderBasePoints": 47689,
-      "clanVersusPoints": 47689,
+      "clanBuilderBasePoints": 47695,
+      "clanVersusPoints": 47695,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/_XS3gDt09fRbSfYSR6YOHbZxN4_X1Z_El-wY0r_GB_8.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/_XS3gDt09fRbSfYSR6YOHbZxN4_X1Z_El-wY0r_GB_8.png",
@@ -769,14 +724,14 @@
       }
     },
     {
-      "rank": 52,
+      "rank": 49,
       "previousRank": 51,
       "tag": "#Q9CJJQ0U",
       "name": "DirtyDusters",
       "clanLevel": 15,
       "members": 50,
-      "clanBuilderBasePoints": 47684,
-      "clanVersusPoints": 47684,
+      "clanBuilderBasePoints": 47683,
+      "clanVersusPoints": 47683,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/I23JZGA0EP6JIAwlQOvcK4_uulJPGIepUV1Sl4sE_Rk.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/I23JZGA0EP6JIAwlQOvcK4_uulJPGIepUV1Sl4sE_Rk.png",
@@ -784,7 +739,7 @@
       }
     },
     {
-      "rank": 53,
+      "rank": 50,
       "previousRank": 52,
       "tag": "#2YJJRGP82",
       "name": "Walhalla",
@@ -799,14 +754,14 @@
       }
     },
     {
-      "rank": 54,
+      "rank": 51,
       "previousRank": 53,
       "tag": "#9JY2RYGP",
       "name": "HowlDuty",
       "clanLevel": 30,
       "members": 42,
-      "clanBuilderBasePoints": 47658,
-      "clanVersusPoints": 47658,
+      "clanBuilderBasePoints": 47653,
+      "clanVersusPoints": 47653,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/B9-qezSigt9nOKXFkGJ04gJcYdF6C3Sej46tJ1OyPa8.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/B9-qezSigt9nOKXFkGJ04gJcYdF6C3Sej46tJ1OyPa8.png",
@@ -814,7 +769,82 @@
       }
     },
     {
+      "rank": 52,
+      "previousRank": 16,
+      "tag": "#UCR0CJY",
+      "name": "#Puzzles",
+      "clanLevel": 32,
+      "members": 36,
+      "clanBuilderBasePoints": 47647,
+      "clanVersusPoints": 47647,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/uCLDuKIJGWxYsGNBrFa_yvWxJEP5Kw4-w-DkhkDr9CM.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/uCLDuKIJGWxYsGNBrFa_yvWxJEP5Kw4-w-DkhkDr9CM.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/uCLDuKIJGWxYsGNBrFa_yvWxJEP5Kw4-w-DkhkDr9CM.png"
+      }
+    },
+    {
+      "rank": 53,
+      "previousRank": 66,
+      "tag": "#8Y88920U",
+      "name": "ENYGMA",
+      "clanLevel": 40,
+      "members": 49,
+      "clanBuilderBasePoints": 47622,
+      "clanVersusPoints": 47622,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/jEKYvmsiVeSgXRjtYTs1wQ_aagLyhm33QgASXvT13-Y.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/jEKYvmsiVeSgXRjtYTs1wQ_aagLyhm33QgASXvT13-Y.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/jEKYvmsiVeSgXRjtYTs1wQ_aagLyhm33QgASXvT13-Y.png"
+      }
+    },
+    {
+      "rank": 54,
+      "previousRank": 50,
+      "tag": "#V8VRQP9P",
+      "name": "✌ريتأج✌",
+      "clanLevel": 27,
+      "members": 49,
+      "clanBuilderBasePoints": 47610,
+      "clanVersusPoints": 47610,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/hb-iXKGXyCiIcNEnuX1GSzqrDco4Lr_iEPY1vdVAeIo.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/hb-iXKGXyCiIcNEnuX1GSzqrDco4Lr_iEPY1vdVAeIo.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/hb-iXKGXyCiIcNEnuX1GSzqrDco4Lr_iEPY1vdVAeIo.png"
+      }
+    },
+    {
       "rank": 55,
+      "previousRank": 56,
+      "tag": "#2JG0RR9UJ",
+      "name": "EL AZTECA",
+      "clanLevel": 16,
+      "members": 48,
+      "clanBuilderBasePoints": 47585,
+      "clanVersusPoints": 47585,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/sWjG9snfgSZEVGZUpC8LWRi9RewfN8VXHmbxOmIwkIQ.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/sWjG9snfgSZEVGZUpC8LWRi9RewfN8VXHmbxOmIwkIQ.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/sWjG9snfgSZEVGZUpC8LWRi9RewfN8VXHmbxOmIwkIQ.png"
+      }
+    },
+    {
+      "rank": 56,
+      "previousRank": 54,
+      "tag": "#2JRY0UVU",
+      "name": "もふもふ同盟",
+      "clanLevel": 40,
+      "members": 48,
+      "clanBuilderBasePoints": 47572,
+      "clanVersusPoints": 47572,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/t_KyuwQt4gpU3vBbroplfYkZlLybl6yb24pcfMYHRcU.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/t_KyuwQt4gpU3vBbroplfYkZlLybl6yb24pcfMYHRcU.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/t_KyuwQt4gpU3vBbroplfYkZlLybl6yb24pcfMYHRcU.png"
+      }
+    },
+    {
+      "rank": 57,
       "previousRank": 55,
       "tag": "#9C9QQJPJ",
       "name": "IronSky",
@@ -829,44 +859,14 @@
       }
     },
     {
-      "rank": 56,
-      "previousRank": 54,
-      "tag": "#2JRY0UVU",
-      "name": "もふもふ同盟",
-      "clanLevel": 40,
-      "members": 48,
-      "clanBuilderBasePoints": 47518,
-      "clanVersusPoints": 47518,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/t_KyuwQt4gpU3vBbroplfYkZlLybl6yb24pcfMYHRcU.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/t_KyuwQt4gpU3vBbroplfYkZlLybl6yb24pcfMYHRcU.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/t_KyuwQt4gpU3vBbroplfYkZlLybl6yb24pcfMYHRcU.png"
-      }
-    },
-    {
-      "rank": 57,
-      "previousRank": 56,
-      "tag": "#2JG0RR9UJ",
-      "name": "EL AZTECA",
-      "clanLevel": 16,
-      "members": 47,
-      "clanBuilderBasePoints": 47504,
-      "clanVersusPoints": 47504,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/sWjG9snfgSZEVGZUpC8LWRi9RewfN8VXHmbxOmIwkIQ.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/sWjG9snfgSZEVGZUpC8LWRi9RewfN8VXHmbxOmIwkIQ.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/sWjG9snfgSZEVGZUpC8LWRi9RewfN8VXHmbxOmIwkIQ.png"
-      }
-    },
-    {
       "rank": 58,
       "previousRank": 57,
       "tag": "#2PR29RYUJ",
       "name": "Iron Hills",
       "clanLevel": 24,
       "members": 49,
-      "clanBuilderBasePoints": 47500,
-      "clanVersusPoints": 47500,
+      "clanBuilderBasePoints": 47509,
+      "clanVersusPoints": 47509,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/qct-asU-IdAXC_ZT3QO7AtDj5oKVneJpOZpZx5vNbAY.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/qct-asU-IdAXC_ZT3QO7AtDj5oKVneJpOZpZx5vNbAY.png",
@@ -875,43 +875,13 @@
     },
     {
       "rank": 59,
-      "previousRank": 46,
-      "tag": "#2P9PCQYPU",
-      "name": "GermanyElite",
-      "clanLevel": 29,
-      "members": 43,
-      "clanBuilderBasePoints": 47482,
-      "clanVersusPoints": 47482,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/47NALY5hxMZPNIU9joGkciuLo9rwFRIxMX94iv3Q9Rk.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/47NALY5hxMZPNIU9joGkciuLo9rwFRIxMX94iv3Q9Rk.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/47NALY5hxMZPNIU9joGkciuLo9rwFRIxMX94iv3Q9Rk.png"
-      }
-    },
-    {
-      "rank": 60,
-      "previousRank": 77,
-      "tag": "#LP089UCU",
-      "name": "arryatricks",
-      "clanLevel": 35,
-      "members": 49,
-      "clanBuilderBasePoints": 47471,
-      "clanVersusPoints": 47471,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/2WessFC1uQSHNOwyIgKDjxfhnVWZBjg_uzdhAVwa02I.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/2WessFC1uQSHNOwyIgKDjxfhnVWZBjg_uzdhAVwa02I.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/2WessFC1uQSHNOwyIgKDjxfhnVWZBjg_uzdhAVwa02I.png"
-      }
-    },
-    {
-      "rank": 61,
       "previousRank": 58,
       "tag": "#C02CRJV",
       "name": "Днепр 18+",
       "clanLevel": 39,
       "members": 50,
-      "clanBuilderBasePoints": 47455,
-      "clanVersusPoints": 47455,
+      "clanBuilderBasePoints": 47460,
+      "clanVersusPoints": 47460,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/-T3zRVwx2QwFNZwq0t-Q7Xk3ajCXSXQahSZsl7rfCg0.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/-T3zRVwx2QwFNZwq0t-Q7Xk3ajCXSXQahSZsl7rfCg0.png",
@@ -919,18 +889,48 @@
       }
     },
     {
-      "rank": 62,
+      "rank": 60,
+      "previousRank": 63,
+      "tag": "#20VCVRQ8",
+      "name": "<Defiance>Elite",
+      "clanLevel": 21,
+      "members": 49,
+      "clanBuilderBasePoints": 47449,
+      "clanVersusPoints": 47449,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/zijn_xagjUXDhNlxlXZhwv6xQZAvqd-sD0o4_Uwi_HA.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/zijn_xagjUXDhNlxlXZhwv6xQZAvqd-sD0o4_Uwi_HA.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/zijn_xagjUXDhNlxlXZhwv6xQZAvqd-sD0o4_Uwi_HA.png"
+      }
+    },
+    {
+      "rank": 61,
       "previousRank": 62,
       "tag": "#LLRGP8VP",
       "name": "kncc",
       "clanLevel": 30,
       "members": 50,
-      "clanBuilderBasePoints": 47436,
-      "clanVersusPoints": 47436,
+      "clanBuilderBasePoints": 47445,
+      "clanVersusPoints": 47445,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/zAqCujNkyz9R9jgjq-G3Vaq2-X4GxRD0rPPyVbeh7z8.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/zAqCujNkyz9R9jgjq-G3Vaq2-X4GxRD0rPPyVbeh7z8.png",
         "large": "https://api-assets.clashofclans.com/badges/512/zAqCujNkyz9R9jgjq-G3Vaq2-X4GxRD0rPPyVbeh7z8.png"
+      }
+    },
+    {
+      "rank": 62,
+      "previousRank": 140,
+      "tag": "#22PJJ20GC",
+      "name": "MarcinoCapucino",
+      "clanLevel": 35,
+      "members": 49,
+      "clanBuilderBasePoints": 47430,
+      "clanVersusPoints": 47430,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/2Pr9u013Dx1wvptf2RJTnilOvASee2h-z7Xoe6_NjE8.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/2Pr9u013Dx1wvptf2RJTnilOvASee2h-z7Xoe6_NjE8.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/2Pr9u013Dx1wvptf2RJTnilOvASee2h-z7Xoe6_NjE8.png"
       }
     },
     {
@@ -940,8 +940,8 @@
       "name": "Tribo_Periferia",
       "clanLevel": 20,
       "members": 49,
-      "clanBuilderBasePoints": 47408,
-      "clanVersusPoints": 47408,
+      "clanBuilderBasePoints": 47419,
+      "clanVersusPoints": 47419,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/hScIq0XyVgw8mzaLCpStM5NGZzdQRTRVlbf-LMZPv4A.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/hScIq0XyVgw8mzaLCpStM5NGZzdQRTRVlbf-LMZPv4A.png",
@@ -950,6 +950,51 @@
     },
     {
       "rank": 64,
+      "previousRank": 32,
+      "tag": "#2G9UY0L90",
+      "name": "iran boys",
+      "clanLevel": 13,
+      "members": 47,
+      "clanBuilderBasePoints": 47417,
+      "clanVersusPoints": 47417,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/3ZNnelltVLkNfR3k6q22mK9fat6D568jR237ojM4NpI.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/3ZNnelltVLkNfR3k6q22mK9fat6D568jR237ojM4NpI.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/3ZNnelltVLkNfR3k6q22mK9fat6D568jR237ojM4NpI.png"
+      }
+    },
+    {
+      "rank": 65,
+      "previousRank": 132,
+      "tag": "#YJ92JYJ9",
+      "name": "الشجاعة",
+      "clanLevel": 31,
+      "members": 50,
+      "clanBuilderBasePoints": 47406,
+      "clanVersusPoints": 47406,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/FrzfwlOmTu2EBgq0n6juK0Gx59UKBdcdGEu74EVer-Y.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/FrzfwlOmTu2EBgq0n6juK0Gx59UKBdcdGEu74EVer-Y.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/FrzfwlOmTu2EBgq0n6juK0Gx59UKBdcdGEu74EVer-Y.png"
+      }
+    },
+    {
+      "rank": 66,
+      "previousRank": 73,
+      "tag": "#8PQ98LV0",
+      "name": "#141",
+      "clanLevel": 36,
+      "members": 50,
+      "clanBuilderBasePoints": 47374,
+      "clanVersusPoints": 47374,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/0yoVyVFZfzKGou_uwhLgtm5CzvxAh13AX_qv6rhFcAA.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/0yoVyVFZfzKGou_uwhLgtm5CzvxAh13AX_qv6rhFcAA.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/0yoVyVFZfzKGou_uwhLgtm5CzvxAh13AX_qv6rhFcAA.png"
+      }
+    },
+    {
+      "rank": 67,
       "previousRank": 119,
       "tag": "#2QQV0J09V",
       "name": "Big fighter iri",
@@ -964,14 +1009,14 @@
       }
     },
     {
-      "rank": 65,
+      "rank": 68,
       "previousRank": 78,
       "tag": "#PGLGUVV0",
       "name": "Украина",
       "clanLevel": 42,
       "members": 50,
-      "clanBuilderBasePoints": 47323,
-      "clanVersusPoints": 47323,
+      "clanBuilderBasePoints": 47333,
+      "clanVersusPoints": 47333,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/yrV16-UXgQgFtGSGXxyYpTHXXeaA1De8p4mb7jzg6H0.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/yrV16-UXgQgFtGSGXxyYpTHXXeaA1De8p4mb7jzg6H0.png",
@@ -979,22 +1024,7 @@
       }
     },
     {
-      "rank": 66,
-      "previousRank": 98,
-      "tag": "#8Q0P98GY",
-      "name": "Italian Gods",
-      "clanLevel": 33,
-      "members": 50,
-      "clanBuilderBasePoints": 47323,
-      "clanVersusPoints": 47323,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/A-1pOJi3RmZ_Ebjorhm1MiLYaYvmjuM7sewlU5Utwd8.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/A-1pOJi3RmZ_Ebjorhm1MiLYaYvmjuM7sewlU5Utwd8.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/A-1pOJi3RmZ_Ebjorhm1MiLYaYvmjuM7sewlU5Utwd8.png"
-      }
-    },
-    {
-      "rank": 67,
+      "rank": 69,
       "previousRank": 71,
       "tag": "#9RYC2L2V",
       "name": "Assam Autobots3",
@@ -1009,7 +1039,7 @@
       }
     },
     {
-      "rank": 68,
+      "rank": 70,
       "previousRank": 68,
       "tag": "#LVYVRV8",
       "name": "veneto force",
@@ -1024,59 +1054,14 @@
       }
     },
     {
-      "rank": 69,
-      "previousRank": 140,
-      "tag": "#22PJJ20GC",
-      "name": "MarcinoCapucino",
-      "clanLevel": 35,
-      "members": 48,
-      "clanBuilderBasePoints": 47292,
-      "clanVersusPoints": 47292,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/2Pr9u013Dx1wvptf2RJTnilOvASee2h-z7Xoe6_NjE8.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/2Pr9u013Dx1wvptf2RJTnilOvASee2h-z7Xoe6_NjE8.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/2Pr9u013Dx1wvptf2RJTnilOvASee2h-z7Xoe6_NjE8.png"
-      }
-    },
-    {
-      "rank": 70,
-      "previousRank": 91,
-      "tag": "#2RQY2YGVU",
-      "name": "winner",
-      "clanLevel": 25,
-      "members": 50,
-      "clanBuilderBasePoints": 47277,
-      "clanVersusPoints": 47277,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/cFTtgLaI8lrZY1jLsV-NJF3GQNY5V_q3afqejTO2N7o.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/cFTtgLaI8lrZY1jLsV-NJF3GQNY5V_q3afqejTO2N7o.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/cFTtgLaI8lrZY1jLsV-NJF3GQNY5V_q3afqejTO2N7o.png"
-      }
-    },
-    {
       "rank": 71,
-      "previousRank": 70,
-      "tag": "#9Y28GQR",
-      "name": "RJJ",
-      "clanLevel": 35,
-      "members": 50,
-      "clanBuilderBasePoints": 47277,
-      "clanVersusPoints": 47277,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/nYV0rJsYETGhpDR-eRBe0cmU3xC0NMP4xlISckWhIEc.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/nYV0rJsYETGhpDR-eRBe0cmU3xC0NMP4xlISckWhIEc.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/nYV0rJsYETGhpDR-eRBe0cmU3xC0NMP4xlISckWhIEc.png"
-      }
-    },
-    {
-      "rank": 72,
       "previousRank": 72,
       "tag": "#U0UPUPJY",
       "name": "(SAVAŞÇİ)",
       "clanLevel": 30,
       "members": 49,
-      "clanBuilderBasePoints": 47262,
-      "clanVersusPoints": 47262,
+      "clanBuilderBasePoints": 47294,
+      "clanVersusPoints": 47294,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/tuhgs30wa3uwMYznAiy0Y7SdDHgEbutAATlVwViKtus.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/tuhgs30wa3uwMYznAiy0Y7SdDHgEbutAATlVwViKtus.png",
@@ -1084,33 +1069,48 @@
       }
     },
     {
+      "rank": 72,
+      "previousRank": 70,
+      "tag": "#9Y28GQR",
+      "name": "RJJ",
+      "clanLevel": 35,
+      "members": 50,
+      "clanBuilderBasePoints": 47280,
+      "clanVersusPoints": 47280,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/nYV0rJsYETGhpDR-eRBe0cmU3xC0NMP4xlISckWhIEc.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/nYV0rJsYETGhpDR-eRBe0cmU3xC0NMP4xlISckWhIEc.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/nYV0rJsYETGhpDR-eRBe0cmU3xC0NMP4xlISckWhIEc.png"
+      }
+    },
+    {
       "rank": 73,
+      "previousRank": 81,
+      "tag": "#2G8CU98GY",
+      "name": "Art of War",
+      "clanLevel": 27,
+      "members": 50,
+      "clanBuilderBasePoints": 47256,
+      "clanVersusPoints": 47256,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/o2Ney8mox1N6zPQiJaFrsZRXoSUa6IJ-SIC7V6skNH4.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/o2Ney8mox1N6zPQiJaFrsZRXoSUa6IJ-SIC7V6skNH4.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/o2Ney8mox1N6zPQiJaFrsZRXoSUa6IJ-SIC7V6skNH4.png"
+      }
+    },
+    {
+      "rank": 74,
       "previousRank": 97,
       "tag": "#PQJ88QVP",
       "name": "persian heros",
       "clanLevel": 41,
       "members": 41,
-      "clanBuilderBasePoints": 47252,
-      "clanVersusPoints": 47252,
+      "clanBuilderBasePoints": 47250,
+      "clanVersusPoints": 47250,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/7W4Gm9XZ856bI2bSZA_L-vCDKKRDe_72Ppbnm73vx6I.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/7W4Gm9XZ856bI2bSZA_L-vCDKKRDe_72Ppbnm73vx6I.png",
         "large": "https://api-assets.clashofclans.com/badges/512/7W4Gm9XZ856bI2bSZA_L-vCDKKRDe_72Ppbnm73vx6I.png"
-      }
-    },
-    {
-      "rank": 74,
-      "previousRank": 73,
-      "tag": "#8PQ98LV0",
-      "name": "#141",
-      "clanLevel": 36,
-      "members": 49,
-      "clanBuilderBasePoints": 47249,
-      "clanVersusPoints": 47249,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/0yoVyVFZfzKGou_uwhLgtm5CzvxAh13AX_qv6rhFcAA.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/0yoVyVFZfzKGou_uwhLgtm5CzvxAh13AX_qv6rhFcAA.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/0yoVyVFZfzKGou_uwhLgtm5CzvxAh13AX_qv6rhFcAA.png"
       }
     },
     {
@@ -1130,21 +1130,6 @@
     },
     {
       "rank": 76,
-      "previousRank": 93,
-      "tag": "#2R98Y8YUJ",
-      "name": "Get Buttered!",
-      "clanLevel": 24,
-      "members": 48,
-      "clanBuilderBasePoints": 47219,
-      "clanVersusPoints": 47219,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/KCRfagEOkCkv4yu10iuDj3DR-AyhKPzMq5ZTNf5Xdh0.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/KCRfagEOkCkv4yu10iuDj3DR-AyhKPzMq5ZTNf5Xdh0.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/KCRfagEOkCkv4yu10iuDj3DR-AyhKPzMq5ZTNf5Xdh0.png"
-      }
-    },
-    {
-      "rank": 77,
       "previousRank": 76,
       "tag": "#2VJUQQJL",
       "name": "Pinoy BDH -CA",
@@ -1159,14 +1144,29 @@
       }
     },
     {
+      "rank": 77,
+      "previousRank": 77,
+      "tag": "#LP089UCU",
+      "name": "arryatricks",
+      "clanLevel": 35,
+      "members": 48,
+      "clanBuilderBasePoints": 47213,
+      "clanVersusPoints": 47213,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/2WessFC1uQSHNOwyIgKDjxfhnVWZBjg_uzdhAVwa02I.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/2WessFC1uQSHNOwyIgKDjxfhnVWZBjg_uzdhAVwa02I.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/2WessFC1uQSHNOwyIgKDjxfhnVWZBjg_uzdhAVwa02I.png"
+      }
+    },
+    {
       "rank": 78,
       "previousRank": 80,
       "tag": "#28YQ8RJC2",
       "name": "★★★TÜRKİYEM★★★",
       "clanLevel": 35,
       "members": 48,
-      "clanBuilderBasePoints": 47192,
-      "clanVersusPoints": 47192,
+      "clanBuilderBasePoints": 47212,
+      "clanVersusPoints": 47212,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/DUcnP1UuR2Ha_cq3-C9qEtpjZqiIWcdNHBxhaU10haM.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/DUcnP1UuR2Ha_cq3-C9qEtpjZqiIWcdNHBxhaU10haM.png",
@@ -1195,8 +1195,8 @@
       "name": "RoyalFam",
       "clanLevel": 34,
       "members": 49,
-      "clanBuilderBasePoints": 47173,
-      "clanVersusPoints": 47173,
+      "clanBuilderBasePoints": 47181,
+      "clanVersusPoints": 47181,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/MXuYfk_Q9SPb4Q7eU2vcM3bwRnwCN_bLFp8XRdB6Hh8.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/MXuYfk_Q9SPb4Q7eU2vcM3bwRnwCN_bLFp8XRdB6Hh8.png",
@@ -1205,32 +1205,32 @@
     },
     {
       "rank": 81,
-      "previousRank": 81,
-      "tag": "#2G8CU98GY",
-      "name": "Art of War",
-      "clanLevel": 27,
-      "members": 49,
-      "clanBuilderBasePoints": 47168,
-      "clanVersusPoints": 47168,
+      "previousRank": 181,
+      "tag": "#8G90L0J",
+      "name": "دخترونه",
+      "clanLevel": 38,
+      "members": 50,
+      "clanBuilderBasePoints": 47179,
+      "clanVersusPoints": 47179,
       "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/o2Ney8mox1N6zPQiJaFrsZRXoSUa6IJ-SIC7V6skNH4.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/o2Ney8mox1N6zPQiJaFrsZRXoSUa6IJ-SIC7V6skNH4.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/o2Ney8mox1N6zPQiJaFrsZRXoSUa6IJ-SIC7V6skNH4.png"
+        "small": "https://api-assets.clashofclans.com/badges/70/hP_7NQ8fm2ZJggUnuLSMDWVG7-O9kFbn7hRhPHHWtXg.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/hP_7NQ8fm2ZJggUnuLSMDWVG7-O9kFbn7hRhPHHWtXg.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/hP_7NQ8fm2ZJggUnuLSMDWVG7-O9kFbn7hRhPHHWtXg.png"
       }
     },
     {
       "rank": 82,
-      "previousRank": 63,
-      "tag": "#20VCVRQ8",
-      "name": "<Defiance>Elite",
-      "clanLevel": 21,
-      "members": 47,
-      "clanBuilderBasePoints": 47162,
-      "clanVersusPoints": 47162,
+      "previousRank": 92,
+      "tag": "#L0QYU8GG",
+      "name": "Mega persian",
+      "clanLevel": 28,
+      "members": 50,
+      "clanBuilderBasePoints": 47176,
+      "clanVersusPoints": 47176,
       "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/zijn_xagjUXDhNlxlXZhwv6xQZAvqd-sD0o4_Uwi_HA.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/zijn_xagjUXDhNlxlXZhwv6xQZAvqd-sD0o4_Uwi_HA.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/zijn_xagjUXDhNlxlXZhwv6xQZAvqd-sD0o4_Uwi_HA.png"
+        "small": "https://api-assets.clashofclans.com/badges/70/4OnnbZo5Pd8v0nR9IBBuWZ7K1-wq03kwo4e04GHLsUw.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/4OnnbZo5Pd8v0nR9IBBuWZ7K1-wq03kwo4e04GHLsUw.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/4OnnbZo5Pd8v0nR9IBBuWZ7K1-wq03kwo4e04GHLsUw.png"
       }
     },
     {
@@ -1265,32 +1265,32 @@
     },
     {
       "rank": 85,
-      "previousRank": 59,
-      "tag": "#8C8CYVR8",
-      "name": "Gresik On Fire",
-      "clanLevel": 34,
-      "members": 46,
-      "clanBuilderBasePoints": 47136,
-      "clanVersusPoints": 47136,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/Q4TeGC4F7YqEu-jVZpNK4ofakG05xCE5NmvdTrpq6cM.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/Q4TeGC4F7YqEu-jVZpNK4ofakG05xCE5NmvdTrpq6cM.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/Q4TeGC4F7YqEu-jVZpNK4ofakG05xCE5NmvdTrpq6cM.png"
-      }
-    },
-    {
-      "rank": 86,
       "previousRank": 125,
       "tag": "#2Y088V99J",
       "name": "Uzbekistan",
       "clanLevel": 27,
       "members": 49,
-      "clanBuilderBasePoints": 47125,
-      "clanVersusPoints": 47125,
+      "clanBuilderBasePoints": 47142,
+      "clanVersusPoints": 47142,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/sPhShKcTJnYygitHvGhs30HK1mk9URPfqdH_sHu_hQE.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/sPhShKcTJnYygitHvGhs30HK1mk9URPfqdH_sHu_hQE.png",
         "large": "https://api-assets.clashofclans.com/badges/512/sPhShKcTJnYygitHvGhs30HK1mk9URPfqdH_sHu_hQE.png"
+      }
+    },
+    {
+      "rank": 86,
+      "previousRank": 59,
+      "tag": "#8C8CYVR8",
+      "name": "Gresik On Fire",
+      "clanLevel": 34,
+      "members": 46,
+      "clanBuilderBasePoints": 47139,
+      "clanVersusPoints": 47139,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/Q4TeGC4F7YqEu-jVZpNK4ofakG05xCE5NmvdTrpq6cM.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/Q4TeGC4F7YqEu-jVZpNK4ofakG05xCE5NmvdTrpq6cM.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/Q4TeGC4F7YqEu-jVZpNK4ofakG05xCE5NmvdTrpq6cM.png"
       }
     },
     {
@@ -1315,8 +1315,8 @@
       "name": "無言 剿滅",
       "clanLevel": 39,
       "members": 50,
-      "clanBuilderBasePoints": 47121,
-      "clanVersusPoints": 47121,
+      "clanBuilderBasePoints": 47119,
+      "clanVersusPoints": 47119,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/C-WOcKLptysvgrtEYlYWJtyFZ7JOMwJs_5OdSJR1z6M.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/C-WOcKLptysvgrtEYlYWJtyFZ7JOMwJs_5OdSJR1z6M.png",
@@ -1340,6 +1340,21 @@
     },
     {
       "rank": 90,
+      "previousRank": 74,
+      "tag": "#2JJGPVJQ8",
+      "name": "SchattenFrost",
+      "clanLevel": 19,
+      "members": 50,
+      "clanBuilderBasePoints": 47105,
+      "clanVersusPoints": 47105,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/sLVBgg0QSmf6FlAMV7lViP-3D8EFGI4c7k3wBNrMWuA.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/sLVBgg0QSmf6FlAMV7lViP-3D8EFGI4c7k3wBNrMWuA.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/sLVBgg0QSmf6FlAMV7lViP-3D8EFGI4c7k3wBNrMWuA.png"
+      }
+    },
+    {
+      "rank": 91,
       "previousRank": 86,
       "tag": "#20YL00PJL",
       "name": "SuspiciousSpicy",
@@ -1354,7 +1369,7 @@
       }
     },
     {
-      "rank": 91,
+      "rank": 92,
       "previousRank": 134,
       "tag": "#29Y8JP0LL",
       "name": "AVENGERS",
@@ -1369,14 +1384,14 @@
       }
     },
     {
-      "rank": 92,
+      "rank": 93,
       "previousRank": 109,
       "tag": "#PQ8UJUGY",
       "name": "Nachbarjungs",
       "clanLevel": 33,
       "members": 49,
-      "clanBuilderBasePoints": 47089,
-      "clanVersusPoints": 47089,
+      "clanBuilderBasePoints": 47088,
+      "clanVersusPoints": 47088,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/TTWWspffo_RMZCze8pIrZtfDnGGGIYJmfP8-zcuEg0U.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/TTWWspffo_RMZCze8pIrZtfDnGGGIYJmfP8-zcuEg0U.png",
@@ -1384,7 +1399,22 @@
       }
     },
     {
-      "rank": 93,
+      "rank": 94,
+      "previousRank": 91,
+      "tag": "#2RQY2YGVU",
+      "name": "winner",
+      "clanLevel": 25,
+      "members": 49,
+      "clanBuilderBasePoints": 47088,
+      "clanVersusPoints": 47088,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/cFTtgLaI8lrZY1jLsV-NJF3GQNY5V_q3afqejTO2N7o.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/cFTtgLaI8lrZY1jLsV-NJF3GQNY5V_q3afqejTO2N7o.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/cFTtgLaI8lrZY1jLsV-NJF3GQNY5V_q3afqejTO2N7o.png"
+      }
+    },
+    {
+      "rank": 95,
       "previousRank": 87,
       "tag": "#PC8RCU09",
       "name": "Land_of_fire",
@@ -1399,22 +1429,7 @@
       }
     },
     {
-      "rank": 94,
-      "previousRank": 88,
-      "tag": "#8U00QP8U",
-      "name": "!! TiTaNs !!",
-      "clanLevel": 25,
-      "members": 45,
-      "clanBuilderBasePoints": 47082,
-      "clanVersusPoints": 47082,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/zLWEvyT8MyzxhCbQX7ja1YmkpaqwNkHb52ppcUy_Vvs.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/zLWEvyT8MyzxhCbQX7ja1YmkpaqwNkHb52ppcUy_Vvs.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/zLWEvyT8MyzxhCbQX7ja1YmkpaqwNkHb52ppcUy_Vvs.png"
-      }
-    },
-    {
-      "rank": 95,
+      "rank": 96,
       "previousRank": 64,
       "tag": "#V29982YV",
       "name": "SPARTAN",
@@ -1429,33 +1444,18 @@
       }
     },
     {
-      "rank": 96,
-      "previousRank": 113,
-      "tag": "#2R2VPU8UC",
-      "name": "키머치 레겐",
-      "clanLevel": 23,
-      "members": 49,
-      "clanBuilderBasePoints": 47071,
-      "clanVersusPoints": 47071,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/FJ_Cc1_JjyDb3bJdzHzlF12_pGYODmDE0kO7ymv0c88.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/FJ_Cc1_JjyDb3bJdzHzlF12_pGYODmDE0kO7ymv0c88.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/FJ_Cc1_JjyDb3bJdzHzlF12_pGYODmDE0kO7ymv0c88.png"
-      }
-    },
-    {
       "rank": 97,
-      "previousRank": 153,
-      "tag": "#2PJRPC0UC",
-      "name": "The Wolf Pack",
-      "clanLevel": 32,
-      "members": 48,
-      "clanBuilderBasePoints": 47071,
-      "clanVersusPoints": 47071,
+      "previousRank": 103,
+      "tag": "#2LRUJJVU0",
+      "name": "ソーセージパン",
+      "clanLevel": 23,
+      "members": 44,
+      "clanBuilderBasePoints": 47072,
+      "clanVersusPoints": 47072,
       "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/rT1xU9NAJCz9yKbn5n6ZKXEPmpv6RnwuC4tNcqxlnK4.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/rT1xU9NAJCz9yKbn5n6ZKXEPmpv6RnwuC4tNcqxlnK4.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/rT1xU9NAJCz9yKbn5n6ZKXEPmpv6RnwuC4tNcqxlnK4.png"
+        "small": "https://api-assets.clashofclans.com/badges/70/7gp3X67e0R1Fmu_pREpYqXHPT79KoIKBIemoGb2i_Ww.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/7gp3X67e0R1Fmu_pREpYqXHPT79KoIKBIemoGb2i_Ww.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/7gp3X67e0R1Fmu_pREpYqXHPT79KoIKBIemoGb2i_Ww.png"
       }
     },
     {
@@ -1490,17 +1490,17 @@
     },
     {
       "rank": 100,
-      "previousRank": 103,
-      "tag": "#2LRUJJVU0",
-      "name": "ソーセージパン",
+      "previousRank": 113,
+      "tag": "#2R2VPU8UC",
+      "name": "키머치 레겐",
       "clanLevel": 23,
-      "members": 44,
-      "clanBuilderBasePoints": 47059,
-      "clanVersusPoints": 47059,
+      "members": 49,
+      "clanBuilderBasePoints": 47060,
+      "clanVersusPoints": 47060,
       "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/7gp3X67e0R1Fmu_pREpYqXHPT79KoIKBIemoGb2i_Ww.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/7gp3X67e0R1Fmu_pREpYqXHPT79KoIKBIemoGb2i_Ww.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/7gp3X67e0R1Fmu_pREpYqXHPT79KoIKBIemoGb2i_Ww.png"
+        "small": "https://api-assets.clashofclans.com/badges/70/FJ_Cc1_JjyDb3bJdzHzlF12_pGYODmDE0kO7ymv0c88.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/FJ_Cc1_JjyDb3bJdzHzlF12_pGYODmDE0kO7ymv0c88.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/FJ_Cc1_JjyDb3bJdzHzlF12_pGYODmDE0kO7ymv0c88.png"
       }
     },
     {
@@ -1520,58 +1520,28 @@
     },
     {
       "rank": 102,
-      "previousRank": 191,
-      "tag": "#2PCC9YL8",
-      "name": "Furious D.s",
-      "clanLevel": 38,
-      "members": 50,
-      "clanBuilderBasePoints": 47005,
-      "clanVersusPoints": 47005,
+      "previousRank": 115,
+      "tag": "#U09LV9UR",
+      "name": "Belgian Army",
+      "clanLevel": 34,
+      "members": 48,
+      "clanBuilderBasePoints": 47037,
+      "clanVersusPoints": 47037,
       "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/pPQxu86IpVsefsfJmay1_TFLDNOBuWLDlFKIGuV8fwU.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/pPQxu86IpVsefsfJmay1_TFLDNOBuWLDlFKIGuV8fwU.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/pPQxu86IpVsefsfJmay1_TFLDNOBuWLDlFKIGuV8fwU.png"
+        "small": "https://api-assets.clashofclans.com/badges/70/y65yRY3mkiy_djlqFO4KoorPn87GM7IDJ5_zOnx2G9E.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/y65yRY3mkiy_djlqFO4KoorPn87GM7IDJ5_zOnx2G9E.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/y65yRY3mkiy_djlqFO4KoorPn87GM7IDJ5_zOnx2G9E.png"
       }
     },
     {
       "rank": 103,
-      "previousRank": 171,
-      "tag": "#LYGJ0G9Y",
-      "name": "Tabriz.Az",
-      "clanLevel": 34,
-      "members": 50,
-      "clanBuilderBasePoints": 46985,
-      "clanVersusPoints": 46985,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/TDLDbSxdtjbIHE67gv5fCyLvwhIZJVAgB2JfYFX5owo.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/TDLDbSxdtjbIHE67gv5fCyLvwhIZJVAgB2JfYFX5owo.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/TDLDbSxdtjbIHE67gv5fCyLvwhIZJVAgB2JfYFX5owo.png"
-      }
-    },
-    {
-      "rank": 104,
-      "previousRank": 152,
-      "tag": "#2Y8U8VRGJ",
-      "name": "نجوم عدن ✨",
-      "clanLevel": 22,
-      "members": 50,
-      "clanBuilderBasePoints": 46984,
-      "clanVersusPoints": 46984,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/9gu7ZfUljm0fX4EftXljEz2w3cvSqH68XTvkKSjjtqk.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/9gu7ZfUljm0fX4EftXljEz2w3cvSqH68XTvkKSjjtqk.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/9gu7ZfUljm0fX4EftXljEz2w3cvSqH68XTvkKSjjtqk.png"
-      }
-    },
-    {
-      "rank": 105,
       "previousRank": 162,
       "tag": "#2QG2RVUCL",
       "name": "WAR IMPERIUM",
       "clanLevel": 30,
       "members": 49,
-      "clanBuilderBasePoints": 46973,
-      "clanVersusPoints": 46973,
+      "clanBuilderBasePoints": 47011,
+      "clanVersusPoints": 47011,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/--ouC6WooOc_l9T8QF0x9RpdyLWXxWAOqhvVwUPQ8n8.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/--ouC6WooOc_l9T8QF0x9RpdyLWXxWAOqhvVwUPQ8n8.png",
@@ -1579,14 +1549,119 @@
       }
     },
     {
+      "rank": 104,
+      "previousRank": 141,
+      "tag": "#L89VQ2L8",
+      "name": "-PALOMARES-",
+      "clanLevel": 38,
+      "members": 48,
+      "clanBuilderBasePoints": 47008,
+      "clanVersusPoints": 47008,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/-vJMG14zW9niVvMZYnJa7_F__atcztMPDZvuxjjm7Dw.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/-vJMG14zW9niVvMZYnJa7_F__atcztMPDZvuxjjm7Dw.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/-vJMG14zW9niVvMZYnJa7_F__atcztMPDZvuxjjm7Dw.png"
+      }
+    },
+    {
+      "rank": 105,
+      "previousRank": 191,
+      "tag": "#2PCC9YL8",
+      "name": "Furious D.s",
+      "clanLevel": 38,
+      "members": 50,
+      "clanBuilderBasePoints": 47004,
+      "clanVersusPoints": 47004,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/pPQxu86IpVsefsfJmay1_TFLDNOBuWLDlFKIGuV8fwU.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/pPQxu86IpVsefsfJmay1_TFLDNOBuWLDlFKIGuV8fwU.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/pPQxu86IpVsefsfJmay1_TFLDNOBuWLDlFKIGuV8fwU.png"
+      }
+    },
+    {
       "rank": 106,
+      "previousRank": 98,
+      "tag": "#8Q0P98GY",
+      "name": "Italian Gods",
+      "clanLevel": 33,
+      "members": 49,
+      "clanBuilderBasePoints": 46998,
+      "clanVersusPoints": 46998,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/A-1pOJi3RmZ_Ebjorhm1MiLYaYvmjuM7sewlU5Utwd8.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/A-1pOJi3RmZ_Ebjorhm1MiLYaYvmjuM7sewlU5Utwd8.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/A-1pOJi3RmZ_Ebjorhm1MiLYaYvmjuM7sewlU5Utwd8.png"
+      }
+    },
+    {
+      "rank": 107,
+      "previousRank": 264,
+      "tag": "#88LGCLR8",
+      "name": "syria",
+      "clanLevel": 37,
+      "members": 49,
+      "clanBuilderBasePoints": 46987,
+      "clanVersusPoints": 46987,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/gknHFquYwYca315kuiVqqhZTPFJx5iEoRRGmf4bBq88.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/gknHFquYwYca315kuiVqqhZTPFJx5iEoRRGmf4bBq88.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/gknHFquYwYca315kuiVqqhZTPFJx5iEoRRGmf4bBq88.png"
+      }
+    },
+    {
+      "rank": 108,
+      "previousRank": 88,
+      "tag": "#8U00QP8U",
+      "name": "!! TiTaNs !!",
+      "clanLevel": 25,
+      "members": 44,
+      "clanBuilderBasePoints": 46972,
+      "clanVersusPoints": 46972,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/zLWEvyT8MyzxhCbQX7ja1YmkpaqwNkHb52ppcUy_Vvs.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/zLWEvyT8MyzxhCbQX7ja1YmkpaqwNkHb52ppcUy_Vvs.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/zLWEvyT8MyzxhCbQX7ja1YmkpaqwNkHb52ppcUy_Vvs.png"
+      }
+    },
+    {
+      "rank": 109,
+      "previousRank": 190,
+      "tag": "#8GYJCRYJ",
+      "name": "PROJECT E",
+      "clanLevel": 44,
+      "members": 50,
+      "clanBuilderBasePoints": 46966,
+      "clanVersusPoints": 46966,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/7cNBw5xaRRyqa8elyBsmHmv_5pdVf5a4VJ3vufwCjmw.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/7cNBw5xaRRyqa8elyBsmHmv_5pdVf5a4VJ3vufwCjmw.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/7cNBw5xaRRyqa8elyBsmHmv_5pdVf5a4VJ3vufwCjmw.png"
+      }
+    },
+    {
+      "rank": 110,
+      "previousRank": 137,
+      "tag": "#P0CCP9JU",
+      "name": ".50cal",
+      "clanLevel": 38,
+      "members": 50,
+      "clanBuilderBasePoints": 46965,
+      "clanVersusPoints": 46965,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/tJjgD9PrbrLB4alt_FJmAWj-TCtu1g7zSU9GhdbLXEk.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/tJjgD9PrbrLB4alt_FJmAWj-TCtu1g7zSU9GhdbLXEk.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/tJjgD9PrbrLB4alt_FJmAWj-TCtu1g7zSU9GhdbLXEk.png"
+      }
+    },
+    {
+      "rank": 111,
       "previousRank": 108,
       "tag": "#229RY998",
       "name": "Eesti Veteranid",
       "clanLevel": 34,
       "members": 48,
-      "clanBuilderBasePoints": 46966,
-      "clanVersusPoints": 46966,
+      "clanBuilderBasePoints": 46963,
+      "clanVersusPoints": 46963,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
@@ -1594,22 +1669,7 @@
       }
     },
     {
-      "rank": 107,
-      "previousRank": 74,
-      "tag": "#2JJGPVJQ8",
-      "name": "SchattenFrost",
-      "clanLevel": 19,
-      "members": 49,
-      "clanBuilderBasePoints": 46963,
-      "clanVersusPoints": 46963,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/sLVBgg0QSmf6FlAMV7lViP-3D8EFGI4c7k3wBNrMWuA.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/sLVBgg0QSmf6FlAMV7lViP-3D8EFGI4c7k3wBNrMWuA.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/sLVBgg0QSmf6FlAMV7lViP-3D8EFGI4c7k3wBNrMWuA.png"
-      }
-    },
-    {
-      "rank": 108,
+      "rank": 112,
       "previousRank": 101,
       "tag": "#U2JVY229",
       "name": "GNADENLOS™",
@@ -1624,37 +1684,7 @@
       }
     },
     {
-      "rank": 109,
-      "previousRank": 102,
-      "tag": "#2LL9UY9LQ",
-      "name": "PREDATOR LIGUE",
-      "clanLevel": 23,
-      "members": 50,
-      "clanBuilderBasePoints": 46953,
-      "clanVersusPoints": 46953,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/wB-zozpuRZlIQqM7DyhD_sATNPoaI7NeQsuSuDyyiOw.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/wB-zozpuRZlIQqM7DyhD_sATNPoaI7NeQsuSuDyyiOw.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/wB-zozpuRZlIQqM7DyhD_sATNPoaI7NeQsuSuDyyiOw.png"
-      }
-    },
-    {
-      "rank": 110,
-      "previousRank": 106,
-      "tag": "#2PUCL22CU",
-      "name": "Mamba Mentality",
-      "clanLevel": 28,
-      "members": 50,
-      "clanBuilderBasePoints": 46946,
-      "clanVersusPoints": 46946,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/O8i3K7wbQchyuc0sfADeH_v-nA6PgcJ4ZuJp64T3378.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/O8i3K7wbQchyuc0sfADeH_v-nA6PgcJ4ZuJp64T3378.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/O8i3K7wbQchyuc0sfADeH_v-nA6PgcJ4ZuJp64T3378.png"
-      }
-    },
-    {
-      "rank": 111,
+      "rank": 113,
       "previousRank": 105,
       "tag": "#JUY0JGQL",
       "name": "TELUGU",
@@ -1669,14 +1699,14 @@
       }
     },
     {
-      "rank": 112,
+      "rank": 114,
       "previousRank": 107,
       "tag": "#28PJU2QJQ",
       "name": "BoTT Suomi",
       "clanLevel": 32,
       "members": 48,
-      "clanBuilderBasePoints": 46942,
-      "clanVersusPoints": 46942,
+      "clanBuilderBasePoints": 46943,
+      "clanVersusPoints": 46943,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/Fx8iw-rVEXJdv-Cy4zfGOFYrb-iLjL0SpdhMqttJ1bE.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/Fx8iw-rVEXJdv-Cy4zfGOFYrb-iLjL0SpdhMqttJ1bE.png",
@@ -1684,7 +1714,7 @@
       }
     },
     {
-      "rank": 113,
+      "rank": 115,
       "previousRank": 94,
       "tag": "#9QYY0QVV",
       "name": "Nepali Gorkas",
@@ -1699,22 +1729,7 @@
       }
     },
     {
-      "rank": 114,
-      "previousRank": 159,
-      "tag": "#99LPJJV9",
-      "name": "gorkha rocks",
-      "clanLevel": 33,
-      "members": 50,
-      "clanBuilderBasePoints": 46935,
-      "clanVersusPoints": 46935,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/fUE5a7NOVkgPD2PbJikE8PL2JlS-4au5ka45gagk5w4.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/fUE5a7NOVkgPD2PbJikE8PL2JlS-4au5ka45gagk5w4.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/fUE5a7NOVkgPD2PbJikE8PL2JlS-4au5ka45gagk5w4.png"
-      }
-    },
-    {
-      "rank": 115,
+      "rank": 116,
       "previousRank": 111,
       "tag": "#80C89P8L",
       "name": "Vecchi Leoni",
@@ -1729,22 +1744,22 @@
       }
     },
     {
-      "rank": 116,
-      "previousRank": 110,
-      "tag": "#2R2R9JP2C",
-      "name": "WAR MASTER",
-      "clanLevel": 22,
-      "members": 50,
-      "clanBuilderBasePoints": 46928,
-      "clanVersusPoints": 46928,
+      "rank": 117,
+      "previousRank": 180,
+      "tag": "#VLQ8P8RR",
+      "name": "SUPERHEROS",
+      "clanLevel": 35,
+      "members": 47,
+      "clanBuilderBasePoints": 46929,
+      "clanVersusPoints": 46929,
       "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/NQd9TWNnoGj05GiRq0iAqCET3cjT93Ew6YeNCGHWU3I.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/NQd9TWNnoGj05GiRq0iAqCET3cjT93Ew6YeNCGHWU3I.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/NQd9TWNnoGj05GiRq0iAqCET3cjT93Ew6YeNCGHWU3I.png"
+        "small": "https://api-assets.clashofclans.com/badges/70/KvqUvwA1_bHOz87wf46foSycKtKlJqQz1GhsOpq35VY.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/KvqUvwA1_bHOz87wf46foSycKtKlJqQz1GhsOpq35VY.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/KvqUvwA1_bHOz87wf46foSycKtKlJqQz1GhsOpq35VY.png"
       }
     },
     {
-      "rank": 117,
+      "rank": 118,
       "previousRank": 112,
       "tag": "#2JRCGJY",
       "name": "Fin - Kaamos",
@@ -1759,22 +1774,22 @@
       }
     },
     {
-      "rank": 118,
-      "previousRank": 187,
-      "tag": "#LG82JY9R",
-      "name": "BeePeefamily",
-      "clanLevel": 32,
-      "members": 50,
-      "clanBuilderBasePoints": 46922,
-      "clanVersusPoints": 46922,
+      "rank": 119,
+      "previousRank": 797,
+      "tag": "#P92JGYGJ",
+      "name": "NEW ERA",
+      "clanLevel": 37,
+      "members": 43,
+      "clanBuilderBasePoints": 46923,
+      "clanVersusPoints": 46923,
       "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/Y3gUD4GlHo-3Q1tBx3bnZ-vK97UU7dlCYN5tXy9Bi-w.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/Y3gUD4GlHo-3Q1tBx3bnZ-vK97UU7dlCYN5tXy9Bi-w.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/Y3gUD4GlHo-3Q1tBx3bnZ-vK97UU7dlCYN5tXy9Bi-w.png"
+        "small": "https://api-assets.clashofclans.com/badges/70/qdYvEkavKt1587M04n28ZFJ7VygCBGDnV8imNqy7oqI.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/qdYvEkavKt1587M04n28ZFJ7VygCBGDnV8imNqy7oqI.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/qdYvEkavKt1587M04n28ZFJ7VygCBGDnV8imNqy7oqI.png"
       }
     },
     {
-      "rank": 119,
+      "rank": 120,
       "previousRank": 133,
       "tag": "#JQL0Y9PU",
       "name": "MAnGaLBaReChowK",
@@ -1789,67 +1804,37 @@
       }
     },
     {
-      "rank": 120,
-      "previousRank": 115,
-      "tag": "#U09LV9UR",
-      "name": "Belgian Army",
-      "clanLevel": 34,
-      "members": 47,
+      "rank": 121,
+      "previousRank": 159,
+      "tag": "#99LPJJV9",
+      "name": "gorkha rocks",
+      "clanLevel": 33,
+      "members": 50,
       "clanBuilderBasePoints": 46907,
       "clanVersusPoints": 46907,
       "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/y65yRY3mkiy_djlqFO4KoorPn87GM7IDJ5_zOnx2G9E.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/y65yRY3mkiy_djlqFO4KoorPn87GM7IDJ5_zOnx2G9E.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/y65yRY3mkiy_djlqFO4KoorPn87GM7IDJ5_zOnx2G9E.png"
-      }
-    },
-    {
-      "rank": 121,
-      "previousRank": 116,
-      "tag": "#2QJCYCYC0",
-      "name": "امیر",
-      "clanLevel": 29,
-      "members": 50,
-      "clanBuilderBasePoints": 46904,
-      "clanVersusPoints": 46904,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/rb9MjJyop4cESnhG8F7UxGdH1VVyNAR-yAfibGooSOg.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/rb9MjJyop4cESnhG8F7UxGdH1VVyNAR-yAfibGooSOg.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/rb9MjJyop4cESnhG8F7UxGdH1VVyNAR-yAfibGooSOg.png"
+        "small": "https://api-assets.clashofclans.com/badges/70/fUE5a7NOVkgPD2PbJikE8PL2JlS-4au5ka45gagk5w4.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/fUE5a7NOVkgPD2PbJikE8PL2JlS-4au5ka45gagk5w4.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/fUE5a7NOVkgPD2PbJikE8PL2JlS-4au5ka45gagk5w4.png"
       }
     },
     {
       "rank": 122,
-      "previousRank": 264,
-      "tag": "#88LGCLR8",
-      "name": "syria",
-      "clanLevel": 37,
-      "members": 48,
-      "clanBuilderBasePoints": 46897,
-      "clanVersusPoints": 46897,
+      "previousRank": 95,
+      "tag": "#20RR8C8LY",
+      "name": "Nepali Gangster",
+      "clanLevel": 31,
+      "members": 49,
+      "clanBuilderBasePoints": 46904,
+      "clanVersusPoints": 46904,
       "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/gknHFquYwYca315kuiVqqhZTPFJx5iEoRRGmf4bBq88.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/gknHFquYwYca315kuiVqqhZTPFJx5iEoRRGmf4bBq88.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/gknHFquYwYca315kuiVqqhZTPFJx5iEoRRGmf4bBq88.png"
+        "small": "https://api-assets.clashofclans.com/badges/70/9uvYoy28ezG43QMmLw7jT1hgaUv0Y8QemH9-XSD9LX8.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/9uvYoy28ezG43QMmLw7jT1hgaUv0Y8QemH9-XSD9LX8.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/9uvYoy28ezG43QMmLw7jT1hgaUv0Y8QemH9-XSD9LX8.png"
       }
     },
     {
       "rank": 123,
-      "previousRank": 118,
-      "tag": "#2GQPP8G8G",
-      "name": "Légion FRANCE™️",
-      "clanLevel": 23,
-      "members": 50,
-      "clanBuilderBasePoints": 46893,
-      "clanVersusPoints": 46893,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/KCIcpOdrGgh5r-m12B0yqdkcLDzy5WW5R7rxB5JGQaU.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/KCIcpOdrGgh5r-m12B0yqdkcLDzy5WW5R7rxB5JGQaU.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/KCIcpOdrGgh5r-m12B0yqdkcLDzy5WW5R7rxB5JGQaU.png"
-      }
-    },
-    {
-      "rank": 124,
       "previousRank": 117,
       "tag": "#20C9YRP8Q",
       "name": "Voltage",
@@ -1864,22 +1849,22 @@
       }
     },
     {
-      "rank": 125,
-      "previousRank": 120,
-      "tag": "#UQPQ02UL",
-      "name": "Avengers",
-      "clanLevel": 35,
-      "members": 49,
-      "clanBuilderBasePoints": 46885,
-      "clanVersusPoints": 46885,
+      "rank": 124,
+      "previousRank": 152,
+      "tag": "#2Y8U8VRGJ",
+      "name": "نجوم عدن ✨",
+      "clanLevel": 22,
+      "members": 50,
+      "clanBuilderBasePoints": 46892,
+      "clanVersusPoints": 46892,
       "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/VQQI0kCGHErjQycWkDe9vayjFK-UjjqhmJ-jznvJWSY.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/VQQI0kCGHErjQycWkDe9vayjFK-UjjqhmJ-jznvJWSY.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/VQQI0kCGHErjQycWkDe9vayjFK-UjjqhmJ-jznvJWSY.png"
+        "small": "https://api-assets.clashofclans.com/badges/70/9gu7ZfUljm0fX4EftXljEz2w3cvSqH68XTvkKSjjtqk.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/9gu7ZfUljm0fX4EftXljEz2w3cvSqH68XTvkKSjjtqk.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/9gu7ZfUljm0fX4EftXljEz2w3cvSqH68XTvkKSjjtqk.png"
       }
     },
     {
-      "rank": 126,
+      "rank": 125,
       "previousRank": 122,
       "tag": "#YGCJ0U9Y",
       "name": "Vongola_Knights",
@@ -1894,22 +1879,7 @@
       }
     },
     {
-      "rank": 127,
-      "previousRank": 141,
-      "tag": "#L89VQ2L8",
-      "name": "-PALOMARES-",
-      "clanLevel": 38,
-      "members": 48,
-      "clanBuilderBasePoints": 46883,
-      "clanVersusPoints": 46883,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/-vJMG14zW9niVvMZYnJa7_F__atcztMPDZvuxjjm7Dw.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/-vJMG14zW9niVvMZYnJa7_F__atcztMPDZvuxjjm7Dw.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/-vJMG14zW9niVvMZYnJa7_F__atcztMPDZvuxjjm7Dw.png"
-      }
-    },
-    {
-      "rank": 128,
+      "rank": 126,
       "previousRank": 114,
       "tag": "#RGR2PCV",
       "name": "INDO LGR",
@@ -1924,7 +1894,22 @@
       }
     },
     {
-      "rank": 129,
+      "rank": 127,
+      "previousRank": 158,
+      "tag": "#JUPCP29",
+      "name": "NGL WARRIORS",
+      "clanLevel": 34,
+      "members": 50,
+      "clanBuilderBasePoints": 46878,
+      "clanVersusPoints": 46878,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/iz93hvPTol2UdK-lcAd2MWeNfco59IEjmB_4T6Nv7GQ.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/iz93hvPTol2UdK-lcAd2MWeNfco59IEjmB_4T6Nv7GQ.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/iz93hvPTol2UdK-lcAd2MWeNfco59IEjmB_4T6Nv7GQ.png"
+      }
+    },
+    {
+      "rank": 128,
       "previousRank": 123,
       "tag": "#2GP9QPCVQ",
       "name": "สำนักไก่",
@@ -1939,7 +1924,7 @@
       }
     },
     {
-      "rank": 130,
+      "rank": 129,
       "previousRank": 124,
       "tag": "#QG0C2U8Q",
       "name": "王者風雲",
@@ -1951,6 +1936,21 @@
         "small": "https://api-assets.clashofclans.com/badges/70/ApGEhh43qsFKqEybIzv6_vlskX71U2jyYgeKGDT3jU0.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/ApGEhh43qsFKqEybIzv6_vlskX71U2jyYgeKGDT3jU0.png",
         "large": "https://api-assets.clashofclans.com/badges/512/ApGEhh43qsFKqEybIzv6_vlskX71U2jyYgeKGDT3jU0.png"
+      }
+    },
+    {
+      "rank": 130,
+      "previousRank": 126,
+      "tag": "#2LU2V2LPU",
+      "name": "LOST 4",
+      "clanLevel": 30,
+      "members": 50,
+      "clanBuilderBasePoints": 46861,
+      "clanVersusPoints": 46861,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/UPY7VtzGxf06sFuc3YzYCWxodJ5N3r3wM0lcSyswlBs.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/UPY7VtzGxf06sFuc3YzYCWxodJ5N3r3wM0lcSyswlBs.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/UPY7VtzGxf06sFuc3YzYCWxodJ5N3r3wM0lcSyswlBs.png"
       }
     },
     {
@@ -1970,28 +1970,13 @@
     },
     {
       "rank": 132,
-      "previousRank": 131,
-      "tag": "#28YC0Y0VY",
-      "name": "Clan #28YC0Y0VY",
-      "clanLevel": 29,
-      "members": 48,
-      "clanBuilderBasePoints": 46841,
-      "clanVersusPoints": 46841,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/ir96ePUQo_A9-HZF8cSPM5yeGXA3jQ2C1TgmKITXrnc.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/ir96ePUQo_A9-HZF8cSPM5yeGXA3jQ2C1TgmKITXrnc.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/ir96ePUQo_A9-HZF8cSPM5yeGXA3jQ2C1TgmKITXrnc.png"
-      }
-    },
-    {
-      "rank": 133,
       "previousRank": 154,
       "tag": "#2902UG92",
       "name": "PRAESIDIUM WAR",
       "clanLevel": 36,
       "members": 48,
-      "clanBuilderBasePoints": 46840,
-      "clanVersusPoints": 46840,
+      "clanBuilderBasePoints": 46841,
+      "clanVersusPoints": 46841,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/guz_ubVFelN253mCGdoPahdvzwbSfkweTtBzFUhnN-g.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/guz_ubVFelN253mCGdoPahdvzwbSfkweTtBzFUhnN-g.png",
@@ -1999,29 +1984,14 @@
       }
     },
     {
-      "rank": 134,
-      "previousRank": 132,
-      "tag": "#YJ92JYJ9",
-      "name": "الشجاعة",
-      "clanLevel": 31,
-      "members": 48,
-      "clanBuilderBasePoints": 46840,
-      "clanVersusPoints": 46840,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/FrzfwlOmTu2EBgq0n6juK0Gx59UKBdcdGEu74EVer-Y.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/FrzfwlOmTu2EBgq0n6juK0Gx59UKBdcdGEu74EVer-Y.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/FrzfwlOmTu2EBgq0n6juK0Gx59UKBdcdGEu74EVer-Y.png"
-      }
-    },
-    {
-      "rank": 135,
+      "rank": 133,
       "previousRank": 167,
       "tag": "#2820UPPQC",
       "name": "LOST F2P",
       "clanLevel": 33,
       "members": 50,
-      "clanBuilderBasePoints": 46827,
-      "clanVersusPoints": 46827,
+      "clanBuilderBasePoints": 46829,
+      "clanVersusPoints": 46829,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/D2KWsFkmQVgU_iW--dFF0SRUywbQdD7sYqjSl4ELpv8.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/D2KWsFkmQVgU_iW--dFF0SRUywbQdD7sYqjSl4ELpv8.png",
@@ -2029,7 +1999,22 @@
       }
     },
     {
-      "rank": 136,
+      "rank": 134,
+      "previousRank": 348,
+      "tag": "#2CGC0CCVJ",
+      "name": "ＵＺＢＥＫＩＳＴＡＮ ⚡",
+      "clanLevel": 10,
+      "members": 49,
+      "clanBuilderBasePoints": 46822,
+      "clanVersusPoints": 46822,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/HyJZRP7_vzk4tU1j6im_2dJPydH1nGfPtlUOrgRbteY.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/HyJZRP7_vzk4tU1j6im_2dJPydH1nGfPtlUOrgRbteY.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/HyJZRP7_vzk4tU1j6im_2dJPydH1nGfPtlUOrgRbteY.png"
+      }
+    },
+    {
+      "rank": 135,
       "previousRank": 135,
       "tag": "#8RY8Y0VG",
       "name": "B.B.A.Rush",
@@ -2044,44 +2029,14 @@
       }
     },
     {
-      "rank": 137,
-      "previousRank": 185,
-      "tag": "#YRUQJG00",
-      "name": "KERALA",
-      "clanLevel": 39,
-      "members": 50,
-      "clanBuilderBasePoints": 46811,
-      "clanVersusPoints": 46811,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/Bc046kvFWMj0QHN-XUgIR4XgfCMjCjcLBJOKk2nW9Bc.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/Bc046kvFWMj0QHN-XUgIR4XgfCMjCjcLBJOKk2nW9Bc.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/Bc046kvFWMj0QHN-XUgIR4XgfCMjCjcLBJOKk2nW9Bc.png"
-      }
-    },
-    {
-      "rank": 138,
-      "previousRank": 138,
-      "tag": "#8J09RQC2",
-      "name": "**СтарПерцы**",
-      "clanLevel": 39,
-      "members": 50,
-      "clanBuilderBasePoints": 46810,
-      "clanVersusPoints": 46810,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/otKfNYMt7xFgWv1cPvfQofoZBvC9BjkWgkokwUNQnCg.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/otKfNYMt7xFgWv1cPvfQofoZBvC9BjkWgkokwUNQnCg.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/otKfNYMt7xFgWv1cPvfQofoZBvC9BjkWgkokwUNQnCg.png"
-      }
-    },
-    {
-      "rank": 139,
+      "rank": 136,
       "previousRank": 196,
       "tag": "#99LLJR8R",
       "name": "Viktori",
       "clanLevel": 37,
       "members": 50,
-      "clanBuilderBasePoints": 46805,
-      "clanVersusPoints": 46805,
+      "clanBuilderBasePoints": 46806,
+      "clanVersusPoints": 46806,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/iHrM2rimvn9tOwX3XwmQlk_IwCwlFWIN3CrfMON9P_o.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/iHrM2rimvn9tOwX3XwmQlk_IwCwlFWIN3CrfMON9P_o.png",
@@ -2089,52 +2044,67 @@
       }
     },
     {
-      "rank": 140,
-      "previousRank": 137,
-      "tag": "#P0CCP9JU",
-      "name": ".50cal",
-      "clanLevel": 38,
+      "rank": 137,
+      "previousRank": 116,
+      "tag": "#2QJCYCYC0",
+      "name": "امیر",
+      "clanLevel": 29,
       "members": 49,
-      "clanBuilderBasePoints": 46801,
-      "clanVersusPoints": 46801,
+      "clanBuilderBasePoints": 46805,
+      "clanVersusPoints": 46805,
       "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/tJjgD9PrbrLB4alt_FJmAWj-TCtu1g7zSU9GhdbLXEk.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/tJjgD9PrbrLB4alt_FJmAWj-TCtu1g7zSU9GhdbLXEk.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/tJjgD9PrbrLB4alt_FJmAWj-TCtu1g7zSU9GhdbLXEk.png"
+        "small": "https://api-assets.clashofclans.com/badges/70/rb9MjJyop4cESnhG8F7UxGdH1VVyNAR-yAfibGooSOg.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/rb9MjJyop4cESnhG8F7UxGdH1VVyNAR-yAfibGooSOg.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/rb9MjJyop4cESnhG8F7UxGdH1VVyNAR-yAfibGooSOg.png"
+      }
+    },
+    {
+      "rank": 138,
+      "previousRank": 171,
+      "tag": "#LYGJ0G9Y",
+      "name": "Tabriz.Az",
+      "clanLevel": 34,
+      "members": 49,
+      "clanBuilderBasePoints": 46803,
+      "clanVersusPoints": 46803,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/TDLDbSxdtjbIHE67gv5fCyLvwhIZJVAgB2JfYFX5owo.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/TDLDbSxdtjbIHE67gv5fCyLvwhIZJVAgB2JfYFX5owo.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/TDLDbSxdtjbIHE67gv5fCyLvwhIZJVAgB2JfYFX5owo.png"
+      }
+    },
+    {
+      "rank": 139,
+      "previousRank": 138,
+      "tag": "#8J09RQC2",
+      "name": "**СтарПерцы**",
+      "clanLevel": 39,
+      "members": 50,
+      "clanBuilderBasePoints": 46799,
+      "clanVersusPoints": 46799,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/otKfNYMt7xFgWv1cPvfQofoZBvC9BjkWgkokwUNQnCg.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/otKfNYMt7xFgWv1cPvfQofoZBvC9BjkWgkokwUNQnCg.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/otKfNYMt7xFgWv1cPvfQofoZBvC9BjkWgkokwUNQnCg.png"
+      }
+    },
+    {
+      "rank": 140,
+      "previousRank": 69,
+      "tag": "#2P0J9L8GQ",
+      "name": "Uk lordz",
+      "clanLevel": 29,
+      "members": 47,
+      "clanBuilderBasePoints": 46789,
+      "clanVersusPoints": 46789,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/ZYm_aHWt5H2oCojr2tQPGbeYgS7Fb0U-D03dmgmTcuA.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/ZYm_aHWt5H2oCojr2tQPGbeYgS7Fb0U-D03dmgmTcuA.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/ZYm_aHWt5H2oCojr2tQPGbeYgS7Fb0U-D03dmgmTcuA.png"
       }
     },
     {
       "rank": 141,
-      "previousRank": 136,
-      "tag": "#2RLRLVGGJ",
-      "name": "Dark Heroes Inc",
-      "clanLevel": 22,
-      "members": 49,
-      "clanBuilderBasePoints": 46796,
-      "clanVersusPoints": 46796,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/NQd9TWNnoGj05GiRq0iAqCET3cjT93Ew6YeNCGHWU3I.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/NQd9TWNnoGj05GiRq0iAqCET3cjT93Ew6YeNCGHWU3I.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/NQd9TWNnoGj05GiRq0iAqCET3cjT93Ew6YeNCGHWU3I.png"
-      }
-    },
-    {
-      "rank": 142,
-      "previousRank": 143,
-      "tag": "#2GJ2JVJ2",
-      "name": "ScorpianSkool-1",
-      "clanLevel": 36,
-      "members": 50,
-      "clanBuilderBasePoints": 46789,
-      "clanVersusPoints": 46789,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/5y0ehdsG_iW8Aib8MLOiPJFdTdrgfdaOxrsiTysgJko.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/5y0ehdsG_iW8Aib8MLOiPJFdTdrgfdaOxrsiTysgJko.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/5y0ehdsG_iW8Aib8MLOiPJFdTdrgfdaOxrsiTysgJko.png"
-      }
-    },
-    {
-      "rank": 143,
       "previousRank": 127,
       "tag": "#2V8QC2V",
       "name": "Quality",
@@ -2149,37 +2119,37 @@
       }
     },
     {
+      "rank": 142,
+      "previousRank": 187,
+      "tag": "#LG82JY9R",
+      "name": "BeePeefamily",
+      "clanLevel": 32,
+      "members": 49,
+      "clanBuilderBasePoints": 46785,
+      "clanVersusPoints": 46785,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/Y3gUD4GlHo-3Q1tBx3bnZ-vK97UU7dlCYN5tXy9Bi-w.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/Y3gUD4GlHo-3Q1tBx3bnZ-vK97UU7dlCYN5tXy9Bi-w.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/Y3gUD4GlHo-3Q1tBx3bnZ-vK97UU7dlCYN5tXy9Bi-w.png"
+      }
+    },
+    {
+      "rank": 143,
+      "previousRank": 230,
+      "tag": "#UGYJ0RP0",
+      "name": "TAMIL SPARTANZz",
+      "clanLevel": 31,
+      "members": 49,
+      "clanBuilderBasePoints": 46782,
+      "clanVersusPoints": 46782,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/gi58NS9TMcj0A6D6PjqbJsq8z9G6tdHLaM2QnOwaCLs.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/gi58NS9TMcj0A6D6PjqbJsq8z9G6tdHLaM2QnOwaCLs.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/gi58NS9TMcj0A6D6PjqbJsq8z9G6tdHLaM2QnOwaCLs.png"
+      }
+    },
+    {
       "rank": 144,
-      "previousRank": 181,
-      "tag": "#8G90L0J",
-      "name": "دخترونه",
-      "clanLevel": 38,
-      "members": 47,
-      "clanBuilderBasePoints": 46783,
-      "clanVersusPoints": 46783,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/hP_7NQ8fm2ZJggUnuLSMDWVG7-O9kFbn7hRhPHHWtXg.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/hP_7NQ8fm2ZJggUnuLSMDWVG7-O9kFbn7hRhPHHWtXg.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/hP_7NQ8fm2ZJggUnuLSMDWVG7-O9kFbn7hRhPHHWtXg.png"
-      }
-    },
-    {
-      "rank": 145,
-      "previousRank": 69,
-      "tag": "#2P0J9L8GQ",
-      "name": "Uk lordz",
-      "clanLevel": 29,
-      "members": 47,
-      "clanBuilderBasePoints": 46777,
-      "clanVersusPoints": 46777,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/ZYm_aHWt5H2oCojr2tQPGbeYgS7Fb0U-D03dmgmTcuA.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/ZYm_aHWt5H2oCojr2tQPGbeYgS7Fb0U-D03dmgmTcuA.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/ZYm_aHWt5H2oCojr2tQPGbeYgS7Fb0U-D03dmgmTcuA.png"
-      }
-    },
-    {
-      "rank": 146,
       "previousRank": 142,
       "tag": "#829V2L29",
       "name": "kenya clan",
@@ -2194,7 +2164,7 @@
       }
     },
     {
-      "rank": 147,
+      "rank": 145,
       "previousRank": 193,
       "tag": "#22YLV90LJ",
       "name": "RoyalGhosts",
@@ -2209,59 +2179,14 @@
       }
     },
     {
-      "rank": 148,
-      "previousRank": 272,
-      "tag": "#YPUYRU0G",
-      "name": "BAD GIRLs",
-      "clanLevel": 38,
-      "members": 49,
-      "clanBuilderBasePoints": 46767,
-      "clanVersusPoints": 46767,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/umZh3456-18B3eiOa6eICMMAgVw49dzzOgCPEuz5KUo.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/umZh3456-18B3eiOa6eICMMAgVw49dzzOgCPEuz5KUo.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/umZh3456-18B3eiOa6eICMMAgVw49dzzOgCPEuz5KUo.png"
-      }
-    },
-    {
-      "rank": 149,
-      "previousRank": 145,
-      "tag": "#PPV9LVPR",
-      "name": "Gohar Land",
-      "clanLevel": 32,
-      "members": 50,
-      "clanBuilderBasePoints": 46766,
-      "clanVersusPoints": 46766,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/YDMzNqyY7RVMy2bZfhou2UvnMEbI2aUw_16csDnQYy8.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/YDMzNqyY7RVMy2bZfhou2UvnMEbI2aUw_16csDnQYy8.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/YDMzNqyY7RVMy2bZfhou2UvnMEbI2aUw_16csDnQYy8.png"
-      }
-    },
-    {
-      "rank": 150,
-      "previousRank": 100,
-      "tag": "#2CQ98VYV",
-      "name": "Fun Lounge",
-      "clanLevel": 35,
-      "members": 49,
-      "clanBuilderBasePoints": 46763,
-      "clanVersusPoints": 46763,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/YNLAMEYR1m7UbhBPqwA6axMmfugK_S4FJsdQwGbA5cY.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/YNLAMEYR1m7UbhBPqwA6axMmfugK_S4FJsdQwGbA5cY.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/YNLAMEYR1m7UbhBPqwA6axMmfugK_S4FJsdQwGbA5cY.png"
-      }
-    },
-    {
-      "rank": 151,
+      "rank": 146,
       "previousRank": 146,
       "tag": "#G9YQQV9",
       "name": "ありがとう",
       "clanLevel": 33,
       "members": 50,
-      "clanBuilderBasePoints": 46762,
-      "clanVersusPoints": 46762,
+      "clanBuilderBasePoints": 46768,
+      "clanVersusPoints": 46768,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/wM1-ppEpFexuO4Q3dMgHoRcKkxuyKsJeLodj7OjolYE.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/wM1-ppEpFexuO4Q3dMgHoRcKkxuyKsJeLodj7OjolYE.png",
@@ -2269,7 +2194,22 @@
       }
     },
     {
-      "rank": 152,
+      "rank": 147,
+      "previousRank": 145,
+      "tag": "#PPV9LVPR",
+      "name": "Gohar Land",
+      "clanLevel": 32,
+      "members": 50,
+      "clanBuilderBasePoints": 46764,
+      "clanVersusPoints": 46764,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/YDMzNqyY7RVMy2bZfhou2UvnMEbI2aUw_16csDnQYy8.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/YDMzNqyY7RVMy2bZfhou2UvnMEbI2aUw_16csDnQYy8.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/YDMzNqyY7RVMy2bZfhou2UvnMEbI2aUw_16csDnQYy8.png"
+      }
+    },
+    {
+      "rank": 148,
       "previousRank": 130,
       "tag": "#UVLUGP8U",
       "name": "Authentisch",
@@ -2284,22 +2224,22 @@
       }
     },
     {
-      "rank": 153,
-      "previousRank": 192,
-      "tag": "#9YVC2QL8",
-      "name": "iran war",
-      "clanLevel": 34,
+      "rank": 149,
+      "previousRank": 373,
+      "tag": "#2YYR8VQCL",
+      "name": "Heroes",
+      "clanLevel": 33,
       "members": 50,
-      "clanBuilderBasePoints": 46751,
-      "clanVersusPoints": 46751,
+      "clanBuilderBasePoints": 46759,
+      "clanVersusPoints": 46759,
       "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/cT6JVrvHbZLu2oXxg8Q-nngaIYcYn7oE_oyrTAKg8VQ.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/cT6JVrvHbZLu2oXxg8Q-nngaIYcYn7oE_oyrTAKg8VQ.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/cT6JVrvHbZLu2oXxg8Q-nngaIYcYn7oE_oyrTAKg8VQ.png"
+        "small": "https://api-assets.clashofclans.com/badges/70/VYlJFu65ydpp6I1p9amBis6dNZxBjcvJkJgwp-PE4-k.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/VYlJFu65ydpp6I1p9amBis6dNZxBjcvJkJgwp-PE4-k.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/VYlJFu65ydpp6I1p9amBis6dNZxBjcvJkJgwp-PE4-k.png"
       }
     },
     {
-      "rank": 154,
+      "rank": 150,
       "previousRank": 151,
       "tag": "#P9JPU9QV",
       "name": "#DangerZone",
@@ -2314,7 +2254,7 @@
       }
     },
     {
-      "rank": 155,
+      "rank": 151,
       "previousRank": 148,
       "tag": "#GYG9098",
       "name": "Welteliete",
@@ -2329,7 +2269,7 @@
       }
     },
     {
-      "rank": 156,
+      "rank": 152,
       "previousRank": 150,
       "tag": "#9UJ2VGGV",
       "name": "Al forsan",
@@ -2344,14 +2284,14 @@
       }
     },
     {
-      "rank": 157,
+      "rank": 153,
       "previousRank": 147,
       "tag": "#82CJCVUY",
       "name": "PETLYA",
       "clanLevel": 36,
       "members": 48,
-      "clanBuilderBasePoints": 46748,
-      "clanVersusPoints": 46748,
+      "clanBuilderBasePoints": 46747,
+      "clanVersusPoints": 46747,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/pEhRclBGdn57cArYrSgHOHwQVopVLbpwXrBDhduusgI.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/pEhRclBGdn57cArYrSgHOHwQVopVLbpwXrBDhduusgI.png",
@@ -2359,67 +2299,37 @@
       }
     },
     {
-      "rank": 158,
-      "previousRank": 158,
-      "tag": "#JUPCP29",
-      "name": "NGL WARRIORS",
-      "clanLevel": 34,
-      "members": 49,
-      "clanBuilderBasePoints": 46739,
-      "clanVersusPoints": 46739,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/iz93hvPTol2UdK-lcAd2MWeNfco59IEjmB_4T6Nv7GQ.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/iz93hvPTol2UdK-lcAd2MWeNfco59IEjmB_4T6Nv7GQ.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/iz93hvPTol2UdK-lcAd2MWeNfco59IEjmB_4T6Nv7GQ.png"
-      }
-    },
-    {
-      "rank": 159,
-      "previousRank": 254,
-      "tag": "#2GPGGQ0R9",
-      "name": "Greece world",
-      "clanLevel": 30,
-      "members": 49,
-      "clanBuilderBasePoints": 46724,
-      "clanVersusPoints": 46724,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/CBu8_xFGIEg2LhwSQ4CftpM2KwtTzyqNT0ZRgX7_V1Q.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/CBu8_xFGIEg2LhwSQ4CftpM2KwtTzyqNT0ZRgX7_V1Q.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/CBu8_xFGIEg2LhwSQ4CftpM2KwtTzyqNT0ZRgX7_V1Q.png"
-      }
-    },
-    {
-      "rank": 160,
-      "previousRank": 190,
-      "tag": "#8GYJCRYJ",
-      "name": "PROJECT E",
-      "clanLevel": 44,
-      "members": 49,
-      "clanBuilderBasePoints": 46722,
-      "clanVersusPoints": 46722,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/7cNBw5xaRRyqa8elyBsmHmv_5pdVf5a4VJ3vufwCjmw.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/7cNBw5xaRRyqa8elyBsmHmv_5pdVf5a4VJ3vufwCjmw.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/7cNBw5xaRRyqa8elyBsmHmv_5pdVf5a4VJ3vufwCjmw.png"
-      }
-    },
-    {
-      "rank": 161,
-      "previousRank": 155,
-      "tag": "#Q2V2LL2L",
-      "name": "無言",
-      "clanLevel": 35,
+      "rank": 154,
+      "previousRank": 153,
+      "tag": "#2PJRPC0UC",
+      "name": "The Wolf Pack",
+      "clanLevel": 32,
       "members": 47,
-      "clanBuilderBasePoints": 46720,
-      "clanVersusPoints": 46720,
+      "clanBuilderBasePoints": 46737,
+      "clanVersusPoints": 46737,
       "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/wORjv0WcJufjJXpYCWmwVpWsWYCDz17ZEprFxuxRSRE.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/wORjv0WcJufjJXpYCWmwVpWsWYCDz17ZEprFxuxRSRE.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/wORjv0WcJufjJXpYCWmwVpWsWYCDz17ZEprFxuxRSRE.png"
+        "small": "https://api-assets.clashofclans.com/badges/70/rT1xU9NAJCz9yKbn5n6ZKXEPmpv6RnwuC4tNcqxlnK4.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/rT1xU9NAJCz9yKbn5n6ZKXEPmpv6RnwuC4tNcqxlnK4.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/rT1xU9NAJCz9yKbn5n6ZKXEPmpv6RnwuC4tNcqxlnK4.png"
       }
     },
     {
-      "rank": 162,
+      "rank": 155,
+      "previousRank": 405,
+      "tag": "#2J922VYQ0",
+      "name": "Get Cooked!",
+      "clanLevel": 11,
+      "members": 49,
+      "clanBuilderBasePoints": 46732,
+      "clanVersusPoints": 46732,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/m6M7l93H7463X7knSbBf0Bbc-Vf0HiQvlKAtyToaqrk.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/m6M7l93H7463X7knSbBf0Bbc-Vf0HiQvlKAtyToaqrk.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/m6M7l93H7463X7knSbBf0Bbc-Vf0HiQvlKAtyToaqrk.png"
+      }
+    },
+    {
+      "rank": 156,
       "previousRank": 156,
       "tag": "#8CLRLJC0",
       "name": "SLOVENIAN FIRE",
@@ -2434,22 +2344,52 @@
       }
     },
     {
-      "rank": 163,
-      "previousRank": 160,
-      "tag": "#RP8UL209",
-      "name": "無言OK援軍のみ活用クラン",
-      "clanLevel": 34,
-      "members": 48,
-      "clanBuilderBasePoints": 46705,
-      "clanVersusPoints": 46705,
+      "rank": 157,
+      "previousRank": 155,
+      "tag": "#Q2V2LL2L",
+      "name": "無言",
+      "clanLevel": 35,
+      "members": 47,
+      "clanBuilderBasePoints": 46713,
+      "clanVersusPoints": 46713,
       "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/wXeFl-Kjo9gQfLqhCBN-rJ8--S13_LRHXp8uFd8VDuI.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/wXeFl-Kjo9gQfLqhCBN-rJ8--S13_LRHXp8uFd8VDuI.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/wXeFl-Kjo9gQfLqhCBN-rJ8--S13_LRHXp8uFd8VDuI.png"
+        "small": "https://api-assets.clashofclans.com/badges/70/wORjv0WcJufjJXpYCWmwVpWsWYCDz17ZEprFxuxRSRE.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/wORjv0WcJufjJXpYCWmwVpWsWYCDz17ZEprFxuxRSRE.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/wORjv0WcJufjJXpYCWmwVpWsWYCDz17ZEprFxuxRSRE.png"
       }
     },
     {
-      "rank": 164,
+      "rank": 158,
+      "previousRank": 223,
+      "tag": "#29QPVJJUY",
+      "name": "KSA",
+      "clanLevel": 26,
+      "members": 49,
+      "clanBuilderBasePoints": 46709,
+      "clanVersusPoints": 46709,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/tWqtfkBCNSFI6prQ9dP7Q-LxTIr2_4PUe-LxRbICiSU.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/tWqtfkBCNSFI6prQ9dP7Q-LxTIr2_4PUe-LxRbICiSU.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/tWqtfkBCNSFI6prQ9dP7Q-LxTIr2_4PUe-LxRbICiSU.png"
+      }
+    },
+    {
+      "rank": 159,
+      "previousRank": 254,
+      "tag": "#2GPGGQ0R9",
+      "name": "Greece world",
+      "clanLevel": 30,
+      "members": 49,
+      "clanBuilderBasePoints": 46706,
+      "clanVersusPoints": 46706,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/CBu8_xFGIEg2LhwSQ4CftpM2KwtTzyqNT0ZRgX7_V1Q.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/CBu8_xFGIEg2LhwSQ4CftpM2KwtTzyqNT0ZRgX7_V1Q.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/CBu8_xFGIEg2LhwSQ4CftpM2KwtTzyqNT0ZRgX7_V1Q.png"
+      }
+    },
+    {
+      "rank": 160,
       "previousRank": 175,
       "tag": "#2YQLJQR9Y",
       "name": "M⭕NSTER",
@@ -2464,22 +2404,127 @@
       }
     },
     {
-      "rank": 165,
-      "previousRank": 210,
-      "tag": "#VUY90VPJ",
-      "name": "АЗЕ КАРАБАХ",
-      "clanLevel": 35,
-      "members": 50,
-      "clanBuilderBasePoints": 46689,
-      "clanVersusPoints": 46689,
+      "rank": 161,
+      "previousRank": 160,
+      "tag": "#RP8UL209",
+      "name": "無言OK援軍のみ活用クラン",
+      "clanLevel": 34,
+      "members": 48,
+      "clanBuilderBasePoints": 46705,
+      "clanVersusPoints": 46705,
       "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/ss3IQCdmPfbT2jf7oqyDj9XVNXGJyvPmaBJ1nOdYEYQ.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/ss3IQCdmPfbT2jf7oqyDj9XVNXGJyvPmaBJ1nOdYEYQ.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/ss3IQCdmPfbT2jf7oqyDj9XVNXGJyvPmaBJ1nOdYEYQ.png"
+        "small": "https://api-assets.clashofclans.com/badges/70/wXeFl-Kjo9gQfLqhCBN-rJ8--S13_LRHXp8uFd8VDuI.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/wXeFl-Kjo9gQfLqhCBN-rJ8--S13_LRHXp8uFd8VDuI.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/wXeFl-Kjo9gQfLqhCBN-rJ8--S13_LRHXp8uFd8VDuI.png"
+      }
+    },
+    {
+      "rank": 162,
+      "previousRank": 120,
+      "tag": "#UQPQ02UL",
+      "name": "Avengers",
+      "clanLevel": 35,
+      "members": 48,
+      "clanBuilderBasePoints": 46697,
+      "clanVersusPoints": 46697,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/VQQI0kCGHErjQycWkDe9vayjFK-UjjqhmJ-jznvJWSY.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/VQQI0kCGHErjQycWkDe9vayjFK-UjjqhmJ-jznvJWSY.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/VQQI0kCGHErjQycWkDe9vayjFK-UjjqhmJ-jznvJWSY.png"
+      }
+    },
+    {
+      "rank": 163,
+      "previousRank": 110,
+      "tag": "#2R2R9JP2C",
+      "name": "WAR MASTER",
+      "clanLevel": 22,
+      "members": 49,
+      "clanBuilderBasePoints": 46693,
+      "clanVersusPoints": 46693,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/NQd9TWNnoGj05GiRq0iAqCET3cjT93Ew6YeNCGHWU3I.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/NQd9TWNnoGj05GiRq0iAqCET3cjT93Ew6YeNCGHWU3I.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/NQd9TWNnoGj05GiRq0iAqCET3cjT93Ew6YeNCGHWU3I.png"
+      }
+    },
+    {
+      "rank": 164,
+      "previousRank": 189,
+      "tag": "#9892JU",
+      "name": "Gujarat Warrior",
+      "clanLevel": 37,
+      "members": 45,
+      "clanBuilderBasePoints": 46691,
+      "clanVersusPoints": 46691,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/g5pcZRwAWWsP6IL5gS-5JyJc8zbo4JJZkEE2w0HpPUI.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/g5pcZRwAWWsP6IL5gS-5JyJc8zbo4JJZkEE2w0HpPUI.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/g5pcZRwAWWsP6IL5gS-5JyJc8zbo4JJZkEE2w0HpPUI.png"
+      }
+    },
+    {
+      "rank": 165,
+      "previousRank": 272,
+      "tag": "#YPUYRU0G",
+      "name": "BAD GIRLs",
+      "clanLevel": 38,
+      "members": 48,
+      "clanBuilderBasePoints": 46685,
+      "clanVersusPoints": 46685,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/umZh3456-18B3eiOa6eICMMAgVw49dzzOgCPEuz5KUo.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/umZh3456-18B3eiOa6eICMMAgVw49dzzOgCPEuz5KUo.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/umZh3456-18B3eiOa6eICMMAgVw49dzzOgCPEuz5KUo.png"
       }
     },
     {
       "rank": 166,
+      "previousRank": 93,
+      "tag": "#2R98Y8YUJ",
+      "name": "Get Buttered!",
+      "clanLevel": 24,
+      "members": 45,
+      "clanBuilderBasePoints": 46680,
+      "clanVersusPoints": 46680,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/KCRfagEOkCkv4yu10iuDj3DR-AyhKPzMq5ZTNf5Xdh0.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/KCRfagEOkCkv4yu10iuDj3DR-AyhKPzMq5ZTNf5Xdh0.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/KCRfagEOkCkv4yu10iuDj3DR-AyhKPzMq5ZTNf5Xdh0.png"
+      }
+    },
+    {
+      "rank": 167,
+      "previousRank": 131,
+      "tag": "#28YC0Y0VY",
+      "name": "Clan #28YC0Y0VY",
+      "clanLevel": 29,
+      "members": 47,
+      "clanBuilderBasePoints": 46676,
+      "clanVersusPoints": 46676,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/ir96ePUQo_A9-HZF8cSPM5yeGXA3jQ2C1TgmKITXrnc.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/ir96ePUQo_A9-HZF8cSPM5yeGXA3jQ2C1TgmKITXrnc.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/ir96ePUQo_A9-HZF8cSPM5yeGXA3jQ2C1TgmKITXrnc.png"
+      }
+    },
+    {
+      "rank": 168,
+      "previousRank": 209,
+      "tag": "#PU8P822V",
+      "name": "Jai Nepal",
+      "clanLevel": 31,
+      "members": 50,
+      "clanBuilderBasePoints": 46675,
+      "clanVersusPoints": 46675,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/rprR8He11FaXIGCY9F2lf5o_Io_bn3zGyn8UIqJ2S_4.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/rprR8He11FaXIGCY9F2lf5o_Io_bn3zGyn8UIqJ2S_4.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/rprR8He11FaXIGCY9F2lf5o_Io_bn3zGyn8UIqJ2S_4.png"
+      }
+    },
+    {
+      "rank": 169,
       "previousRank": 166,
       "tag": "#2QCV2GYVV",
       "name": "#amc mini",
@@ -2494,7 +2539,7 @@
       }
     },
     {
-      "rank": 167,
+      "rank": 170,
       "previousRank": 165,
       "tag": "#28L2G9P2U",
       "name": "Infinite War",
@@ -2509,14 +2554,14 @@
       }
     },
     {
-      "rank": 168,
+      "rank": 171,
       "previousRank": 208,
       "tag": "#8G8U9RRL",
       "name": "Drachenkult",
       "clanLevel": 23,
       "members": 49,
-      "clanBuilderBasePoints": 46657,
-      "clanVersusPoints": 46657,
+      "clanBuilderBasePoints": 46662,
+      "clanVersusPoints": 46662,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/htP9fQaA5YfoLG7o32Bwqaoy4Yn9si3ZZxeJ0F9HoLk.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/htP9fQaA5YfoLG7o32Bwqaoy4Yn9si3ZZxeJ0F9HoLk.png",
@@ -2524,22 +2569,7 @@
       }
     },
     {
-      "rank": 169,
-      "previousRank": 174,
-      "tag": "#9880VCU2",
-      "name": "Bulgaria United",
-      "clanLevel": 39,
-      "members": 48,
-      "clanBuilderBasePoints": 46655,
-      "clanVersusPoints": 46655,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/pGVtqwUSJ5AxH8AiHky87WRWaIBarHT8Idu-uaUHDyk.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/pGVtqwUSJ5AxH8AiHky87WRWaIBarHT8Idu-uaUHDyk.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/pGVtqwUSJ5AxH8AiHky87WRWaIBarHT8Idu-uaUHDyk.png"
-      }
-    },
-    {
-      "rank": 170,
+      "rank": 172,
       "previousRank": 241,
       "tag": "#RJJG0QGR",
       "name": "DANGER ATTACKER",
@@ -2554,7 +2584,7 @@
       }
     },
     {
-      "rank": 171,
+      "rank": 173,
       "previousRank": 170,
       "tag": "#28UYU9Q2",
       "name": "GNADENLOS",
@@ -2569,7 +2599,7 @@
       }
     },
     {
-      "rank": 172,
+      "rank": 174,
       "previousRank": 172,
       "tag": "#UUC8QPP",
       "name": "KING'S DESTINY",
@@ -2584,7 +2614,7 @@
       }
     },
     {
-      "rank": 173,
+      "rank": 175,
       "previousRank": 173,
       "tag": "#2U2PPPP2C",
       "name": "ㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
@@ -2599,7 +2629,22 @@
       }
     },
     {
-      "rank": 174,
+      "rank": 176,
+      "previousRank": 174,
+      "tag": "#9880VCU2",
+      "name": "Bulgaria United",
+      "clanLevel": 39,
+      "members": 48,
+      "clanBuilderBasePoints": 46652,
+      "clanVersusPoints": 46652,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/pGVtqwUSJ5AxH8AiHky87WRWaIBarHT8Idu-uaUHDyk.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/pGVtqwUSJ5AxH8AiHky87WRWaIBarHT8Idu-uaUHDyk.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/pGVtqwUSJ5AxH8AiHky87WRWaIBarHT8Idu-uaUHDyk.png"
+      }
+    },
+    {
+      "rank": 177,
       "previousRank": 177,
       "tag": "#2QR2YGRG0",
       "name": "CHAPEUS D.PALHA",
@@ -2614,29 +2659,29 @@
       }
     },
     {
-      "rank": 175,
-      "previousRank": 144,
-      "tag": "#8CYUUPCV",
-      "name": "일상같은 COC",
-      "clanLevel": 36,
-      "members": 47,
-      "clanBuilderBasePoints": 46635,
-      "clanVersusPoints": 46635,
+      "rank": 178,
+      "previousRank": 102,
+      "tag": "#2LL9UY9LQ",
+      "name": "PREDATOR LIGUE",
+      "clanLevel": 23,
+      "members": 49,
+      "clanBuilderBasePoints": 46636,
+      "clanVersusPoints": 46636,
       "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/2rq67kcE3hTCXKSkJkAQY3kW41cJ9rj7xu_QwvcFo0M.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/2rq67kcE3hTCXKSkJkAQY3kW41cJ9rj7xu_QwvcFo0M.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/2rq67kcE3hTCXKSkJkAQY3kW41cJ9rj7xu_QwvcFo0M.png"
+        "small": "https://api-assets.clashofclans.com/badges/70/wB-zozpuRZlIQqM7DyhD_sATNPoaI7NeQsuSuDyyiOw.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/wB-zozpuRZlIQqM7DyhD_sATNPoaI7NeQsuSuDyyiOw.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/wB-zozpuRZlIQqM7DyhD_sATNPoaI7NeQsuSuDyyiOw.png"
       }
     },
     {
-      "rank": 176,
+      "rank": 179,
       "previousRank": 178,
       "tag": "#UR2LY9UR",
       "name": "Fúria",
       "clanLevel": 35,
       "members": 50,
-      "clanBuilderBasePoints": 46634,
-      "clanVersusPoints": 46634,
+      "clanBuilderBasePoints": 46636,
+      "clanVersusPoints": 46636,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/sE2cTvs1f_T9CnpHmFCnU4MhEYUpR8aI5poDeTIuyB4.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/sE2cTvs1f_T9CnpHmFCnU4MhEYUpR8aI5poDeTIuyB4.png",
@@ -2644,7 +2689,22 @@
       }
     },
     {
-      "rank": 177,
+      "rank": 180,
+      "previousRank": 144,
+      "tag": "#8CYUUPCV",
+      "name": "일상같은 COC",
+      "clanLevel": 36,
+      "members": 47,
+      "clanBuilderBasePoints": 46631,
+      "clanVersusPoints": 46631,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/2rq67kcE3hTCXKSkJkAQY3kW41cJ9rj7xu_QwvcFo0M.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/2rq67kcE3hTCXKSkJkAQY3kW41cJ9rj7xu_QwvcFo0M.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/2rq67kcE3hTCXKSkJkAQY3kW41cJ9rj7xu_QwvcFo0M.png"
+      }
+    },
+    {
+      "rank": 181,
       "previousRank": 179,
       "tag": "#YJR0QJU2",
       "name": "Ninja Bakery",
@@ -2659,29 +2719,29 @@
       }
     },
     {
-      "rank": 178,
-      "previousRank": 223,
-      "tag": "#29QPVJJUY",
-      "name": "KSA",
-      "clanLevel": 26,
+      "rank": 182,
+      "previousRank": 238,
+      "tag": "#C0RUP9P",
+      "name": "Mystic Delight",
+      "clanLevel": 33,
       "members": 48,
-      "clanBuilderBasePoints": 46630,
-      "clanVersusPoints": 46630,
+      "clanBuilderBasePoints": 46629,
+      "clanVersusPoints": 46629,
       "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/tWqtfkBCNSFI6prQ9dP7Q-LxTIr2_4PUe-LxRbICiSU.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/tWqtfkBCNSFI6prQ9dP7Q-LxTIr2_4PUe-LxRbICiSU.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/tWqtfkBCNSFI6prQ9dP7Q-LxTIr2_4PUe-LxRbICiSU.png"
+        "small": "https://api-assets.clashofclans.com/badges/70/Op8ojM-mQwKphF9fbOe4H7EG-ewJwnLnDN8UZKocYyw.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/Op8ojM-mQwKphF9fbOe4H7EG-ewJwnLnDN8UZKocYyw.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/Op8ojM-mQwKphF9fbOe4H7EG-ewJwnLnDN8UZKocYyw.png"
       }
     },
     {
-      "rank": 179,
+      "rank": 183,
       "previousRank": 129,
       "tag": "#8GUVL89Y",
       "name": "Emris",
       "clanLevel": 39,
       "members": 49,
-      "clanBuilderBasePoints": 46630,
-      "clanVersusPoints": 46630,
+      "clanBuilderBasePoints": 46628,
+      "clanVersusPoints": 46628,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/V7mqNlWX3EbcbOXuJiuFeLHNkN4_oDfFOlVffeuMVKA.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/V7mqNlWX3EbcbOXuJiuFeLHNkN4_oDfFOlVffeuMVKA.png",
@@ -2689,67 +2749,82 @@
       }
     },
     {
-      "rank": 180,
-      "previousRank": 176,
-      "tag": "#P8CY2P0Q",
-      "name": "Apero forever",
-      "clanLevel": 32,
-      "members": 49,
-      "clanBuilderBasePoints": 46622,
-      "clanVersusPoints": 46622,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/a486rtd8W8XHSNdE60CWW5-tmvMrh3KzI4kl5k-4xE8.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/a486rtd8W8XHSNdE60CWW5-tmvMrh3KzI4kl5k-4xE8.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/a486rtd8W8XHSNdE60CWW5-tmvMrh3KzI4kl5k-4xE8.png"
-      }
-    },
-    {
-      "rank": 181,
-      "previousRank": 180,
-      "tag": "#VLQ8P8RR",
-      "name": "SUPERHEROS",
-      "clanLevel": 35,
-      "members": 46,
-      "clanBuilderBasePoints": 46616,
-      "clanVersusPoints": 46616,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/KvqUvwA1_bHOz87wf46foSycKtKlJqQz1GhsOpq35VY.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/KvqUvwA1_bHOz87wf46foSycKtKlJqQz1GhsOpq35VY.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/KvqUvwA1_bHOz87wf46foSycKtKlJqQz1GhsOpq35VY.png"
-      }
-    },
-    {
-      "rank": 182,
-      "previousRank": 164,
-      "tag": "#L9UUQ2G9",
-      "name": "greater persia",
-      "clanLevel": 30,
-      "members": 48,
-      "clanBuilderBasePoints": 46609,
-      "clanVersusPoints": 46609,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/msR-bbb1Sh9tmSugF1ui7999KQNXXV47JjNlEMmvZEA.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/msR-bbb1Sh9tmSugF1ui7999KQNXXV47JjNlEMmvZEA.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/msR-bbb1Sh9tmSugF1ui7999KQNXXV47JjNlEMmvZEA.png"
-      }
-    },
-    {
-      "rank": 183,
-      "previousRank": 209,
-      "tag": "#PU8P822V",
-      "name": "Jai Nepal",
-      "clanLevel": 31,
-      "members": 50,
-      "clanBuilderBasePoints": 46603,
-      "clanVersusPoints": 46603,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/rprR8He11FaXIGCY9F2lf5o_Io_bn3zGyn8UIqJ2S_4.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/rprR8He11FaXIGCY9F2lf5o_Io_bn3zGyn8UIqJ2S_4.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/rprR8He11FaXIGCY9F2lf5o_Io_bn3zGyn8UIqJ2S_4.png"
-      }
-    },
-    {
       "rank": 184,
+      "previousRank": 309,
+      "tag": "#90Q8RY9R",
+      "name": "Arcline",
+      "clanLevel": 16,
+      "members": 50,
+      "clanBuilderBasePoints": 46620,
+      "clanVersusPoints": 46620,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/lJCygb6_9_ZkAl3Da_O93OxwiyRl6ho0AOzXwHNk8YI.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/lJCygb6_9_ZkAl3Da_O93OxwiyRl6ho0AOzXwHNk8YI.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/lJCygb6_9_ZkAl3Da_O93OxwiyRl6ho0AOzXwHNk8YI.png"
+      }
+    },
+    {
+      "rank": 185,
+      "previousRank": 216,
+      "tag": "#2Q8VRUUYL",
+      "name": "Master Boys",
+      "clanLevel": 31,
+      "members": 49,
+      "clanBuilderBasePoints": 46617,
+      "clanVersusPoints": 46617,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/jg9C2nweW-6xhOxO9Zam9GRR0wymjrzSSeDUJ2uYjp8.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/jg9C2nweW-6xhOxO9Zam9GRR0wymjrzSSeDUJ2uYjp8.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/jg9C2nweW-6xhOxO9Zam9GRR0wymjrzSSeDUJ2uYjp8.png"
+      }
+    },
+    {
+      "rank": 186,
+      "previousRank": 143,
+      "tag": "#2GJ2JVJ2",
+      "name": "ScorpianSkool-1",
+      "clanLevel": 36,
+      "members": 49,
+      "clanBuilderBasePoints": 46617,
+      "clanVersusPoints": 46617,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/5y0ehdsG_iW8Aib8MLOiPJFdTdrgfdaOxrsiTysgJko.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/5y0ehdsG_iW8Aib8MLOiPJFdTdrgfdaOxrsiTysgJko.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/5y0ehdsG_iW8Aib8MLOiPJFdTdrgfdaOxrsiTysgJko.png"
+      }
+    },
+    {
+      "rank": 187,
+      "previousRank": 233,
+      "tag": "#9JJGPCRU",
+      "name": "Iran Paydar",
+      "clanLevel": 43,
+      "members": 49,
+      "clanBuilderBasePoints": 46613,
+      "clanVersusPoints": 46613,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/Sp4qDnsVUT_Xqn5j4pz2HLdjZRxUn9MH0Es61VbcPew.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/Sp4qDnsVUT_Xqn5j4pz2HLdjZRxUn9MH0Es61VbcPew.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/Sp4qDnsVUT_Xqn5j4pz2HLdjZRxUn9MH0Es61VbcPew.png"
+      }
+    },
+    {
+      "rank": 188,
+      "previousRank": 430,
+      "tag": "#9P9JV29G",
+      "name": "KERALA DRAGONS",
+      "clanLevel": 36,
+      "members": 50,
+      "clanBuilderBasePoints": 46606,
+      "clanVersusPoints": 46606,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/zMUZUrpPYl25aQKSsqojtMRrlSq_GPgVE25JJrIXshE.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/zMUZUrpPYl25aQKSsqojtMRrlSq_GPgVE25JJrIXshE.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/zMUZUrpPYl25aQKSsqojtMRrlSq_GPgVE25JJrIXshE.png"
+      }
+    },
+    {
+      "rank": 189,
       "previousRank": 277,
       "tag": "#P9URLP22",
       "name": "UptoyouThaiLand",
@@ -2764,7 +2839,7 @@
       }
     },
     {
-      "rank": 185,
+      "rank": 190,
       "previousRank": 306,
       "tag": "#2GRJLJPCJ",
       "name": "Bar©elona",
@@ -2779,7 +2854,7 @@
       }
     },
     {
-      "rank": 186,
+      "rank": 191,
       "previousRank": 184,
       "tag": "#2G9QQVV2",
       "name": "Class of Clans!",
@@ -2794,89 +2869,14 @@
       }
     },
     {
-      "rank": 187,
-      "previousRank": 809,
-      "tag": "#28LQPUGQY",
-      "name": "امپراطوری",
-      "clanLevel": 38,
-      "members": 50,
-      "clanBuilderBasePoints": 46578,
-      "clanVersusPoints": 46578,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/hP_7NQ8fm2ZJggUnuLSMDWVG7-O9kFbn7hRhPHHWtXg.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/hP_7NQ8fm2ZJggUnuLSMDWVG7-O9kFbn7hRhPHHWtXg.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/hP_7NQ8fm2ZJggUnuLSMDWVG7-O9kFbn7hRhPHHWtXg.png"
-      }
-    },
-    {
-      "rank": 188,
-      "previousRank": 182,
-      "tag": "#22L0RUV",
-      "name": "kings of persia",
-      "clanLevel": 32,
-      "members": 46,
-      "clanBuilderBasePoints": 46562,
-      "clanVersusPoints": 46562,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/ryp0e9jUYG52kNNbLTlO7HHl4lF8rWpXQyMC0ZVzgYc.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/ryp0e9jUYG52kNNbLTlO7HHl4lF8rWpXQyMC0ZVzgYc.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/ryp0e9jUYG52kNNbLTlO7HHl4lF8rWpXQyMC0ZVzgYc.png"
-      }
-    },
-    {
-      "rank": 189,
-      "previousRank": 157,
-      "tag": "#J0Q9JPJ9",
-      "name": "BADSHAH-E-HIND",
-      "clanLevel": 35,
-      "members": 49,
-      "clanBuilderBasePoints": 46561,
-      "clanVersusPoints": 46561,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/NW6jPXUqxxEw8UHmJh04ZRVNecutWIEEPIBIj4Lzf9g.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/NW6jPXUqxxEw8UHmJh04ZRVNecutWIEEPIBIj4Lzf9g.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/NW6jPXUqxxEw8UHmJh04ZRVNecutWIEEPIBIj4Lzf9g.png"
-      }
-    },
-    {
-      "rank": 190,
-      "previousRank": 161,
-      "tag": "#QUR9V0GP",
-      "name": "BD TIGERS",
-      "clanLevel": 29,
-      "members": 48,
-      "clanBuilderBasePoints": 46559,
-      "clanVersusPoints": 46559,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/-GZ6QInDf6WGCIT3YNs6Ht41l_432vAaauYrBu7ZFAk.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/-GZ6QInDf6WGCIT3YNs6Ht41l_432vAaauYrBu7ZFAk.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/-GZ6QInDf6WGCIT3YNs6Ht41l_432vAaauYrBu7ZFAk.png"
-      }
-    },
-    {
-      "rank": 191,
-      "previousRank": 287,
-      "tag": "#2YVPG98C8",
-      "name": "Judo Jungle",
-      "clanLevel": 29,
-      "members": 49,
-      "clanBuilderBasePoints": 46558,
-      "clanVersusPoints": 46558,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/50zy-nt4ylw3ukRuizH8soL9th0YAsZOPgqtVBuW8Lw.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/50zy-nt4ylw3ukRuizH8soL9th0YAsZOPgqtVBuW8Lw.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/50zy-nt4ylw3ukRuizH8soL9th0YAsZOPgqtVBuW8Lw.png"
-      }
-    },
-    {
       "rank": 192,
       "previousRank": 186,
       "tag": "#G8UQ8YJJ",
       "name": "Титаны",
       "clanLevel": 38,
       "members": 50,
-      "clanBuilderBasePoints": 46557,
-      "clanVersusPoints": 46557,
+      "clanBuilderBasePoints": 46559,
+      "clanVersusPoints": 46559,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/WjMDDl7DsjPbl8FiUa8qNpRI5r56ZPzI47GjgFIkUXU.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/WjMDDl7DsjPbl8FiUa8qNpRI5r56ZPzI47GjgFIkUXU.png",
@@ -2885,32 +2885,32 @@
     },
     {
       "rank": 193,
+      "previousRank": 118,
+      "tag": "#2GQPP8G8G",
+      "name": "Légion FRANCE™️",
+      "clanLevel": 23,
+      "members": 48,
+      "clanBuilderBasePoints": 46557,
+      "clanVersusPoints": 46557,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/KCIcpOdrGgh5r-m12B0yqdkcLDzy5WW5R7rxB5JGQaU.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/KCIcpOdrGgh5r-m12B0yqdkcLDzy5WW5R7rxB5JGQaU.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/KCIcpOdrGgh5r-m12B0yqdkcLDzy5WW5R7rxB5JGQaU.png"
+      }
+    },
+    {
+      "rank": 194,
       "previousRank": 205,
       "tag": "#QUL289V",
       "name": "LTU",
       "clanLevel": 38,
       "members": 50,
-      "clanBuilderBasePoints": 46555,
-      "clanVersusPoints": 46555,
+      "clanBuilderBasePoints": 46554,
+      "clanVersusPoints": 46554,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/ZVs1R0tjlBGRHjhNzZErlUqHDv8AxVUPDnpiwfvGSNY.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/ZVs1R0tjlBGRHjhNzZErlUqHDv8AxVUPDnpiwfvGSNY.png",
         "large": "https://api-assets.clashofclans.com/badges/512/ZVs1R0tjlBGRHjhNzZErlUqHDv8AxVUPDnpiwfvGSNY.png"
-      }
-    },
-    {
-      "rank": 194,
-      "previousRank": 230,
-      "tag": "#UGYJ0RP0",
-      "name": "TAMIL SPARTANZz",
-      "clanLevel": 31,
-      "members": 48,
-      "clanBuilderBasePoints": 46552,
-      "clanVersusPoints": 46552,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/gi58NS9TMcj0A6D6PjqbJsq8z9G6tdHLaM2QnOwaCLs.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/gi58NS9TMcj0A6D6PjqbJsq8z9G6tdHLaM2QnOwaCLs.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/gi58NS9TMcj0A6D6PjqbJsq8z9G6tdHLaM2QnOwaCLs.png"
       }
     },
     {
@@ -2920,8 +2920,8 @@
       "name": "Aktive Danskere",
       "clanLevel": 33,
       "members": 43,
-      "clanBuilderBasePoints": 46546,
-      "clanVersusPoints": 46546,
+      "clanBuilderBasePoints": 46550,
+      "clanVersusPoints": 46550,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/HxiRt2NImBPMlaIj11K-lSR_cvf2PJjo7kKH2FMEUTw.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/HxiRt2NImBPMlaIj11K-lSR_cvf2PJjo7kKH2FMEUTw.png",
@@ -2930,47 +2930,47 @@
     },
     {
       "rank": 196,
+      "previousRank": 222,
+      "tag": "#9YC98YPV",
+      "name": "Покровители АДА",
+      "clanLevel": 41,
+      "members": 48,
+      "clanBuilderBasePoints": 46548,
+      "clanVersusPoints": 46548,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/3NzqfSD6NR6tpnbILbSAbRN6MBOp_otSdtUqcZXOMek.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/3NzqfSD6NR6tpnbILbSAbRN6MBOp_otSdtUqcZXOMek.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/3NzqfSD6NR6tpnbILbSAbRN6MBOp_otSdtUqcZXOMek.png"
+      }
+    },
+    {
+      "rank": 197,
+      "previousRank": 198,
+      "tag": "#CVR9J2RU",
+      "name": "chennai F.C",
+      "clanLevel": 32,
+      "members": 50,
+      "clanBuilderBasePoints": 46547,
+      "clanVersusPoints": 46547,
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/8PcSXI9cT2npeOsJjOjohkzPahkWmV6_KhmrLjx2CUU.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/8PcSXI9cT2npeOsJjOjohkzPahkWmV6_KhmrLjx2CUU.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/8PcSXI9cT2npeOsJjOjohkzPahkWmV6_KhmrLjx2CUU.png"
+      }
+    },
+    {
+      "rank": 198,
       "previousRank": 195,
       "tag": "#8JGV8QPP",
       "name": "КАЗАНЬ",
       "clanLevel": 35,
       "members": 49,
-      "clanBuilderBasePoints": 46543,
-      "clanVersusPoints": 46543,
+      "clanBuilderBasePoints": 46544,
+      "clanVersusPoints": 46544,
       "badgeUrls": {
         "small": "https://api-assets.clashofclans.com/badges/70/6LHqrnTrkURO8mX_mctEkpTRR7Acwm7NBchjCWpX36g.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/6LHqrnTrkURO8mX_mctEkpTRR7Acwm7NBchjCWpX36g.png",
         "large": "https://api-assets.clashofclans.com/badges/512/6LHqrnTrkURO8mX_mctEkpTRR7Acwm7NBchjCWpX36g.png"
-      }
-    },
-    {
-      "rank": 197,
-      "previousRank": 405,
-      "tag": "#2J922VYQ0",
-      "name": "Get Cooked!",
-      "clanLevel": 11,
-      "members": 48,
-      "clanBuilderBasePoints": 46542,
-      "clanVersusPoints": 46542,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/m6M7l93H7463X7knSbBf0Bbc-Vf0HiQvlKAtyToaqrk.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/m6M7l93H7463X7knSbBf0Bbc-Vf0HiQvlKAtyToaqrk.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/m6M7l93H7463X7knSbBf0Bbc-Vf0HiQvlKAtyToaqrk.png"
-      }
-    },
-    {
-      "rank": 198,
-      "previousRank": 92,
-      "tag": "#L0QYU8GG",
-      "name": "Mega persian",
-      "clanLevel": 28,
-      "members": 48,
-      "clanBuilderBasePoints": 46541,
-      "clanVersusPoints": 46541,
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/4OnnbZo5Pd8v0nR9IBBuWZ7K1-wq03kwo4e04GHLsUw.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/4OnnbZo5Pd8v0nR9IBBuWZ7K1-wq03kwo4e04GHLsUw.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/4OnnbZo5Pd8v0nR9IBBuWZ7K1-wq03kwo4e04GHLsUw.png"
       }
     },
     {
@@ -2990,17 +2990,17 @@
     },
     {
       "rank": 200,
-      "previousRank": 189,
-      "tag": "#9892JU",
-      "name": "Gujarat Warrior",
-      "clanLevel": 37,
-      "members": 44,
-      "clanBuilderBasePoints": 46532,
-      "clanVersusPoints": 46532,
+      "previousRank": 199,
+      "tag": "#2LJCPRJRU",
+      "name": "PERSIAN EMPIRE",
+      "clanLevel": 28,
+      "members": 49,
+      "clanBuilderBasePoints": 46537,
+      "clanVersusPoints": 46537,
       "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/g5pcZRwAWWsP6IL5gS-5JyJc8zbo4JJZkEE2w0HpPUI.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/g5pcZRwAWWsP6IL5gS-5JyJc8zbo4JJZkEE2w0HpPUI.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/g5pcZRwAWWsP6IL5gS-5JyJc8zbo4JJZkEE2w0HpPUI.png"
+        "small": "https://api-assets.clashofclans.com/badges/70/58IV23kR5VEYZWJDYOHokrCTQuULC8I2grb9vnYIWeI.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/58IV23kR5VEYZWJDYOHokrCTQuULC8I2grb9vnYIWeI.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/58IV23kR5VEYZWJDYOHokrCTQuULC8I2grb9vnYIWeI.png"
       }
     }
   ]
