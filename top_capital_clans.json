@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:00:16.438Z",
+  "updatedAt": "2026-12-31T05:00:08.771Z",
   "total": 200,
   "source": "Clash of Clans API",
   "clans": [
@@ -214,7 +214,7 @@
       "tag": "#2GLC08VCL",
       "name": "Fate of Angels",
       "clanLevel": 29,
-      "members": 48,
+      "members": 42,
       "clanCapitalPoints": 6207,
       "capitalPoints": 6207,
       "location": {
@@ -277,7 +277,7 @@
       "tag": "#YV0LULVC",
       "name": "Die Crew",
       "clanLevel": 33,
-      "members": 44,
+      "members": 43,
       "clanCapitalPoints": 6182,
       "capitalPoints": 6182,
       "location": {
@@ -319,7 +319,7 @@
       "tag": "#2LU9PQCVR",
       "name": "AGE OF PAUL",
       "clanLevel": 32,
-      "members": 47,
+      "members": 48,
       "clanCapitalPoints": 6167,
       "capitalPoints": 6167,
       "location": {
@@ -466,7 +466,7 @@
       "tag": "#2QG0QR8PL",
       "name": "BLOOD RIDERS",
       "clanLevel": 21,
-      "members": 44,
+      "members": 43,
       "clanCapitalPoints": 6083,
       "capitalPoints": 6083,
       "location": {
@@ -550,7 +550,7 @@
       "tag": "#98QVP2RV",
       "name": "Killers.cn",
       "clanLevel": 38,
-      "members": 46,
+      "members": 47,
       "clanCapitalPoints": 6051,
       "capitalPoints": 6051,
       "location": {
@@ -655,7 +655,7 @@
       "tag": "#RR229YJU",
       "name": "ROGUE ONE",
       "clanLevel": 33,
-      "members": 34,
+      "members": 36,
       "clanCapitalPoints": 6008,
       "capitalPoints": 6008,
       "location": {
@@ -760,7 +760,7 @@
       "tag": "#2RQGGRRPL",
       "name": "ores",
       "clanLevel": 15,
-      "members": 15,
+      "members": 16,
       "clanCapitalPoints": 5956,
       "capitalPoints": 5956,
       "location": {
@@ -823,7 +823,7 @@
       "tag": "#2YVVC88RU",
       "name": "SL lion King",
       "clanLevel": 25,
-      "members": 36,
+      "members": 35,
       "clanCapitalPoints": 5948,
       "capitalPoints": 5948,
       "location": {
@@ -844,7 +844,7 @@
       "tag": "#Q9UCR0LP",
       "name": "Днища",
       "clanLevel": 28,
-      "members": 40,
+      "members": 41,
       "clanCapitalPoints": 5947,
       "capitalPoints": 5947,
       "location": {
@@ -907,7 +907,7 @@
       "tag": "#RPYVCYL",
       "name": "suomi 100",
       "clanLevel": 34,
-      "members": 46,
+      "members": 48,
       "clanCapitalPoints": 5874,
       "capitalPoints": 5874,
       "location": {
@@ -928,7 +928,7 @@
       "tag": "#JUPJGRYG",
       "name": "ОДЕССА",
       "clanLevel": 26,
-      "members": 19,
+      "members": 44,
       "clanCapitalPoints": 5872,
       "capitalPoints": 5872,
       "location": {
@@ -1096,7 +1096,7 @@
       "tag": "#C8LYPGVU",
       "name": "轟天OROCHI",
       "clanLevel": 32,
-      "members": 34,
+      "members": 29,
       "clanCapitalPoints": 5846,
       "capitalPoints": 5846,
       "location": {
@@ -1135,6 +1135,27 @@
     {
       "rank": 55,
       "previousRank": -1,
+      "tag": "#QJ0GVP90",
+      "name": "ملوك الظلام",
+      "clanLevel": 26,
+      "members": 49,
+      "clanCapitalPoints": 5825,
+      "capitalPoints": 5825,
+      "location": {
+        "id": 32000124,
+        "name": "Jordan",
+        "isCountry": true,
+        "countryCode": "JO"
+      },
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/aKkA2458GpjeQ18-f54Y6U24Ktp-XMyWpvNhSdKUBys.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/aKkA2458GpjeQ18-f54Y6U24Ktp-XMyWpvNhSdKUBys.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/aKkA2458GpjeQ18-f54Y6U24Ktp-XMyWpvNhSdKUBys.png"
+      }
+    },
+    {
+      "rank": 56,
+      "previousRank": -1,
       "tag": "#2GVYQR80V",
       "name": "Plantation 13",
       "clanLevel": 19,
@@ -1151,27 +1172,6 @@
         "small": "https://api-assets.clashofclans.com/badges/70/UJ2RO_pXYj9HsruSi72-K_r6H2D0y2MAmxgeG4SC9X0.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/UJ2RO_pXYj9HsruSi72-K_r6H2D0y2MAmxgeG4SC9X0.png",
         "large": "https://api-assets.clashofclans.com/badges/512/UJ2RO_pXYj9HsruSi72-K_r6H2D0y2MAmxgeG4SC9X0.png"
-      }
-    },
-    {
-      "rank": 56,
-      "previousRank": -1,
-      "tag": "#QJ0GVP90",
-      "name": "ملوك الظلام",
-      "clanLevel": 26,
-      "members": 46,
-      "clanCapitalPoints": 5825,
-      "capitalPoints": 5825,
-      "location": {
-        "id": 32000124,
-        "name": "Jordan",
-        "isCountry": true,
-        "countryCode": "JO"
-      },
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/aKkA2458GpjeQ18-f54Y6U24Ktp-XMyWpvNhSdKUBys.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/aKkA2458GpjeQ18-f54Y6U24Ktp-XMyWpvNhSdKUBys.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/aKkA2458GpjeQ18-f54Y6U24Ktp-XMyWpvNhSdKUBys.png"
       }
     },
     {
@@ -1322,7 +1322,7 @@
       "tag": "#2LRJQCJP9",
       "name": "ËLÏSYÜM",
       "clanLevel": 24,
-      "members": 50,
+      "members": 42,
       "clanCapitalPoints": 5781,
       "capitalPoints": 5781,
       "location": {
@@ -1343,7 +1343,7 @@
       "tag": "#2RUGU0GCC",
       "name": "The Destroyers",
       "clanLevel": 22,
-      "members": 44,
+      "members": 40,
       "clanCapitalPoints": 5775,
       "capitalPoints": 5775,
       "location": {
@@ -1427,7 +1427,7 @@
       "tag": "#2QCR2PVP0",
       "name": "CTG Friend club",
       "clanLevel": 21,
-      "members": 30,
+      "members": 31,
       "clanCapitalPoints": 5740,
       "capitalPoints": 5740,
       "location": {
@@ -1490,7 +1490,7 @@
       "tag": "#29GVPRGV",
       "name": "broilers",
       "clanLevel": 30,
-      "members": 43,
+      "members": 28,
       "clanCapitalPoints": 5735,
       "capitalPoints": 5735,
       "location": {
@@ -1532,7 +1532,7 @@
       "tag": "#QPCC02GG",
       "name": "ool 2",
       "clanLevel": 37,
-      "members": 43,
+      "members": 41,
       "clanCapitalPoints": 5728,
       "capitalPoints": 5728,
       "location": {
@@ -1571,6 +1571,27 @@
     {
       "rank": 76,
       "previousRank": -1,
+      "tag": "#2PRRJLV0V",
+      "name": "Rautela bhai",
+      "clanLevel": 28,
+      "members": 43,
+      "clanCapitalPoints": 5726,
+      "capitalPoints": 5726,
+      "location": {
+        "id": 32000113,
+        "name": "India",
+        "isCountry": true,
+        "countryCode": "IN"
+      },
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/cMsLcotVjHJTWESekXVGc0ZVyExuJWw73Mqrooq9bik.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/cMsLcotVjHJTWESekXVGc0ZVyExuJWw73Mqrooq9bik.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/cMsLcotVjHJTWESekXVGc0ZVyExuJWw73Mqrooq9bik.png"
+      }
+    },
+    {
+      "rank": 77,
+      "previousRank": -1,
       "tag": "#2LRPQL0RJ",
       "name": "Peña Orion",
       "clanLevel": 20,
@@ -1587,27 +1608,6 @@
         "small": "https://api-assets.clashofclans.com/badges/70/JU8DQXPpULZ51Ry8FNOrXUtvXlWl5NbkZ6WZzKCgWwc.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/JU8DQXPpULZ51Ry8FNOrXUtvXlWl5NbkZ6WZzKCgWwc.png",
         "large": "https://api-assets.clashofclans.com/badges/512/JU8DQXPpULZ51Ry8FNOrXUtvXlWl5NbkZ6WZzKCgWwc.png"
-      }
-    },
-    {
-      "rank": 77,
-      "previousRank": -1,
-      "tag": "#2PRRJLV0V",
-      "name": "Rautela bhai",
-      "clanLevel": 28,
-      "members": 42,
-      "clanCapitalPoints": 5726,
-      "capitalPoints": 5726,
-      "location": {
-        "id": 32000113,
-        "name": "India",
-        "isCountry": true,
-        "countryCode": "IN"
-      },
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/cMsLcotVjHJTWESekXVGc0ZVyExuJWw73Mqrooq9bik.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/cMsLcotVjHJTWESekXVGc0ZVyExuJWw73Mqrooq9bik.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/cMsLcotVjHJTWESekXVGc0ZVyExuJWw73Mqrooq9bik.png"
       }
     },
     {
@@ -1658,7 +1658,7 @@
       "tag": "#2YLRQ09QR",
       "name": "ЛЮДИ ЯК КОРАБЛІ",
       "clanLevel": 26,
-      "members": 36,
+      "members": 37,
       "clanCapitalPoints": 5714,
       "capitalPoints": 5714,
       "location": {
@@ -1742,7 +1742,7 @@
       "tag": "#2R2VCPJU",
       "name": "Roca Dragon",
       "clanLevel": 29,
-      "members": 49,
+      "members": 50,
       "clanCapitalPoints": 5707,
       "capitalPoints": 5707,
       "location": {
@@ -1781,6 +1781,27 @@
     {
       "rank": 86,
       "previousRank": -1,
+      "tag": "#2RUYRLRV0",
+      "name": "Enlightened",
+      "clanLevel": 18,
+      "members": 33,
+      "clanCapitalPoints": 5699,
+      "capitalPoints": 5699,
+      "location": {
+        "id": 32000114,
+        "name": "Indonesia",
+        "isCountry": true,
+        "countryCode": "ID"
+      },
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/0hm3GHgFDUQq5BF95TqvZC9-YwGIg8p9JOfVutApvy4.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/0hm3GHgFDUQq5BF95TqvZC9-YwGIg8p9JOfVutApvy4.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/0hm3GHgFDUQq5BF95TqvZC9-YwGIg8p9JOfVutApvy4.png"
+      }
+    },
+    {
+      "rank": 87,
+      "previousRank": -1,
       "tag": "#Y22Y2VGR",
       "name": "شب نشین ها",
       "clanLevel": 34,
@@ -1800,33 +1821,12 @@
       }
     },
     {
-      "rank": 87,
-      "previousRank": -1,
-      "tag": "#2RUYRLRV0",
-      "name": "Enlightened",
-      "clanLevel": 18,
-      "members": 45,
-      "clanCapitalPoints": 5699,
-      "capitalPoints": 5699,
-      "location": {
-        "id": 32000114,
-        "name": "Indonesia",
-        "isCountry": true,
-        "countryCode": "ID"
-      },
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/0hm3GHgFDUQq5BF95TqvZC9-YwGIg8p9JOfVutApvy4.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/0hm3GHgFDUQq5BF95TqvZC9-YwGIg8p9JOfVutApvy4.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/0hm3GHgFDUQq5BF95TqvZC9-YwGIg8p9JOfVutApvy4.png"
-      }
-    },
-    {
       "rank": 88,
       "previousRank": -1,
       "tag": "#9RR9CRCP",
       "name": "Lonestar Kings",
       "clanLevel": 26,
-      "members": 46,
+      "members": 47,
       "clanCapitalPoints": 5698,
       "capitalPoints": 5698,
       "location": {
@@ -1910,7 +1910,7 @@
       "tag": "#2LVQ0RC2R",
       "name": "ANGELS Legion",
       "clanLevel": 23,
-      "members": 24,
+      "members": 25,
       "clanCapitalPoints": 5689,
       "capitalPoints": 5689,
       "location": {
@@ -2015,7 +2015,7 @@
       "tag": "#2922UVYGU",
       "name": "RAJA COC",
       "clanLevel": 35,
-      "members": 46,
+      "members": 45,
       "clanCapitalPoints": 5673,
       "capitalPoints": 5673,
       "location": {
@@ -2078,7 +2078,7 @@
       "tag": "#JY8Y2V9R",
       "name": "天の浮舟",
       "clanLevel": 31,
-      "members": 43,
+      "members": 42,
       "clanCapitalPoints": 5663,
       "capitalPoints": 5663,
       "location": {
@@ -2099,7 +2099,7 @@
       "tag": "#CRLPG02L",
       "name": "ЕТА СПАРТА",
       "clanLevel": 27,
-      "members": 32,
+      "members": 30,
       "clanCapitalPoints": 5662,
       "capitalPoints": 5662,
       "location": {
@@ -2183,7 +2183,7 @@
       "tag": "#2GLLUCPUJ",
       "name": "Angels Academy",
       "clanLevel": 25,
-      "members": 29,
+      "members": 30,
       "clanCapitalPoints": 5648,
       "capitalPoints": 5648,
       "location": {
@@ -2309,7 +2309,7 @@
       "tag": "#2G9Y9PR09",
       "name": "⚡44⚡Days❗",
       "clanLevel": 20,
-      "members": 46,
+      "members": 36,
       "clanCapitalPoints": 5634,
       "capitalPoints": 5634,
       "location": {
@@ -2411,27 +2411,6 @@
     {
       "rank": 116,
       "previousRank": -1,
-      "tag": "#280JVJUQG",
-      "name": "IRAN Champion's",
-      "clanLevel": 22,
-      "members": 49,
-      "clanCapitalPoints": 5621,
-      "capitalPoints": 5621,
-      "location": {
-        "id": 32000115,
-        "name": "Iran",
-        "isCountry": true,
-        "countryCode": "IR"
-      },
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/OMhztoVK2HXxsq__hA7ypb6ynYwy6aNgflAw-fHQpxg.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/OMhztoVK2HXxsq__hA7ypb6ynYwy6aNgflAw-fHQpxg.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/OMhztoVK2HXxsq__hA7ypb6ynYwy6aNgflAw-fHQpxg.png"
-      }
-    },
-    {
-      "rank": 117,
-      "previousRank": -1,
       "tag": "#20P8G2GV",
       "name": "Legendarii",
       "clanLevel": 37,
@@ -2451,7 +2430,7 @@
       }
     },
     {
-      "rank": 118,
+      "rank": 117,
       "previousRank": -1,
       "tag": "#20QL980UU",
       "name": "INDIAN FORCE",
@@ -2472,28 +2451,28 @@
       }
     },
     {
-      "rank": 119,
+      "rank": 118,
       "previousRank": -1,
-      "tag": "#2Y80PRQ8Q",
-      "name": "SIOMPU KENANGAN",
-      "clanLevel": 31,
-      "members": 35,
-      "clanCapitalPoints": 5616,
-      "capitalPoints": 5616,
+      "tag": "#280JVJUQG",
+      "name": "IRAN Champion's",
+      "clanLevel": 22,
+      "members": 49,
+      "clanCapitalPoints": 5621,
+      "capitalPoints": 5621,
       "location": {
-        "id": 32000249,
-        "name": "United States",
+        "id": 32000115,
+        "name": "Iran",
         "isCountry": true,
-        "countryCode": "US"
+        "countryCode": "IR"
       },
       "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/eYG_s56AxbXMthYHwzvsHiUJxuuPVCVAHou4emOn4mA.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/eYG_s56AxbXMthYHwzvsHiUJxuuPVCVAHou4emOn4mA.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/eYG_s56AxbXMthYHwzvsHiUJxuuPVCVAHou4emOn4mA.png"
+        "small": "https://api-assets.clashofclans.com/badges/70/OMhztoVK2HXxsq__hA7ypb6ynYwy6aNgflAw-fHQpxg.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/OMhztoVK2HXxsq__hA7ypb6ynYwy6aNgflAw-fHQpxg.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/OMhztoVK2HXxsq__hA7ypb6ynYwy6aNgflAw-fHQpxg.png"
       }
     },
     {
-      "rank": 120,
+      "rank": 119,
       "previousRank": -1,
       "tag": "#2GR8QY099",
       "name": "The One",
@@ -2511,6 +2490,27 @@
         "small": "https://api-assets.clashofclans.com/badges/70/vjoWLjuHv9UJTcm0BTzUhkyfyMT0IVZIW0ZHEm_ZNT4.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/vjoWLjuHv9UJTcm0BTzUhkyfyMT0IVZIW0ZHEm_ZNT4.png",
         "large": "https://api-assets.clashofclans.com/badges/512/vjoWLjuHv9UJTcm0BTzUhkyfyMT0IVZIW0ZHEm_ZNT4.png"
+      }
+    },
+    {
+      "rank": 120,
+      "previousRank": -1,
+      "tag": "#2Y80PRQ8Q",
+      "name": "SIOMPU KENANGAN",
+      "clanLevel": 31,
+      "members": 35,
+      "clanCapitalPoints": 5616,
+      "capitalPoints": 5616,
+      "location": {
+        "id": 32000249,
+        "name": "United States",
+        "isCountry": true,
+        "countryCode": "US"
+      },
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/eYG_s56AxbXMthYHwzvsHiUJxuuPVCVAHou4emOn4mA.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/eYG_s56AxbXMthYHwzvsHiUJxuuPVCVAHou4emOn4mA.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/eYG_s56AxbXMthYHwzvsHiUJxuuPVCVAHou4emOn4mA.png"
       }
     },
     {
@@ -2603,7 +2603,7 @@
       "tag": "#GP8Q0JQY",
       "name": "PARK ^--^",
       "clanLevel": 25,
-      "members": 46,
+      "members": 45,
       "clanCapitalPoints": 5604,
       "capitalPoints": 5604,
       "location": {
@@ -2666,7 +2666,7 @@
       "tag": "#2LU98QGGP",
       "name": "-MVP-",
       "clanLevel": 21,
-      "members": 47,
+      "members": 46,
       "clanCapitalPoints": 5602,
       "capitalPoints": 5602,
       "location": {
@@ -2729,7 +2729,7 @@
       "tag": "#29YVLRLC9",
       "name": "Friends Forever",
       "clanLevel": 25,
-      "members": 47,
+      "members": 48,
       "clanCapitalPoints": 5597,
       "capitalPoints": 5597,
       "location": {
@@ -2771,7 +2771,7 @@
       "tag": "#8UJYLGCU",
       "name": "Mythicalvio's",
       "clanLevel": 31,
-      "members": 44,
+      "members": 39,
       "clanCapitalPoints": 5595,
       "capitalPoints": 5595,
       "location": {
@@ -2792,7 +2792,7 @@
       "tag": "#2YQLCCR0",
       "name": "ザ・キングダム",
       "clanLevel": 31,
-      "members": 41,
+      "members": 44,
       "clanCapitalPoints": 5594,
       "capitalPoints": 5594,
       "location": {
@@ -2834,7 +2834,7 @@
       "tag": "#2QY2282PY",
       "name": "+62's Clan",
       "clanLevel": 33,
-      "members": 47,
+      "members": 49,
       "clanCapitalPoints": 5591,
       "capitalPoints": 5591,
       "location": {
@@ -2855,7 +2855,7 @@
       "tag": "#2GGVUGRJL",
       "name": "Pluizers",
       "clanLevel": 19,
-      "members": 37,
+      "members": 46,
       "clanCapitalPoints": 5591,
       "capitalPoints": 5591,
       "location": {
@@ -2894,6 +2894,27 @@
     {
       "rank": 139,
       "previousRank": -1,
+      "tag": "#2PLRV9QQG",
+      "name": "ШАХТЕРЫ",
+      "clanLevel": 28,
+      "members": 35,
+      "clanCapitalPoints": 5586,
+      "capitalPoints": 5586,
+      "location": {
+        "id": 32000193,
+        "name": "Russia",
+        "isCountry": true,
+        "countryCode": "RU"
+      },
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/zAE2iqCfC0oCFmuLwfP5eUi-UApmlNvTTZis5S6V-UU.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/zAE2iqCfC0oCFmuLwfP5eUi-UApmlNvTTZis5S6V-UU.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/zAE2iqCfC0oCFmuLwfP5eUi-UApmlNvTTZis5S6V-UU.png"
+      }
+    },
+    {
+      "rank": 140,
+      "previousRank": -1,
       "tag": "#2U9G0J0V",
       "name": "Rockstar Of Bd",
       "clanLevel": 36,
@@ -2910,27 +2931,6 @@
         "small": "https://api-assets.clashofclans.com/badges/70/Rh4jKC6NellgyewTu9byAJWxpPK6_97L1FDK3PNdJJ8.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/Rh4jKC6NellgyewTu9byAJWxpPK6_97L1FDK3PNdJJ8.png",
         "large": "https://api-assets.clashofclans.com/badges/512/Rh4jKC6NellgyewTu9byAJWxpPK6_97L1FDK3PNdJJ8.png"
-      }
-    },
-    {
-      "rank": 140,
-      "previousRank": -1,
-      "tag": "#2PLRV9QQG",
-      "name": "ШАХТЕРЫ",
-      "clanLevel": 28,
-      "members": 40,
-      "clanCapitalPoints": 5586,
-      "capitalPoints": 5586,
-      "location": {
-        "id": 32000193,
-        "name": "Russia",
-        "isCountry": true,
-        "countryCode": "RU"
-      },
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/zAE2iqCfC0oCFmuLwfP5eUi-UApmlNvTTZis5S6V-UU.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/zAE2iqCfC0oCFmuLwfP5eUi-UApmlNvTTZis5S6V-UU.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/zAE2iqCfC0oCFmuLwfP5eUi-UApmlNvTTZis5S6V-UU.png"
       }
     },
     {
@@ -3020,6 +3020,27 @@
     {
       "rank": 145,
       "previousRank": -1,
+      "tag": "#2G0GPYQ09",
+      "name": "INDONESIANRIDER",
+      "clanLevel": 27,
+      "members": 15,
+      "clanCapitalPoints": 5580,
+      "capitalPoints": 5580,
+      "location": {
+        "id": 32000114,
+        "name": "Indonesia",
+        "isCountry": true,
+        "countryCode": "ID"
+      },
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/hVc36Y6B8OqwVANLjbZZOEhO5hv38XBwvuwL5ATsRBw.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/hVc36Y6B8OqwVANLjbZZOEhO5hv38XBwvuwL5ATsRBw.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/hVc36Y6B8OqwVANLjbZZOEhO5hv38XBwvuwL5ATsRBw.png"
+      }
+    },
+    {
+      "rank": 146,
+      "previousRank": -1,
       "tag": "#G08U8YPR",
       "name": "Forever Friends",
       "clanLevel": 26,
@@ -3036,27 +3057,6 @@
         "small": "https://api-assets.clashofclans.com/badges/70/E_C--kWdlRC7Wyg28sKFC-5YUH7TnevaMij19shzIY4.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/E_C--kWdlRC7Wyg28sKFC-5YUH7TnevaMij19shzIY4.png",
         "large": "https://api-assets.clashofclans.com/badges/512/E_C--kWdlRC7Wyg28sKFC-5YUH7TnevaMij19shzIY4.png"
-      }
-    },
-    {
-      "rank": 146,
-      "previousRank": -1,
-      "tag": "#2G0GPYQ09",
-      "name": "INDONESIANRIDER",
-      "clanLevel": 27,
-      "members": 17,
-      "clanCapitalPoints": 5580,
-      "capitalPoints": 5580,
-      "location": {
-        "id": 32000114,
-        "name": "Indonesia",
-        "isCountry": true,
-        "countryCode": "ID"
-      },
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/hVc36Y6B8OqwVANLjbZZOEhO5hv38XBwvuwL5ATsRBw.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/hVc36Y6B8OqwVANLjbZZOEhO5hv38XBwvuwL5ATsRBw.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/hVc36Y6B8OqwVANLjbZZOEhO5hv38XBwvuwL5ATsRBw.png"
       }
     },
     {
@@ -3204,27 +3204,6 @@
     {
       "rank": 154,
       "previousRank": -1,
-      "tag": "#20U9RVRVL",
-      "name": "クラひげ盗賊団 大阪友の絆たち",
-      "clanLevel": 26,
-      "members": 38,
-      "clanCapitalPoints": 5568,
-      "capitalPoints": 5568,
-      "location": {
-        "id": 32000122,
-        "name": "Japan",
-        "isCountry": true,
-        "countryCode": "JP"
-      },
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/9RIp2YbVbGDLlfzI6IDlaQK9mHa6leiuG1HCgSQJTSI.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/9RIp2YbVbGDLlfzI6IDlaQK9mHa6leiuG1HCgSQJTSI.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/9RIp2YbVbGDLlfzI6IDlaQK9mHa6leiuG1HCgSQJTSI.png"
-      }
-    },
-    {
-      "rank": 155,
-      "previousRank": -1,
       "tag": "#282UPQU8R",
       "name": "Ara Warrior Jr",
       "clanLevel": 17,
@@ -3241,6 +3220,27 @@
         "small": "https://api-assets.clashofclans.com/badges/70/Lo_KUaF8RSG49i9q0zrF-P6VEi-IFAFsPyKOuetZA08.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/Lo_KUaF8RSG49i9q0zrF-P6VEi-IFAFsPyKOuetZA08.png",
         "large": "https://api-assets.clashofclans.com/badges/512/Lo_KUaF8RSG49i9q0zrF-P6VEi-IFAFsPyKOuetZA08.png"
+      }
+    },
+    {
+      "rank": 155,
+      "previousRank": -1,
+      "tag": "#20U9RVRVL",
+      "name": "クラひげ盗賊団 大阪友の絆たち",
+      "clanLevel": 26,
+      "members": 38,
+      "clanCapitalPoints": 5568,
+      "capitalPoints": 5568,
+      "location": {
+        "id": 32000122,
+        "name": "Japan",
+        "isCountry": true,
+        "countryCode": "JP"
+      },
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/9RIp2YbVbGDLlfzI6IDlaQK9mHa6leiuG1HCgSQJTSI.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/9RIp2YbVbGDLlfzI6IDlaQK9mHa6leiuG1HCgSQJTSI.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/9RIp2YbVbGDLlfzI6IDlaQK9mHa6leiuG1HCgSQJTSI.png"
       }
     },
     {
@@ -3480,7 +3480,7 @@
       "tag": "#9L22CVL2",
       "name": "Elite Hunters",
       "clanLevel": 38,
-      "members": 47,
+      "members": 46,
       "clanCapitalPoints": 5555,
       "capitalPoints": 5555,
       "location": {
@@ -3561,31 +3561,10 @@
     {
       "rank": 171,
       "previousRank": -1,
-      "tag": "#2YLPC89QR",
-      "name": "ZAKATO JR",
-      "clanLevel": 14,
-      "members": 50,
-      "clanCapitalPoints": 5549,
-      "capitalPoints": 5549,
-      "location": {
-        "id": 32000114,
-        "name": "Indonesia",
-        "isCountry": true,
-        "countryCode": "ID"
-      },
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/Iw1hhp52MDHnIO6ZuL93eAxWOKO6VRZd_Bg4Ntp23zI.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/Iw1hhp52MDHnIO6ZuL93eAxWOKO6VRZd_Bg4Ntp23zI.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/Iw1hhp52MDHnIO6ZuL93eAxWOKO6VRZd_Bg4Ntp23zI.png"
-      }
-    },
-    {
-      "rank": 172,
-      "previousRank": -1,
       "tag": "#2L0GYV0LU",
       "name": "ПАРТИЗАНЫ",
       "clanLevel": 32,
-      "members": 50,
+      "members": 40,
       "clanCapitalPoints": 5549,
       "capitalPoints": 5549,
       "location": {
@@ -3601,7 +3580,7 @@
       }
     },
     {
-      "rank": 173,
+      "rank": 172,
       "previousRank": -1,
       "tag": "#2Y2JGURVP",
       "name": "Yessir 2",
@@ -3619,6 +3598,27 @@
         "small": "https://api-assets.clashofclans.com/badges/70/GabPFNwy1bFA3_1KJMSWcj4MyUiHycoItQHjFwAurXg.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/GabPFNwy1bFA3_1KJMSWcj4MyUiHycoItQHjFwAurXg.png",
         "large": "https://api-assets.clashofclans.com/badges/512/GabPFNwy1bFA3_1KJMSWcj4MyUiHycoItQHjFwAurXg.png"
+      }
+    },
+    {
+      "rank": 173,
+      "previousRank": -1,
+      "tag": "#2YLPC89QR",
+      "name": "ZAKATO JR",
+      "clanLevel": 14,
+      "members": 50,
+      "clanCapitalPoints": 5549,
+      "capitalPoints": 5549,
+      "location": {
+        "id": 32000114,
+        "name": "Indonesia",
+        "isCountry": true,
+        "countryCode": "ID"
+      },
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/Iw1hhp52MDHnIO6ZuL93eAxWOKO6VRZd_Bg4Ntp23zI.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/Iw1hhp52MDHnIO6ZuL93eAxWOKO6VRZd_Bg4Ntp23zI.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/Iw1hhp52MDHnIO6ZuL93eAxWOKO6VRZd_Bg4Ntp23zI.png"
       }
     },
     {
@@ -3732,7 +3732,7 @@
       "tag": "#8CLRLJC0",
       "name": "SLOVENIAN FIRE",
       "clanLevel": 37,
-      "members": 48,
+      "members": 42,
       "clanCapitalPoints": 5544,
       "capitalPoints": 5544,
       "location": {
@@ -3897,6 +3897,27 @@
     {
       "rank": 187,
       "previousRank": -1,
+      "tag": "#2RCYLY0G9",
+      "name": "DEUS PROVIDET",
+      "clanLevel": 20,
+      "members": 36,
+      "clanCapitalPoints": 5533,
+      "capitalPoints": 5533,
+      "location": {
+        "id": 32000114,
+        "name": "Indonesia",
+        "isCountry": true,
+        "countryCode": "ID"
+      },
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/K5vtumg6eZn16m11YyUAoOrz4qbP47KPMmAHDsEm4Po.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/K5vtumg6eZn16m11YyUAoOrz4qbP47KPMmAHDsEm4Po.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/K5vtumg6eZn16m11YyUAoOrz4qbP47KPMmAHDsEm4Po.png"
+      }
+    },
+    {
+      "rank": 188,
+      "previousRank": -1,
       "tag": "#2Y2GLGGV",
       "name": "Россия (Russia)",
       "clanLevel": 37,
@@ -3916,49 +3937,7 @@
       }
     },
     {
-      "rank": 188,
-      "previousRank": -1,
-      "tag": "#2RCYLY0G9",
-      "name": "DEUS PROVIDET",
-      "clanLevel": 20,
-      "members": 37,
-      "clanCapitalPoints": 5533,
-      "capitalPoints": 5533,
-      "location": {
-        "id": 32000114,
-        "name": "Indonesia",
-        "isCountry": true,
-        "countryCode": "ID"
-      },
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/K5vtumg6eZn16m11YyUAoOrz4qbP47KPMmAHDsEm4Po.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/K5vtumg6eZn16m11YyUAoOrz4qbP47KPMmAHDsEm4Po.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/K5vtumg6eZn16m11YyUAoOrz4qbP47KPMmAHDsEm4Po.png"
-      }
-    },
-    {
       "rank": 189,
-      "previousRank": -1,
-      "tag": "#2LGCJUP2P",
-      "name": "REQ & STAY",
-      "clanLevel": 17,
-      "members": 50,
-      "clanCapitalPoints": 5530,
-      "capitalPoints": 5530,
-      "location": {
-        "id": 32000114,
-        "name": "Indonesia",
-        "isCountry": true,
-        "countryCode": "ID"
-      },
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/eB4ZMYiyzVkl-Aw6dRzC1O5N941j3hcfqVGnXgK2Kyo.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/eB4ZMYiyzVkl-Aw6dRzC1O5N941j3hcfqVGnXgK2Kyo.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/eB4ZMYiyzVkl-Aw6dRzC1O5N941j3hcfqVGnXgK2Kyo.png"
-      }
-    },
-    {
-      "rank": 190,
       "previousRank": -1,
       "tag": "#UQG2P0QU",
       "name": "\"BRINEKA JAYA\"",
@@ -3979,28 +3958,28 @@
       }
     },
     {
-      "rank": 191,
+      "rank": 190,
       "previousRank": -1,
-      "tag": "#9Q8C992C",
-      "name": "Kings English",
-      "clanLevel": 35,
-      "members": 31,
-      "clanCapitalPoints": 5527,
-      "capitalPoints": 5527,
+      "tag": "#2LGCJUP2P",
+      "name": "REQ & STAY",
+      "clanLevel": 17,
+      "members": 50,
+      "clanCapitalPoints": 5530,
+      "capitalPoints": 5530,
       "location": {
-        "id": 32000248,
-        "name": "United Kingdom",
+        "id": 32000114,
+        "name": "Indonesia",
         "isCountry": true,
-        "countryCode": "GB"
+        "countryCode": "ID"
       },
       "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/sqnTpm_vgOw_rn9a7V9c2LX82IHqgdyVmkM_UMpmwMQ.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/sqnTpm_vgOw_rn9a7V9c2LX82IHqgdyVmkM_UMpmwMQ.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/sqnTpm_vgOw_rn9a7V9c2LX82IHqgdyVmkM_UMpmwMQ.png"
+        "small": "https://api-assets.clashofclans.com/badges/70/eB4ZMYiyzVkl-Aw6dRzC1O5N941j3hcfqVGnXgK2Kyo.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/eB4ZMYiyzVkl-Aw6dRzC1O5N941j3hcfqVGnXgK2Kyo.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/eB4ZMYiyzVkl-Aw6dRzC1O5N941j3hcfqVGnXgK2Kyo.png"
       }
     },
     {
-      "rank": 192,
+      "rank": 191,
       "previousRank": -1,
       "tag": "#90J82U00",
       "name": "Diploma Eng's",
@@ -4021,7 +4000,70 @@
       }
     },
     {
+      "rank": 192,
+      "previousRank": -1,
+      "tag": "#9Q8C992C",
+      "name": "Kings English",
+      "clanLevel": 35,
+      "members": 31,
+      "clanCapitalPoints": 5527,
+      "capitalPoints": 5527,
+      "location": {
+        "id": 32000248,
+        "name": "United Kingdom",
+        "isCountry": true,
+        "countryCode": "GB"
+      },
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/sqnTpm_vgOw_rn9a7V9c2LX82IHqgdyVmkM_UMpmwMQ.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/sqnTpm_vgOw_rn9a7V9c2LX82IHqgdyVmkM_UMpmwMQ.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/sqnTpm_vgOw_rn9a7V9c2LX82IHqgdyVmkM_UMpmwMQ.png"
+      }
+    },
+    {
       "rank": 193,
+      "previousRank": -1,
+      "tag": "#2YV2JRYVR",
+      "name": "The Destroyer",
+      "clanLevel": 27,
+      "members": 42,
+      "clanCapitalPoints": 5525,
+      "capitalPoints": 5525,
+      "location": {
+        "id": 32000260,
+        "name": "Zimbabwe",
+        "isCountry": true,
+        "countryCode": "ZW"
+      },
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png"
+      }
+    },
+    {
+      "rank": 194,
+      "previousRank": -1,
+      "tag": "#C8Q2RUG2",
+      "name": "Hebrew Hammer™2",
+      "clanLevel": 35,
+      "members": 49,
+      "clanCapitalPoints": 5525,
+      "capitalPoints": 5525,
+      "location": {
+        "id": 32000119,
+        "name": "Israel",
+        "isCountry": true,
+        "countryCode": "IL"
+      },
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/7P1v1lIzg6pEivDvqzncKrqsmd2WIjbyEx_JIaijSoA.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/7P1v1lIzg6pEivDvqzncKrqsmd2WIjbyEx_JIaijSoA.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/7P1v1lIzg6pEivDvqzncKrqsmd2WIjbyEx_JIaijSoA.png"
+      }
+    },
+    {
+      "rank": 195,
       "previousRank": -1,
       "tag": "#2QPC880GP",
       "name": "الـكارثـهہ",
@@ -4039,48 +4081,6 @@
         "small": "https://api-assets.clashofclans.com/badges/70/CEXf-0r0031JbjiSPvxPoku18WX8BwXKsHuPqB-fd-E.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/CEXf-0r0031JbjiSPvxPoku18WX8BwXKsHuPqB-fd-E.png",
         "large": "https://api-assets.clashofclans.com/badges/512/CEXf-0r0031JbjiSPvxPoku18WX8BwXKsHuPqB-fd-E.png"
-      }
-    },
-    {
-      "rank": 194,
-      "previousRank": -1,
-      "tag": "#2YV2JRYVR",
-      "name": "The Destroyer",
-      "clanLevel": 27,
-      "members": 50,
-      "clanCapitalPoints": 5525,
-      "capitalPoints": 5525,
-      "location": {
-        "id": 32000260,
-        "name": "Zimbabwe",
-        "isCountry": true,
-        "countryCode": "ZW"
-      },
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png"
-      }
-    },
-    {
-      "rank": 195,
-      "previousRank": -1,
-      "tag": "#C8Q2RUG2",
-      "name": "Hebrew Hammer™2",
-      "clanLevel": 35,
-      "members": 50,
-      "clanCapitalPoints": 5525,
-      "capitalPoints": 5525,
-      "location": {
-        "id": 32000119,
-        "name": "Israel",
-        "isCountry": true,
-        "countryCode": "IL"
-      },
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/7P1v1lIzg6pEivDvqzncKrqsmd2WIjbyEx_JIaijSoA.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/7P1v1lIzg6pEivDvqzncKrqsmd2WIjbyEx_JIaijSoA.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/7P1v1lIzg6pEivDvqzncKrqsmd2WIjbyEx_JIaijSoA.png"
       }
     },
     {
@@ -4149,6 +4149,27 @@
     {
       "rank": 199,
       "previousRank": -1,
+      "tag": "#2QQR8YJVQ",
+      "name": "SWE Lajka",
+      "clanLevel": 29,
+      "members": 47,
+      "clanCapitalPoints": 5521,
+      "capitalPoints": 5521,
+      "location": {
+        "id": 32000225,
+        "name": "Sweden",
+        "isCountry": true,
+        "countryCode": "SE"
+      },
+      "badgeUrls": {
+        "small": "https://api-assets.clashofclans.com/badges/70/1vrYaqZNPtAsi0aaTyxQKVh33xsvZyreh2bYqHcYugY.png",
+        "medium": "https://api-assets.clashofclans.com/badges/200/1vrYaqZNPtAsi0aaTyxQKVh33xsvZyreh2bYqHcYugY.png",
+        "large": "https://api-assets.clashofclans.com/badges/512/1vrYaqZNPtAsi0aaTyxQKVh33xsvZyreh2bYqHcYugY.png"
+      }
+    },
+    {
+      "rank": 200,
+      "previousRank": -1,
       "tag": "#20Q208LGC",
       "name": "єιѕιgє ωєℓтєи",
       "clanLevel": 16,
@@ -4165,27 +4186,6 @@
         "small": "https://api-assets.clashofclans.com/badges/70/FPoGrSoMT-l4XUJN3obx0bAoS8wNsakw7lSnPVbbmV8.png",
         "medium": "https://api-assets.clashofclans.com/badges/200/FPoGrSoMT-l4XUJN3obx0bAoS8wNsakw7lSnPVbbmV8.png",
         "large": "https://api-assets.clashofclans.com/badges/512/FPoGrSoMT-l4XUJN3obx0bAoS8wNsakw7lSnPVbbmV8.png"
-      }
-    },
-    {
-      "rank": 200,
-      "previousRank": -1,
-      "tag": "#2QQR8YJVQ",
-      "name": "SWE Lajka",
-      "clanLevel": 29,
-      "members": 48,
-      "clanCapitalPoints": 5521,
-      "capitalPoints": 5521,
-      "location": {
-        "id": 32000225,
-        "name": "Sweden",
-        "isCountry": true,
-        "countryCode": "SE"
-      },
-      "badgeUrls": {
-        "small": "https://api-assets.clashofclans.com/badges/70/1vrYaqZNPtAsi0aaTyxQKVh33xsvZyreh2bYqHcYugY.png",
-        "medium": "https://api-assets.clashofclans.com/badges/200/1vrYaqZNPtAsi0aaTyxQKVh33xsvZyreh2bYqHcYugY.png",
-        "large": "https://api-assets.clashofclans.com/badges/512/1vrYaqZNPtAsi0aaTyxQKVh33xsvZyreh2bYqHcYugY.png"
       }
     }
   ]
